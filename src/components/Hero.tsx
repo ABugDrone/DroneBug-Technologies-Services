@@ -46,9 +46,9 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 }}
           className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-none mb-6 text-zinc-900 dark:text-white"
         >
-          Cutting Costs.{' '}
+          Precision systems with{' '}
           <span className="bg-gradient-to-r from-sky-500 via-indigo-500 to-violet-500 bg-clip-text text-transparent">
-            Boosting Profits.
+            simplified workflows
           </span>
         </motion.h1>
 
@@ -59,7 +59,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           transition={{ duration: 0.8, ease: 'easeOut', delay: 0.4 }}
           className="max-w-2xl mx-auto text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed mb-10"
         >
-          Lightweight desktop tools, AI-powered software, and expert tech consultancy — helping Nigerian businesses save money and grow faster.
+          Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — helping businesses save money and grow faster.
         </motion.p>
 
         {/* CTAs */}

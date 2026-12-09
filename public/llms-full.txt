@@ -10,7 +10,7 @@ Logo: https://www.dronebugtech.shop/og-image.png (1254x1254)
 Certificate: https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687601669_DroneBug_SMEDAN_CERTIFICATE.pdf
 
 ## Mission
-Lightweight desktop tools, AI-powered software, and expert tech consultancy — helping Nigerian businesses save money and grow faster. Offline-first where possible.
+Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — helping businesses save money and grow faster. Offline-first where possible.
 
 ## Services (6)
 1. Desktop Applications — Rapid utility tools, Offline-first architecture, Minimal resource footprint, Cross-platform support — Gradient from-sky-500 to-cyan-400
