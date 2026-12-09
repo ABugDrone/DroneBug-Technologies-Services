@@ -15,11 +15,15 @@ import dsmsPromo from '../assets/dsms-promo.png';
 import mypettytradingIcon from '../assets/mypettytrading-icon.jpg';
 import mypettytradingSplash from '../assets/mypettytrading-splash.jpg';
 
+import partnerAbuMuhseen from '../assets/Partners/abu_muhseen_logo.png';
 import partnerAmirable from '../assets/Partners/amirable.png';
 import partnerAmoCakes from '../assets/Partners/amo-cakes-n-more.png';
 import partnerBeti from '../assets/Partners/beti.png';
+import partnerDasault from '../assets/Partners/Dasault 360.png';
+import partnerEmmyLinks from '../assets/Partners/EmmyLinks95 Global Tech Store.png';
 import partnerFakson from '../assets/Partners/fakson.png';
 import partnerGodswill from '../assets/Partners/godswill.png';
+import partnerGoldenKobo from '../assets/Partners/Golden Kobo Plus.png';
 import partnerJoainas from '../assets/Partners/joainas-mart.png';
 import partnerKingzzy from '../assets/Partners/Kingzzy_Akamelu_Resources_Icon.png';
 import partnerMaiKanti from '../assets/Partners/mai-kanti.png';
@@ -204,11 +208,15 @@ export const MYPETTYTRADING_META = {
 
 /** Partner logos — images only, intentionally no names/descriptions. */
 export const PARTNER_LOGOS: string[] = [
+  partnerAbuMuhseen,
   partnerAmirable,
   partnerAmoCakes,
   partnerBeti,
+  partnerDasault,
+  partnerEmmyLinks,
   partnerFakson,
   partnerGodswill,
+  partnerGoldenKobo,
   partnerJoainas,
   partnerKingzzy,
   partnerMaiKanti,
