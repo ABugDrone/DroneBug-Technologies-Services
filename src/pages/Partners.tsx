@@ -24,7 +24,7 @@ export default function Partners() {
           {PARTNER_LOGOS.map((src, i) => (
             <div
               key={i}
-              className="rounded-2xl border border-white/40 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 shadow-md backdrop-blur-xl overflow-hidden h-28 sm:h-32 flex items-center justify-center"
+              className="rounded-2xl border border-white/40 dark:border-white/10 bg-white/70 dark:bg-[#07161d]/80 shadow-md backdrop-blur-xl overflow-hidden h-28 sm:h-32 flex items-center justify-center"
             >
               <img src={src} alt="" loading="lazy" draggable={false} className="h-full w-full object-cover select-none" />
             </div>
@@ -32,7 +32,7 @@ export default function Partners() {
         </div>
         <Link
           to="/products"
-          className="inline-flex items-center gap-2 mt-6 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
+          className="inline-flex items-center gap-2 mt-6 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
         >
           Explore Our Products
         </Link>

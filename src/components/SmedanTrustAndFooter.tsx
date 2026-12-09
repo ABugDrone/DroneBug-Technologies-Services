@@ -15,7 +15,7 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-8 shadow-lg mb-16 text-center"
+          className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-8 shadow-lg mb-16 text-center"
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 text-sm font-semibold mb-4">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -58,7 +58,7 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl overflow-hidden shadow-md"
+                className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl overflow-hidden shadow-md"
               >
                 <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
@@ -112,7 +112,7 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl p-5 shadow-md hover:shadow-lg transition-all active:scale-[0.97] text-center"
+              className="group backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl p-5 shadow-md hover:shadow-lg transition-all active:scale-[0.97] text-center"
             >
               <div className="w-10 h-10 mx-auto rounded-full bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center mb-3 group-hover:bg-sky-100 dark:group-hover:bg-sky-900/30 transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" className="text-zinc-600 dark:text-zinc-300 group-hover:text-sky-600 dark:group-hover:text-sky-400">
@@ -141,7 +141,7 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
         <footer className="border-t border-zinc-200 dark:border-zinc-800 pt-10 pb-6">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-7 w-auto" />
+              <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-9 w-auto rounded-md" />
               <span className="text-sm text-zinc-500 dark:text-zinc-400">
                 &copy; {new Date().getFullYear()} {BRAND.shortName}. All rights reserved.
               </span>

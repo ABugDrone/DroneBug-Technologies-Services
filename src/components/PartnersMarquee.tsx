@@ -22,7 +22,7 @@ export default function PartnersMarquee({ compact = false }: { compact?: boolean
                 <div
                   key={i}
                   aria-hidden={i >= PARTNER_LOGOS.length}
-                  className={`shrink-0 rounded-2xl border border-white/40 dark:border-white/10 bg-white/70 dark:bg-slate-900/70 shadow-md backdrop-blur-xl overflow-hidden flex items-center justify-center ${
+                  className={`shrink-0 rounded-2xl border border-white/40 dark:border-white/10 bg-white/70 dark:bg-[#07161d]/80 shadow-md backdrop-blur-xl overflow-hidden flex items-center justify-center ${
                     compact ? 'h-16 w-28 sm:h-20 sm:w-36' : 'h-20 w-32 sm:h-24 sm:w-44'
                   }`}
                 >

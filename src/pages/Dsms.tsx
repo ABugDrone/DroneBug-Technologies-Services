@@ -59,7 +59,7 @@ export default function Dsms() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-5 text-center shadow-lg"
+              className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-5 text-center shadow-lg"
             >
               <div className="text-2xl font-extrabold bg-gradient-to-r from-emerald-500 to-teal-500 bg-clip-text text-transparent mb-1">
                 0{i + 1}
@@ -74,7 +74,7 @@ export default function Dsms() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-lg mb-8"
+          className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-lg mb-8"
         >
           <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white mb-4">Why we're building DSMS</h2>
           <div className="space-y-4 text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
@@ -108,7 +108,7 @@ export default function Dsms() {
               href={BRAND.gmailComposeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 transition-all active:scale-[0.97]"
+              className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 transition-all active:scale-[0.97]"
             >
               Email us about DSMS
             </a>

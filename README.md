@@ -1,6 +1,6 @@
 # DroneBug Technologies & Services
 
-> Lightweight desktop tools, AI-powered software, and expert tech consultancy — helping Nigerian businesses save money and grow faster.
+> Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — we cut costs, eliminate busywork, and accelerate growth with powerful, effortless automation.
 
 [![Live](https://img.shields.io/badge/live-www.dronebugtech.shop-0ea5e9?style=for-the-badge)](https://www.dronebugtech.shop)
 [![Mirror](https://img.shields.io/badge/mirror-dronebug.vercel.app-64748b?style=for-the-badge)](https://dronebug.vercel.app)
@@ -14,18 +14,18 @@
 
 ---
 
-## ✨ Features
+## Features
 
 - **Solutions Bento** — Desktop / AI & ML / Mobile / Fullstack Web / Branding & Design / Tech Education
 - **Consultation Pricing (3 tiers)** — Pay via **OPay**, **Moniepoint**, or **Selar** with receipt verification through WhatsApp or Gmail
 - **SMEDAN Trust Bar** — Verified micro-enterprise badge with certificate modal (`storage.googleapis.com/.../DroneBug_SMEDAN_CERTIFICATE.pdf`)
 - **Framer Motion** hero mesh + glassmorphism UI, dark/light toggle, share API, responsive Navbar
 
-## 🛠️ Stack
+## Stack
 
 Vite 5 + React 19 + TypeScript 5.8 + Tailwind CSS v4 + shadcn/ui (Radix) + Framer Motion + @phosphor-icons/react + Sonner + React Router 7
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 npm install
@@ -37,7 +37,7 @@ npm run typecheck
 
 Requires **Node 20+** (recommended 20 or 22 LTS). Node 24 also works.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
@@ -62,7 +62,7 @@ Key config:
 - `public/` — `sitemap.xml`, `robots.txt`, `llms.txt`, `site.webmanifest`, `og-image.png` (all canonical)
 - `src/data/dronebugData.ts` — single source of truth. `CANONICAL_URL` = `https://www.dronebugtech.shop`
 
-## 🔗 Important Links (edit in `src/data/dronebugData.ts`)
+## Important Links (edit in `src/data/dronebugData.ts`)
 
 | Key | Value |
 |-----|-------|
@@ -71,9 +71,9 @@ Key config:
 | Selar checkout | `https://selar.com/974809781i` |
 | OPay / Moniepoint | `7035716349` (Abdulazeez Yunusa) |
 | SMEDAN cert | `https://storage.googleapis.com/.../DroneBug_SMEDAN_CERTIFICATE.pdf` |
-| Logo | `https://storage.googleapis.com/.../Dronebug_2026_rebranded_logo.png` |
+| Logo | `public/og-image.png` (source: `src/assets/Dronebug rebrand.png`) |
 
-## ▲ Deploy to Vercel
+## Deploy to Vercel
 
 This repo is configured for **Vercel** as `www.dronebugtech.shop` (canonical). Mirror `dronebug.vercel.app` 308 → canonical.
 
@@ -91,15 +91,15 @@ vercel --prod
 vercel domains add www.dronebugtech.shop
 ```
 
-## 🔄 Domain History
+## Domain History
 
 - `c23e91e1.mydala.app` → `dronebug.vercel.app` → **`www.dronebugtech.shop`** (canonical since 2026-08-28)
 - `CANONICAL_URL` = `https://www.dronebugtech.shop` in `src/data/dronebugData.ts:3`
 - `robots.txt` / `sitemap.xml` / `llms.txt` / `og:image` all served from canonical
-- Local `/og-image.png` (1254×1254) mirrors GCS logo for reliable OG (no hotlink dependency)
+- Local `/og-image.png` (1254×1254) is the latest DroneBug rebrand logo, served directly for reliable OG (no hotlink dependency)
 - Industry SEO: `canonical` + JSON-LD (Organization/FAQ/Service/Offer/Breadcrumbs) + `llms.txt` for AI GE
 
-## 🔍 SEO & AI/GE Verification
+## SEO and AI Verification
 
 ```bash
 curl -I https://www.dronebugtech.shop/robots.txt          # Sitemap: https://www.dronebugtech.shop/sitemap.xml
@@ -110,7 +110,14 @@ curl https://www.dronebugtech.shop/llms.txt                # AI crawlable markdo
 # OG: https://www.opengraph.xyz/  https://cards-dev.twitter.com/validator
 ```
 
-## 📧 Contact
+## Version history
+
+- 2026-12-09 Brand refresh: latest DroneBug rebrand logo applied across the header, hero, footer and social preview. Light and dark themes retuned to the logo's cyan, teal, lime and deep-navy palette, with tighter logo presentation and calmer surfaces. Homepage slogan and value proposition rewritten. DIRMS updated to v2.1.0 Storebox with six additional annotated feature screens; four new partner logos added.
+- 2026-11-19 AdMob and Play verification: `app-ads.txt` published at the root; privacy policy expanded with SDK, consent, data and permission detail.
+- 2026-11-17 MyPettyTrading product page and public privacy policy added, including direct WhatsApp acquisition link.
+- 2026-11-14 Partner logo registry added; new partner logos are registered through `PARTNER_LOGOS` in `src/data/productsData.ts`.
+
+## Contact
 
 - WhatsApp: [+234 703 571 6349](https://wa.me/2347035716349)
 - Telegram: [@DroneBug](https://t.me/DroneBug)

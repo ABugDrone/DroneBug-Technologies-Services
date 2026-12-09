@@ -176,7 +176,7 @@ export default function PaymentModal({ tier, onClose }: { tier: PricingTier; onC
         <div className="p-6 space-y-5">
           {isSelar ? (
             /* Selar: one-click instant checkout */
-            <div className="rounded-2xl p-[1px] bg-gradient-to-r from-violet-600 to-indigo-500 shadow-lg shadow-violet-500/20">
+            <div className="rounded-2xl p-[1px] bg-gradient-to-r from-violet-600 to-teal-500 shadow-lg shadow-violet-500/20">
               <a
                 href={PAYMENT_CHANNELS.selarUrl}
                 target="_blank"

@@ -9,7 +9,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
         <motion.div
           animate={{ scale: [1, 1.15, 1], rotate: [0, 15, 0] }}
           transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
-          className="absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full bg-gradient-to-br from-sky-400/30 to-indigo-500/20 blur-3xl"
+          className="absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full bg-gradient-to-br from-sky-400/30 to-teal-500/20 blur-3xl"
         />
         <motion.div
           animate={{ scale: [1, 1.2, 1], rotate: [0, -20, 0] }}
@@ -19,7 +19,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
         <motion.div
           animate={{ scale: [1, 1.1, 1] }}
           transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut', delay: 4 }}
-          className="absolute -bottom-32 left-1/3 w-[400px] h-[400px] rounded-full bg-gradient-to-br from-violet-400/20 to-purple-500/20 blur-3xl"
+          className="absolute -bottom-32 left-1/3 w-[400px] h-[400px] rounded-full bg-gradient-to-br from-emerald-400/20 to-cyan-500/20 blur-3xl"
         />
       </div>
 
@@ -31,8 +31,8 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           transition={{ duration: 0.7, ease: 'easeOut' }}
           className="flex flex-col items-center gap-4 mb-8"
         >
-          <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-16 sm:h-20 w-auto drop-shadow-lg" />
-          <div className="backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-full px-5 py-2 shadow-lg">
+          <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-20 sm:h-28 w-auto rounded-2xl shadow-2xl ring-1 ring-cyan-400/20" />
+          <div className="backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full px-5 py-2 shadow-lg">
             <span className="text-sm font-medium text-zinc-700 dark:text-zinc-200">
               SMEDAN Verified Micro Enterprise
             </span>
@@ -47,7 +47,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-none mb-6 text-zinc-900 dark:text-white"
         >
           Precision systems with{' '}
-          <span className="bg-gradient-to-r from-sky-500 via-indigo-500 to-violet-500 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-cyan-500 via-sky-500 to-teal-400 bg-clip-text text-transparent">
             simplified workflows
           </span>
         </motion.h1>
@@ -75,13 +75,13 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
               e.preventDefault();
               onOpenPayment();
             }}
-            className="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full hover:shadow-xl hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
+            className="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-xl hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
           >
             Start Consultation
           </a>
           <a
             href="#solutions"
-            className="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 dark:hover:bg-slate-900/80 transition-all active:scale-[0.97]"
+            className="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 dark:hover:bg-slate-900/80 transition-all active:scale-[0.97]"
           >
             Explore Solutions
           </a>
@@ -97,9 +97,9 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           {STATS.map((stat) => (
             <div
               key={stat.label}
-              className="backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-2xl p-4 sm:p-5 shadow-lg"
+              className="backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-2xl p-4 sm:p-5 shadow-lg"
             >
-              <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">
+              <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-cyan-500 to-teal-500 bg-clip-text text-transparent">
                 {stat.value}
               </div>
               <div className="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 mt-1">{stat.label}</div>

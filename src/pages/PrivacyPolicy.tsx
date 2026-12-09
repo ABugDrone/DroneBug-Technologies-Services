@@ -148,23 +148,23 @@ export default function PrivacyPolicy() {
           </div>
 
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
-            <div className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
+            <div className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl p-4">
               <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Developer</span>
               <span className="font-medium text-zinc-800 dark:text-zinc-200">{BRAND.name}</span>
             </div>
-            <div className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
+            <div className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl p-4">
               <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Contact</span>
               <a href={`mailto:${MYPETTYTRADING_META.supportEmail}`} className="font-medium text-sky-600 dark:text-sky-400 hover:underline">
                 {MYPETTYTRADING_META.supportEmail}
               </a>
             </div>
-            <div className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
+            <div className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl p-4">
               <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Website</span>
               <a href={`https://${BRAND.domain}`} target="_blank" rel="noopener noreferrer" className="font-medium text-sky-600 dark:text-sky-400 hover:underline">
                 {BRAND.domain}
               </a>
             </div>
-            <div className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
+            <div className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-xl p-4">
               <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">App Page</span>
               <Link to="/products/mypettytrading" className="font-medium text-sky-600 dark:text-sky-400 hover:underline">
                 MyPettyTrading
@@ -199,7 +199,7 @@ export default function PrivacyPolicy() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: i * 0.05 }}
-              className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-lg"
+              className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-lg"
             >
               <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white mb-4">{section.title}</h2>
               {section.paragraphs?.map((p) => (
@@ -256,24 +256,24 @@ export default function PrivacyPolicy() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="backdrop-blur-xl bg-gradient-to-br from-sky-50/80 to-indigo-50/80 dark:from-sky-950/40 dark:to-indigo-950/40 border border-sky-200 dark:border-sky-800 rounded-2xl p-6 sm:p-8 shadow-lg"
+            className="backdrop-blur-xl bg-gradient-to-br from-cyan-50/80 to-teal-50/80 dark:from-cyan-950/40 dark:to-teal-950/40 border border-sky-200 dark:border-sky-800 rounded-2xl p-6 sm:p-8 shadow-lg"
           >
             <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white mb-4">9. Contact Us</h2>
             <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed mb-4">
               If you have questions or requests regarding this Privacy Policy or MyPettyTrading, contact us at:
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
-              <div className="backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-xl p-4">
+              <div className="backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
                 <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Company</span>
                 <span className="font-medium text-zinc-800 dark:text-zinc-200">{BRAND.name}</span>
               </div>
-              <div className="backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-xl p-4">
+              <div className="backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
                 <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Email</span>
                 <a href={`mailto:${MYPETTYTRADING_META.supportEmail}`} className="font-medium text-sky-600 dark:text-sky-400 hover:underline">
                   {MYPETTYTRADING_META.supportEmail}
                 </a>
               </div>
-              <div className="backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-xl p-4">
+              <div className="backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-xl p-4">
                 <span className="block text-xs text-zinc-400 dark:text-zinc-500 uppercase tracking-wider mb-1">Website</span>
                 <a href={`https://${BRAND.domain}`} target="_blank" rel="noopener noreferrer" className="font-medium text-sky-600 dark:text-sky-400 hover:underline">
                   {BRAND.domain}

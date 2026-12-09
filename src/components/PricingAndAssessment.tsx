@@ -41,19 +41,19 @@ export default function PricingAndAssessment({
               whileHover={{ scale: 1.03, y: -6 }}
               className={`relative backdrop-blur-xl border rounded-2xl p-6 shadow-lg flex flex-col ${
                 tier.highlighted
-                  ? 'bg-gradient-to-b from-sky-50/80 to-indigo-50/80 dark:from-sky-950/40 dark:to-indigo-950/40 border-sky-300 dark:border-sky-600 ring-2 ring-sky-400/20'
-                  : 'bg-white/70 dark:bg-slate-900/70 border-white/30 dark:border-white/10'
+                  ? 'bg-gradient-to-b from-cyan-50/80 to-teal-50/80 dark:from-cyan-950/40 dark:to-teal-950/40 border-sky-300 dark:border-sky-600 ring-2 ring-sky-400/20'
+                  : 'bg-white/70 dark:bg-[#07161d]/80 border-white/30 dark:border-white/10'
               }`}
             >
               {tier.highlighted && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 text-xs font-bold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full shadow-md">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 text-xs font-bold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full shadow-md">
                   Most Popular
                 </span>
               )}
 
               <h3 className="text-base font-bold text-zinc-900 dark:text-white mb-1">{tier.name}</h3>
               <div className="flex items-baseline gap-1 mb-1">
-                <span className="text-3xl font-extrabold bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">
+                <span className="text-3xl font-extrabold bg-gradient-to-r from-cyan-500 to-teal-500 bg-clip-text text-transparent">
                   {tier.price}
                 </span>
               </div>
@@ -89,7 +89,7 @@ export default function PricingAndAssessment({
                 onClick={() => onOpenBooking(tier)}
                 className={`w-full py-3 rounded-full text-sm font-semibold transition-all active:scale-[0.97] ${
                   tier.highlighted
-                    ? 'text-white bg-gradient-to-r from-sky-500 to-indigo-500 hover:shadow-lg hover:shadow-sky-500/25'
+                    ? 'text-white bg-gradient-to-r from-cyan-500 to-teal-500 hover:shadow-lg hover:shadow-sky-500/25'
                     : `text-white bg-gradient-to-r ${tier.payment.gradient} hover:shadow-lg hover:shadow-indigo-500/25`
                 }`}
               >

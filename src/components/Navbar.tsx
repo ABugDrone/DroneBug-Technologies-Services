@@ -47,10 +47,10 @@ export default function Navbar({
         transition={{ duration: 0.6, ease: 'easeOut' }}
         className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-4xl"
       >
-        <div className="backdrop-blur-2xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-full shadow-2xl px-4 py-2 flex items-center justify-between">
+        <div className="backdrop-blur-2xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-full shadow-2xl px-4 py-2 flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 shrink-0">
-            <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-8 w-auto" />
+            <img src={BRAND.logoUrl} alt={BRAND.shortName} className="h-9 w-auto rounded-lg ring-1 ring-cyan-400/20" />
             <span className="hidden sm:inline text-sm font-semibold text-zinc-800 dark:text-zinc-100">
               {BRAND.shortName}
             </span>
@@ -140,7 +140,7 @@ export default function Navbar({
 
             <button
               onClick={openPricing}
-              className="hidden sm:flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
+              className="hidden sm:flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
             >
               Book Consultation
             </button>
@@ -200,7 +200,7 @@ export default function Navbar({
               ))}
               <button
                 onClick={openPricing}
-                className="mt-4 flex items-center justify-center gap-2 px-6 py-3 text-base font-semibold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full"
+                className="mt-4 flex items-center justify-center gap-2 px-6 py-3 text-base font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full"
               >
                 Book Consultation
               </button>

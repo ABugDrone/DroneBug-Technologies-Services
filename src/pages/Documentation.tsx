@@ -102,7 +102,7 @@ export default function Documentation() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             <a
               href="#setup"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full hover:shadow-xl hover:shadow-sky-500/30 transition-all active:scale-[0.97]"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-xl hover:shadow-sky-500/30 transition-all active:scale-[0.97]"
             >
               Start with setup
             </a>
@@ -110,7 +110,7 @@ export default function Documentation() {
               href={DIRMS_META.downloadLatest}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-slate-900/60 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 dark:hover:bg-slate-800/80 transition-all active:scale-[0.97]"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 dark:hover:bg-slate-800/80 transition-all active:scale-[0.97]"
             >
               Download DIRMS {DIRMS_META.latestVersion}
             </a>
@@ -135,9 +135,9 @@ export default function Documentation() {
             {QUICK_START.map((step, i) => (
               <div
                 key={step.title}
-                className="backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-5 shadow-md hover:shadow-lg transition-shadow"
+                className="backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-5 shadow-md hover:shadow-lg transition-shadow"
               >
-                <span className="inline-flex items-center justify-center h-8 w-8 rounded-full bg-gradient-to-br from-sky-500 to-indigo-500 text-white text-sm font-bold mb-3">
+                <span className="inline-flex items-center justify-center h-8 w-8 rounded-full bg-gradient-to-br from-cyan-500 to-teal-500 text-white text-sm font-bold mb-3">
                   {i + 1}
                 </span>
                 <h3 className="text-sm font-bold text-zinc-900 dark:text-white mb-1.5">{step.title}</h3>
@@ -154,7 +154,7 @@ export default function Documentation() {
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className="whitespace-nowrap px-3 py-1.5 text-xs font-medium rounded-full bg-white/70 dark:bg-slate-900/70 border border-white/40 dark:border-white/10 text-zinc-600 dark:text-zinc-300"
+                className="whitespace-nowrap px-3 py-1.5 text-xs font-medium rounded-full bg-white/70 dark:bg-[#07161d]/80 border border-white/40 dark:border-white/10 text-zinc-600 dark:text-zinc-300"
               >
                 {item.title}
               </a>
@@ -180,7 +180,7 @@ export default function Documentation() {
                 </li>
               ))}
             </ul>
-            <div className="mt-8 rounded-2xl bg-gradient-to-br from-sky-50/90 to-indigo-50/90 dark:from-sky-950/40 dark:to-indigo-950/40 border border-sky-200 dark:border-sky-800 p-4">
+            <div className="mt-8 rounded-2xl bg-gradient-to-br from-cyan-50/90 to-teal-50/90 dark:from-cyan-950/40 dark:to-teal-950/40 border border-sky-200 dark:border-sky-800 p-4">
               <p className="text-xs font-bold text-zinc-900 dark:text-white mb-1">Need a hand?</p>
               <p className="text-xs text-zinc-500 dark:text-zinc-400 mb-3 leading-relaxed">
                 We can set DIRMS up with you and train your cashiers.
@@ -207,7 +207,7 @@ export default function Documentation() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-60px' }}
                   transition={{ duration: 0.4 }}
-                  className="scroll-mt-28 backdrop-blur-xl bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-md"
+                  className="scroll-mt-28 backdrop-blur-xl bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-2xl p-6 sm:p-8 shadow-md"
                 >
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="text-xs font-extrabold px-2.5 py-1 rounded-md bg-zinc-900 dark:bg-white text-white dark:text-zinc-900">
@@ -392,7 +392,7 @@ export default function Documentation() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4 }}
-              className="mt-14 rounded-2xl bg-gradient-to-br from-sky-50/90 to-indigo-50/90 dark:from-sky-950/40 dark:to-indigo-950/40 border border-sky-200 dark:border-sky-800 p-6 sm:p-8 text-center"
+              className="mt-14 rounded-2xl bg-gradient-to-br from-cyan-50/90 to-teal-50/90 dark:from-cyan-950/40 dark:to-teal-950/40 border border-sky-200 dark:border-sky-800 p-6 sm:p-8 text-center"
             >
               <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white mb-2">
                 Ready to put DIRMS to work?
@@ -405,13 +405,13 @@ export default function Documentation() {
                   href={DIRMS_META.downloadLatest}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full hover:shadow-xl hover:shadow-sky-500/30 transition-all active:scale-[0.97]"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-xl hover:shadow-sky-500/30 transition-all active:scale-[0.97]"
                 >
                   Download {DIRMS_META.shortName} {DIRMS_META.latestVersion}
                 </a>
                 <Link
                   to="/products/dirms"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 bg-white/70 dark:bg-slate-900/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/90 dark:hover:bg-slate-800 transition-all active:scale-[0.97]"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-zinc-700 dark:text-zinc-200 bg-white/70 dark:bg-[#07161d]/80 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/90 dark:hover:bg-slate-800 transition-all active:scale-[0.97]"
                 >
                   See the full product tour
                 </Link>
