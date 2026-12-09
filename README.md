@@ -58,8 +58,8 @@ src/
 Key config:
 - `vite.config.ts` — alias `@` → `./src`, port 3000, host true
 - `vercel.json` — Vite framework, SPA rewrite `/(.*)` → `/index.html`, 308 redirects `vercel.app` + apex → `www.dronebugtech.shop`, security headers
-- `index.html` — SEO / OG point to `https://www.dronebugtech.shop` with JSON-LD (Organization, FAQPage, Offer, Breadcrumbs) + local `/og-image.png`
-- `public/` — `sitemap.xml`, `robots.txt`, `llms.txt`, `site.webmanifest`, `og-image.png` (all canonical)
+- `index.html` — SEO / OG point to `https://www.dronebugtech.shop` with JSON-LD (Organization, FAQPage, Offer, Breadcrumbs) + local `og-card.png`, `og-mypettytrading.png`, `og-dirms.png`, `og-dsms.png` (1200x630) and `logo.png` (512x512)
+- `public/` — `sitemap.xml`, `robots.txt`, `llms.txt`, `site.webmanifest`, `og-card.png`, `og-dirms.png`, `og-dsms.png`, `og-mypettytrading.png`, `logo.png` (all canonical)
 - `src/data/dronebugData.ts` — single source of truth. `CANONICAL_URL` = `https://www.dronebugtech.shop`
 
 ## Important Links (edit in `src/data/dronebugData.ts`)
@@ -71,7 +71,8 @@ Key config:
 | Selar checkout | `https://selar.com/974809781i` |
 | OPay / Moniepoint | `7035716349` (Abdulazeez Yunusa) |
 | SMEDAN cert | `https://storage.googleapis.com/.../DroneBug_SMEDAN_CERTIFICATE.pdf` |
-| Logo | `public/og-image.png` (source: `src/assets/Dronebug rebrand.png`) |
+| Logo | `public/logo.png` (512x512 mark) |
+| Social preview | `public/og-card.png` (1200x630) |
 
 ## Deploy to Vercel
 
@@ -96,7 +97,7 @@ vercel domains add www.dronebugtech.shop
 - `c23e91e1.mydala.app` → `dronebug.vercel.app` → **`www.dronebugtech.shop`** (canonical since 2026-08-28)
 - `CANONICAL_URL` = `https://www.dronebugtech.shop` in `src/data/dronebugData.ts:3`
 - `robots.txt` / `sitemap.xml` / `llms.txt` / `og:image` all served from canonical
-- Local `/og-image.png` (1254×1254) is the latest DroneBug rebrand logo, served directly for reliable OG (no hotlink dependency)
+- Local social cards (1200x630) and `logo.png` (512x512) are composed only from the supplied rebrand artwork and served directly for reliable previews (no hotlink dependency)
 - Industry SEO: `canonical` + JSON-LD (Organization/FAQ/Service/Offer/Breadcrumbs) + `llms.txt` for AI GE
 
 ## SEO and AI Verification
@@ -105,13 +106,14 @@ vercel domains add www.dronebugtech.shop
 curl -I https://www.dronebugtech.shop/robots.txt          # Sitemap: https://www.dronebugtech.shop/sitemap.xml
 curl https://www.dronebugtech.shop/sitemap.xml             # 5 URLs
 curl https://www.dronebugtech.shop/llms.txt                # AI crawlable markdown
-# View Source → <link rel="canonical"> + <meta property="og:image"> = www.dronebugtech.shop/og-image.png
+# View Source → <link rel="canonical"> + <meta property="og:image"> = www.dronebugtech.shop/og-card.png
 # Rich Results: https://search.google.com/test/rich-results
 # OG: https://www.opengraph.xyz/  https://cards-dev.twitter.com/validator
 ```
 
 ## Version history
 
+- 2026-12-09 Social previews rebuilt at 1200x630 from the supplied artwork, with a clean 512x512 schema logo, refreshed OG/Twitter copy, alt text and theme colours; per-product cards for DIRMS, DSMS and MyPettyTrading.
 - 2026-12-09 Brand refresh: latest DroneBug rebrand logo applied across the header, hero, footer and social preview. Light and dark themes retuned to the logo's cyan, teal, lime and deep-navy palette, with tighter logo presentation and calmer surfaces. Homepage slogan and value proposition rewritten. DIRMS updated to v2.1.0 Storebox with six additional annotated feature screens; four new partner logos added.
 - 2026-11-19 AdMob and Play verification: `app-ads.txt` published at the root; privacy policy expanded with SDK, consent, data and permission detail.
 - 2026-11-17 MyPettyTrading product page and public privacy policy added, including direct WhatsApp acquisition link.

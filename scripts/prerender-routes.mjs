@@ -15,64 +15,64 @@ const routes = {
     title: 'Our Products — DIRMS, DSMS & MyPettyTrading | DroneBug Technologies',
     description:
       'DIRMS inventory & POS software, the upcoming DSMS sheets companion, and MyPettyTrading offline Android bookkeeper — free, offline-first tools from DroneBug.',
-    image: `${site}/og-image.png`,
-    imageWidth: '1254',
-    imageHeight: '1254',
-    imageAlt: 'DroneBug Technologies — SMEDAN 2026 Rebranded Logo',
+    image: `${site}/og-card.png`,
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.',
   },
   'products/dirms': {
     title: 'DIRMS v2.1.0 Storebox — Inventory & Records Management | DroneBug',
     description:
       'DIRMS v2.1.0 Storebox: offline-first POS, inventory & records with discount and coupon sales, global currency selection and clock-tamper guard. Free download for Windows.',
     image: `${site}/og-dirms.png`,
-    imageWidth: '1600',
-    imageHeight: '1600',
-    imageAlt: 'DIRMS — DroneBug Inventory and Records Management System logo',
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies',
   },
   'products/dsms': {
     title: 'DSMS — Coming Soon | DroneBug Technologies',
     description:
       'DSMS (DroneBug Sheets Management System) — upcoming offline desktop companion: Organize, Analyze, Simplify, Achieve.',
     image: `${site}/og-dsms.png`,
-    imageWidth: '1254',
-    imageHeight: '1254',
-    imageAlt: 'DSMS — DroneBug Sheets Management System logo',
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DSMS — DroneBug Sheets Management System',
   },
   'products/mypettytrading': {
     title: 'MyPettyTrading — Offline Pocket Bookkeeper | DroneBug',
     description:
       'MyPettyTrading is a 100% offline Android bookkeeping app for petty traders, shops and stalls: sales, expenses, credit, inventory, receipts, and staff sync.',
-    image: `${site}/og-image.png`,
-    imageWidth: '1254',
-    imageHeight: '1254',
-    imageAlt: 'DroneBug Technologies — SMEDAN 2026 Rebranded Logo',
+    image: `${site}/og-mypettytrading.png`,
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls',
   },
   'privacy-policy': {
     title: 'Privacy Policy — MyPettyTrading | DroneBug Technologies',
     description:
       'Privacy Policy for the MyPettyTrading Android app: local-first shop data, Google AdMob advertising, permissions, and your privacy rights.',
-    image: `${site}/og-image.png`,
-    imageWidth: '1254',
-    imageHeight: '1254',
-    imageAlt: 'DroneBug Technologies — SMEDAN 2026 Rebranded Logo',
+    image: `${site}/og-card.png`,
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.',
   },
   partners: {
     title: 'Our Partners | DroneBug Technologies',
     description:
       'Businesses running on DroneBug — from marts to mobile stores, our tools power daily sales across Nigeria.',
-    image: `${site}/og-image.png`,
-    imageWidth: '1254',
-    imageHeight: '1254',
-    imageAlt: 'DroneBug Technologies — SMEDAN 2026 Rebranded Logo',
+    image: `${site}/og-card.png`,
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.',
   },
   documentation: {
     title: 'Documentation — How to Use DIRMS | DroneBug Technologies',
     description:
       'Step-by-step DIRMS documentation: install on Windows, add products, sell at the POS, print receipts, track credit and expenses, and back up your records.',
     image: `${site}/og-dirms.png`,
-    imageWidth: '1600',
-    imageHeight: '1600',
-    imageAlt: 'DIRMS — DroneBug Inventory and Records Management System logo',
+    imageWidth: '1200',
+    imageHeight: '630',
+    imageAlt: 'DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies',
   },
 };
 
@@ -142,6 +142,12 @@ for (const [route, meta] of Object.entries(routes)) {
     /<meta name="twitter:image" content=".*?" \/>/,
     `<meta name="twitter:image" content="${meta.image}" />`,
   );
+  html = swap(
+    html,
+    /<meta name="twitter:image:alt" content=".*?" \/>/,
+    `<meta name="twitter:image:alt" content="${meta.imageAlt}" />`,
+  );
+  html = html.split('"image": "https://www.dronebugtech.shop/og-card.png"').join(`"image": "${meta.image}"`);
 
   const dest = join(dist, `${route}.html`);
   mkdirSync(dirname(dest), { recursive: true });
