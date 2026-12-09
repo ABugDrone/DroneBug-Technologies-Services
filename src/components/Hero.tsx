@@ -59,7 +59,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
           transition={{ duration: 0.8, ease: 'easeOut', delay: 0.4 }}
           className="max-w-2xl mx-auto text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed mb-10"
         >
-          Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — helping businesses save money and grow faster.
+          Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — we cut costs, eliminate busywork, and accelerate growth with powerful, effortless automation.
         </motion.p>
 
         {/* CTAs */}
