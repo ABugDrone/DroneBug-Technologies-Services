@@ -9,6 +9,12 @@ import dirms8 from '../assets/dirms/dirms-8.png';
 import dirms9 from '../assets/dirms/dirms-9.png';
 import dirms10 from '../assets/dirms/dirms-10.png';
 import dirms11 from '../assets/dirms/dirms-11.png';
+import dirms12 from '../assets/dirms/dirms-12.png';
+import dirms13 from '../assets/dirms/dirms-13.png';
+import dirms14 from '../assets/dirms/dirms-14.png';
+import dirms15 from '../assets/dirms/dirms-15.png';
+import dirms16 from '../assets/dirms/dirms-16.png';
+import dirmsReports from '../assets/dirms/dirms16.png';
 import dirmsIcon from '../assets/dirms-icon.png';
 import dsmsIcon from '../assets/dsms-icon.png';
 import dsmsPromo from '../assets/dsms-promo.png';
@@ -177,6 +183,60 @@ export const DIRMS_FEATURES: DirmsFeature[] = [
     body: 'Introduced in v1.6.0 and carried forward: the Store Currency panel lets each shop trade in its own local currency — prices, receipts and reports follow the selection while old records keep their original currency. A system-clock tampering alert watches the PC clock so backdated entries can never silently corrupt your sales records.',
     bullets: ['Shop currency selector (NGN default)', 'Old records keep original currency', 'Clock-tamper alert protects sales integrity', 'Reports & Analytics available with PRO'],
     image: dirms11,
+  },
+  {
+    id: 12,
+    module: 'Dashboard · Multi-Business',
+    shortcut: 'F1',
+    title: 'One Dashboard for Every Business You Run',
+    body: 'The Dashboard pulls every shop into one place: each business card shows Sales Today, Stock Value, product count and receipt count, while the header cards add all-business stock value, all-time sales and low-stock items. Open a business directly from its card, add another with Add Business, and follow the four-step Getting Started checklist from the same screen.',
+    bullets: ['All-business totals in the header', 'Per-business sales + stock value cards', 'Low-stock count at a glance', 'Guided setup checklist for new shops'],
+    image: dirms12,
+  },
+  {
+    id: 13,
+    module: 'Inventory',
+    shortcut: 'F3',
+    title: 'Carton, Pack & Quantity Price Tiers',
+    body: 'The product editor understands how shops actually buy and sell: decode a carton into packs and loose pieces, set a cost-to-max price range, and add quantity tiers so wholesale prices change above a threshold. Low-stock alert levels are set per pack, so restocking warnings arrive before the shelf is empty.',
+    bullets: ['Carton / pack / loose-piece conversion', 'Optional quantity price tiers', 'Cost · min · max price range', 'Per-pack low-stock alerts'],
+    image: dirms13,
+  },
+  {
+    id: 14,
+    module: 'Transfer Inventory',
+    shortcut: 'F4',
+    title: 'Move Stock Between Your Shops',
+    body: 'When one counter runs short, move stock instead of selling it twice. Choose a source and destination business, then transfer a measured piece/quantity, a product’s full stock, or the entire inventory; nothing is recorded as a sale and no money changes hands. Transfer History keeps every movement auditable.',
+    bullets: ['Source → destination business picker', 'Pieces, full stock or entire inventory', 'No sale or cash entry created', 'Full transfer history + audit trail'],
+    image: dirms14,
+  },
+  {
+    id: 15,
+    module: 'Customers',
+    shortcut: 'F6',
+    title: 'Contract Ledger & Micro-Cash Tally',
+    body: 'The Customer screen handles more than simple credit: contracts show total value, amount paid and pending balance, with Active and Completed tabs for instalments. The Debt Note marks green entries as debt paid off and red entries as new debt, and quick search finds any customer by name or phone.',
+    bullets: ['Contracts with paid/pending split', 'Active + completed instalment tabs', 'Colour-coded debt note', 'Quick name or phone search'],
+    image: dirms15,
+  },
+  {
+    id: 16,
+    module: 'Display',
+    shortcut: '—',
+    title: 'Theme Presets for Every Counter',
+    body: 'Beyond text sizing, the Display settings ship with ready-made colour themes: Emerald Green, Royal Navy, Gold, AMOLED Black for pure-black OLED screens, and a light theme for bright shops. Each theme re-colours the whole terminal instantly, with separate light and dark options.',
+    bullets: ['Five ready-made colour themes', 'AMOLED black for OLED displays', 'Light and dark variants', 'Instant full-terminal preview'],
+    image: dirms16,
+  },
+  {
+    id: 17,
+    module: 'Reports',
+    shortcut: 'F8',
+    title: 'Print-Ready Sales Journal & Balance Sheet',
+    body: 'Reports produce a clean, print-ready statement for the business: opening stock, added stock, total sales and balance carried forward are laid out in a formal journal, with date-wise debit and credit entries and space for auditor and store-manager signatures. It is the document you hand to an accountant at month end.',
+    bullets: ['Opening stock + balance c/d summary', 'Date-wise debit and credit journal', 'Business header with contact details', 'Signature and verification block'],
+    image: dirmsReports,
   },
 ];
 

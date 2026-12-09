@@ -126,7 +126,7 @@ export default function Dirms() {
           </p>
         </motion.div>
 
-        {/* 10 feature chapters */}
+        {/* Feature chapters */}
         <div className="space-y-14">
           {DIRMS_FEATURES.map((f, i) => (
             <motion.section
