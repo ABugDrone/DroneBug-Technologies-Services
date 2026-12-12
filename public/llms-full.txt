@@ -40,8 +40,8 @@ Our best-known products help shops, supermarkets, phone retailers and petty trad
 - DIRMS — POS, inventory and records management for Windows
 - DSMS — sheets management companion, in development
 - MyPettyTrading — Android pocket bookkeeper
-- ShamHalee EasyBuy Mobile IMS — offline Android POS and installment ledger
-- Golden Kobo Plus Ledger — offline business ledger and dated reports
+- ShamHaleen Easy Buy — offline Android POS and installment ledger
+- DroneBug Business Ledger — offline business ledger and dated reports
 
 ### Hotel and hospitality systems
 The Amirable Suite is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.
@@ -53,9 +53,9 @@ The Amirable Suite is a full front-desk, room, housekeeping, guest and billing s
 ### Money, people and content tools
 Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.
 - BizAdvisor — offline Android income and expense tracker
-- Business Copilot AI — offline AI business assistant for laptops
+- Business Pilot AI — offline AI business assistant for laptops
 - JM News CMS — content management with customisable themes
-Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); BizAdvisor (https://www.dronebugtech.shop/products/bizadvisor); Business Copilot (https://www.dronebugtech.shop/products/business-copilot); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); BizAdvisor (https://www.dronebugtech.shop/products/bizadvisor); Business Pilot AI (https://www.dronebugtech.shop/products/business-pilot-ai); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -221,7 +221,7 @@ URL: https://www.dronebugtech.shop/solutions/ai-powered-applications
 Title: AI-Powered Applications & Offline AI Solutions | DroneBug
 We add artificial intelligence where it removes effort, not where it adds a demo. Automatic summaries, fast document search, classification, assisted data entry and practical workflow automation — with local options that work with no internet.
 ### Practical AI features we build
-The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot AI submission brings local document search, chat and written insight to an ordinary laptop with no internet.
+The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Pilot AI submission brings local document search, chat and written insight to an ordinary laptop with no internet.
 - Automatic summaries of reports and long documents
 - Full-text search across internal records
 - Classification, tagging and smart grouping
@@ -240,7 +240,7 @@ We start by checking whether AI is actually the right answer. The consultation c
 
 ### AI skills and training
 Alongside development we provide hands-on AI and software engineering training — workshops, corporate training, curriculum design and mentorship — so teams can maintain and extend what we build together.
-Related: Business Copilot AI — offline assistant (https://www.dronebugtech.shop/products/business-copilot); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); Guides and resources (https://www.dronebugtech.shop/resources); Book a consultation (https://www.dronebugtech.shop#pricing)
+Related: Business Pilot AI — offline assistant (https://www.dronebugtech.shop/products/business-pilot-ai); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); Guides and resources (https://www.dronebugtech.shop/resources); Book a consultation (https://www.dronebugtech.shop#pricing)
 
 ---
 
@@ -258,14 +258,14 @@ At minimum, every sale should reduce stock, produce a receipt, and leave a dated
 - Local backups plus CSV and XLSX exports
 
 ### Desktop software for a shop or supermarket
-DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. Golden Kobo Plus Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.
+DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. DroneBug Business Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.
 
 ### Android software for traders and field sales
-MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHalee EasyBuy Mobile IMS adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.
+MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHaleen Easy Buy adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.
 
 ### Why completely offline matters
 A shop should not lose a sale because the network is down. All of these tools store records on the device, need no account, and let you export or back up whenever you choose. That also keeps costs predictable: no monthly fee per user, no data charges for daily work.
-Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
+Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
 
 ---
 
@@ -330,9 +330,9 @@ Related: Hotel management software (https://www.dronebugtech.shop/solutions/hote
 
 ---
 
-## Golden Kobo Plus Ledger
-URL: https://www.dronebugtech.shop/products/golden-kobo-plus-ledger
-Title: Golden Kobo Plus Ledger — Offline Business Ledger | DroneBug
+## DroneBug Business Ledger
+URL: https://www.dronebugtech.shop/products/dronebug-business-ledger
+Title: DroneBug Business Ledger — Offline Business Ledger | DroneBug
 A private, completely offline ledger for small businesses. Keep one continuous book for each business, record stock and money on their own dates, move stock between businesses and export clean dated reports. Built by DroneBug Technologies and Services.
 ### One book that never restarts
 Each business gets a single long-running ledger. Adding stock later continues the same book instead of opening a new notebook. Stock value appears as Credit, while sales, expenses, shortages, taxes and other money out appear as Debit. When a running balance reaches zero, a small double rule marks the point and the book continues.
@@ -361,10 +361,10 @@ Related: Inventory and records software (https://www.dronebugtech.shop/solutions
 
 ---
 
-## ShamHalee EasyBuy — Mobile IMS and offline installment ledger
-URL: https://www.dronebugtech.shop/products/mobile-ims-easybuy
-Title: ShamHalee EasyBuy Mobile IMS — Offline Android POS & Installment Ledger | DroneBug
-Version 1.2.0. A production-ready, 100% offline Android inventory management system, point of sale and customer installment ledger built for smartphone retail financing sub-agents in Nigeria by DroneBug Technologies and Services.
+## ShamHaleen Easy Buy — customized Android app for business use
+URL: https://www.dronebugtech.shop/products/shamhaleen-easy-buy
+Title: ShamHaleen Easy Buy — Customized Android App for Business Use | DroneBug
+A customized Android app for business use, built by DroneBug Technologies and Services. Take a sale, track stock, log installment collections and print receipts with no internet required.
 ### Point of sale built for phone retail
 Switch between a dense grid view for tablets and a fast list view, filter across more than twenty product series, and choose full cash payment or installment financing with automatic down payment and one to twelve month tenures. Receipts are generated instantly as thermal PNG and PDF files with the store logo and contact details.
 - Grid and list checkout modes
@@ -416,10 +416,10 @@ Related: Open the BizAdvisor preview (https://biz-advisor.vercel.app); All produ
 
 ---
 
-## Business Copilot AI — an offline business assistant
-URL: https://www.dronebugtech.shop/products/business-copilot
-Title: Business Copilot AI — Offline AI Business Assistant | DroneBug
-Built as DroneBug Technologies’ Africa Deep Tech Challenge 2026 submission, Business Copilot AI runs entirely on a laptop with no internet. Tasks, data analysis, business knowledge and financial insight live in one local workspace, in English and Hausa.
+## Business Pilot AI — an offline business assistant
+URL: https://www.dronebugtech.shop/products/business-pilot-ai
+Title: Business Pilot AI — Offline AI Business Assistant | DroneBug
+Built as DroneBug Technologies’ Africa Deep Tech Challenge 2026 submission, Business Pilot AI runs entirely on a laptop with no internet. Tasks, data analysis, business knowledge and financial insight live in one local workspace, in English and Hausa.
 ### Five workspaces in one application
 A single local application covers the daily work that usually sits in five different tools. Each workspace is reachable from one screen and keeps its information on the same machine.
 - Home: system health, notifications and local storage
@@ -436,7 +436,7 @@ Nothing is sent to a cloud service. The assistant was built for the Africa Deep 
 - Documents and history stay on the device
 
 ### Hackathon submission and current status
-The system was submitted to the Africa Deep Tech Challenge 2026 Laptop LLM track in the corporate enterprise domain under the name BusinessPilot AI. DroneBug Technologies continues to develop the concept; demonstrations and customised deployments are available by enquiry.
+The system was submitted to the Africa Deep Tech Challenge 2026 Laptop LLM track in the corporate enterprise domain under the name Business Pilot AI. DroneBug Technologies continues to develop the concept; demonstrations and customised deployments are available by enquiry.
 Related: Read the challenge submission (https://github.com/ABugDrone/ADTC-2026-Submission-By-DroneBug-Technologies); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); All products (https://www.dronebugtech.shop/products)
 
 ---
@@ -495,7 +495,7 @@ Offline does not mean isolated. A well-designed local tool should still produce 
 - A clear upgrade path without losing history
 
 ### Where DroneBug fits
-DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
+DIRMS, DroneBug Business Ledger, MyPettyTrading, ShamHaleen Easy Buy, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
 Related: See the software (https://www.dronebugtech.shop/products); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); More guides (https://www.dronebugtech.shop/resources)
 
 ---
@@ -575,11 +575,11 @@ A useful inventory app is more than a list of products. Every sale should reduce
 - Receipts, backups and familiar exports
 
 ### DroneBug Android tools
-ShamHalee EasyBuy Mobile IMS is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.
+ShamHaleen Easy Buy is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.
 
 ### Choosing between Android and a computer
 If most sales happen at one fixed counter with a receipt printer, a Windows point of sale is usually faster for a busy queue. If selling happens in several places or the budget is tight, Android is the practical choice. Many businesses use both: a PC system at the main shop and an Android app for field sales.
-Related: ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS comparison (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+Related: ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS comparison (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
 
 ---
 
@@ -628,7 +628,7 @@ A mature desktop system typically offers deeper reports, price controls and role
 
 ### Cost and a hybrid approach
 Compare the full first-year cost rather than the headline price: device, printer, setup, support and any subscription. Many businesses end up with both — a desktop system at the main store and an Android app for market days, deliveries or a second branch.
-Related: Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); DIRMS (https://www.dronebugtech.shop/products/dirms); More guides (https://www.dronebugtech.shop/resources)
+Related: Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); DIRMS (https://www.dronebugtech.shop/products/dirms); More guides (https://www.dronebugtech.shop/resources)
 
 ---
 

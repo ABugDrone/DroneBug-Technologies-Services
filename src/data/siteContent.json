@@ -101,8 +101,8 @@
             "DIRMS — POS, inventory and records management for Windows",
             "DSMS — sheets management companion, in development",
             "MyPettyTrading — Android pocket bookkeeper",
-            "ShamHalee EasyBuy Mobile IMS — offline Android POS and installment ledger",
-            "Golden Kobo Plus Ledger — offline business ledger and dated reports"
+            "ShamHaleen Easy Buy — offline Android POS and installment ledger",
+            "DroneBug Business Ledger — offline business ledger and dated reports"
           ]
         },
         {
@@ -120,7 +120,7 @@
           "body": "Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.",
           "bullets": [
             "BizAdvisor — offline Android income and expense tracker",
-            "Business Copilot AI — offline AI business assistant for laptops",
+            "Business Pilot AI — offline AI business assistant for laptops",
             "JM News CMS — content management with customisable themes"
           ]
         }
@@ -139,20 +139,20 @@
           "text": "Amirable Suite hotel system"
         },
         {
-          "href": "/products/golden-kobo-plus-ledger",
-          "text": "Golden Kobo Plus Ledger"
+          "href": "/products/dronebug-business-ledger",
+          "text": "DroneBug Business Ledger"
         },
         {
-          "href": "/products/mobile-ims-easybuy",
-          "text": "ShamHalee EasyBuy Mobile IMS"
+          "href": "/products/shamhaleen-easy-buy",
+          "text": "ShamHaleen Easy Buy"
         },
         {
           "href": "/products/bizadvisor",
           "text": "BizAdvisor"
         },
         {
-          "href": "/products/business-copilot",
-          "text": "Business Copilot"
+          "href": "/products/business-pilot-ai",
+          "text": "Business Pilot AI"
         },
         {
           "href": "/products/jm-news-cms",
@@ -642,7 +642,7 @@
       "sections": [
         {
           "h2": "Practical AI features we build",
-          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot AI submission brings local document search, chat and written insight to an ordinary laptop with no internet.",
+          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Pilot AI submission brings local document search, chat and written insight to an ordinary laptop with no internet.",
           "bullets": [
             "Automatic summaries of reports and long documents",
             "Full-text search across internal records",
@@ -674,8 +674,8 @@
       ],
       "links": [
         {
-          "href": "/products/business-copilot",
-          "text": "Business Copilot AI — offline assistant"
+          "href": "/products/business-pilot-ai",
+          "text": "Business Pilot AI — offline assistant"
         },
         {
           "href": "/solutions/custom-software-development",
@@ -720,12 +720,12 @@
         },
         {
           "h2": "Desktop software for a shop or supermarket",
-          "body": "DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. Golden Kobo Plus Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.",
+          "body": "DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. DroneBug Business Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.",
           "bullets": []
         },
         {
           "h2": "Android software for traders and field sales",
-          "body": "MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHalee EasyBuy Mobile IMS adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.",
+          "body": "MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHaleen Easy Buy adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.",
           "bullets": []
         },
         {
@@ -740,12 +740,12 @@
           "text": "DIRMS — free Windows POS and inventory"
         },
         {
-          "href": "/products/golden-kobo-plus-ledger",
-          "text": "Golden Kobo Plus Ledger"
+          "href": "/products/dronebug-business-ledger",
+          "text": "DroneBug Business Ledger"
         },
         {
-          "href": "/products/mobile-ims-easybuy",
-          "text": "ShamHalee EasyBuy Mobile IMS"
+          "href": "/products/shamhaleen-easy-buy",
+          "text": "ShamHaleen Easy Buy"
         },
         {
           "href": "/products/mypettytrading",
@@ -935,16 +935,16 @@
       }
     },
     {
-      "route": "/products/golden-kobo-plus-ledger",
+      "route": "/products/dronebug-business-ledger",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "Golden Kobo Plus Ledger — Offline Business Ledger | DroneBug",
-      "description": "Golden Kobo Plus Ledger is a private, completely offline business ledger with one continuous book per business, stock transfers, dated PDF and Excel reports, built by DroneBug Technologies.",
-      "h1": "Golden Kobo Plus Ledger",
+      "title": "DroneBug Business Ledger — Offline Business Ledger | DroneBug",
+      "description": "DroneBug Business Ledger is a private, completely offline ledger with one continuous book per business, stock transfers and dated PDF or Excel reports.",
+      "h1": "DroneBug Business Ledger",
       "lede": "A private, completely offline ledger for small businesses. Keep one continuous book for each business, record stock and money on their own dates, move stock between businesses and export clean dated reports. Built by DroneBug Technologies and Services.",
       "sections": [
         {
@@ -1002,24 +1002,24 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "SoftwareApplication",
-        "name": "Golden Kobo Plus Ledger",
+        "name": "DroneBug Business Ledger",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows",
         "softwareVersion": "1.3.1"
       }
     },
     {
-      "route": "/products/mobile-ims-easybuy",
+      "route": "/products/shamhaleen-easy-buy",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "ShamHalee EasyBuy Mobile IMS — Offline Android POS & Installment Ledger | DroneBug",
-      "description": "A 100% offline Android inventory management, point of sale and customer installment ledger for phone retail financing sub-agents, with thermal receipts, device catalogues and visual analytics.",
-      "h1": "ShamHalee EasyBuy — Mobile IMS and offline installment ledger",
-      "lede": "Version 1.2.0. A production-ready, 100% offline Android inventory management system, point of sale and customer installment ledger built for smartphone retail financing sub-agents in Nigeria by DroneBug Technologies and Services.",
+      "title": "ShamHaleen Easy Buy — Customized Android App for Business Use | DroneBug",
+      "description": "ShamHaleen Easy Buy is a customized Android app for business use: offline point of sale, stock control and installment collections with branded receipts and customer balances.",
+      "h1": "ShamHaleen Easy Buy — customized Android app for business use",
+      "lede": "A customized Android app for business use, built by DroneBug Technologies and Services. Take a sale, track stock, log installment collections and print receipts with no internet required.",
       "sections": [
         {
           "h2": "Point of sale built for phone retail",
@@ -1071,7 +1071,7 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "MobileApplication",
-        "name": "ShamHalee EasyBuy — Mobile IMS & Offline Installment Ledger",
+        "name": "ShamHaleen Easy Buy",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Android 7.0 and above",
         "softwareVersion": "1.2.0"
@@ -1145,17 +1145,17 @@
       }
     },
     {
-      "route": "/products/business-copilot",
+      "route": "/products/business-pilot-ai",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "Business Copilot AI — Offline AI Business Assistant | DroneBug",
-      "description": "Business Copilot AI is an offline business assistant for laptops: task scheduling, CSV analysis, business knowledge search with chat, and financial reporting in English and Hausa, with no internet required.",
-      "h1": "Business Copilot AI — an offline business assistant",
-      "lede": "Built as DroneBug Technologies’ Africa Deep Tech Challenge 2026 submission, Business Copilot AI runs entirely on a laptop with no internet. Tasks, data analysis, business knowledge and financial insight live in one local workspace, in English and Hausa.",
+      "title": "Business Pilot AI — Offline AI Business Assistant | DroneBug",
+      "description": "Business Pilot AI is an offline business assistant for laptops: task scheduling, CSV analysis, business knowledge search with chat, and financial reporting in English and Hausa, with no internet required.",
+      "h1": "Business Pilot AI — an offline business assistant",
+      "lede": "Built as DroneBug Technologies’ Africa Deep Tech Challenge 2026 submission, Business Pilot AI runs entirely on a laptop with no internet. Tasks, data analysis, business knowledge and financial insight live in one local workspace, in English and Hausa.",
       "sections": [
         {
           "h2": "Five workspaces in one application",
@@ -1180,7 +1180,7 @@
         },
         {
           "h2": "Hackathon submission and current status",
-          "body": "The system was submitted to the Africa Deep Tech Challenge 2026 Laptop LLM track in the corporate enterprise domain under the name BusinessPilot AI. DroneBug Technologies continues to develop the concept; demonstrations and customised deployments are available by enquiry.",
+          "body": "The system was submitted to the Africa Deep Tech Challenge 2026 Laptop LLM track in the corporate enterprise domain under the name Business Pilot AI. DroneBug Technologies continues to develop the concept; demonstrations and customised deployments are available by enquiry.",
           "bullets": []
         }
       ],
@@ -1203,7 +1203,7 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "SoftwareApplication",
-        "name": "Business Copilot AI — Offline Business Assistant",
+        "name": "Business Pilot AI — Offline Business Assistant",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows"
       }
@@ -1351,7 +1351,7 @@
         },
         {
           "h2": "Where DroneBug fits",
-          "body": "DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
+          "body": "DIRMS, DroneBug Business Ledger, MyPettyTrading, ShamHaleen Easy Buy, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
           "bullets": []
         }
       ],
@@ -1523,7 +1523,7 @@
         },
         {
           "h2": "DroneBug Android tools",
-          "body": "ShamHalee EasyBuy Mobile IMS is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.",
+          "body": "ShamHaleen Easy Buy is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.",
           "bullets": []
         },
         {
@@ -1534,8 +1534,8 @@
       ],
       "links": [
         {
-          "href": "/products/mobile-ims-easybuy",
-          "text": "ShamHalee EasyBuy Mobile IMS"
+          "href": "/products/shamhaleen-easy-buy",
+          "text": "ShamHaleen Easy Buy"
         },
         {
           "href": "/products/mypettytrading",
@@ -1674,8 +1674,8 @@
           "text": "POS systems for PC"
         },
         {
-          "href": "/products/mobile-ims-easybuy",
-          "text": "ShamHalee EasyBuy Mobile IMS"
+          "href": "/products/shamhaleen-easy-buy",
+          "text": "ShamHaleen Easy Buy"
         },
         {
           "href": "/products/dirms",

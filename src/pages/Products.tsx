@@ -145,10 +145,10 @@ export default function Products() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { to: '/products/amirable-suite', name: 'Amirable Suite', desc: 'Hotel management for Windows — front desk, rooms, housekeeping, guests and billing.' },
-              { to: '/products/golden-kobo-plus-ledger', name: 'Golden Kobo Plus Ledger', desc: 'A private offline ledger with one continuous book per business and dated reports.' },
-              { to: '/products/mobile-ims-easybuy', name: 'ShamHalee EasyBuy Mobile IMS', desc: 'Offline Android point of sale, stock control and installment collections.' },
+              { to: '/products/dronebug-business-ledger', name: 'DroneBug Business Ledger', desc: 'A private offline ledger with one continuous book per business and dated reports.' },
+              { to: '/products/shamhaleen-easy-buy', name: 'ShamHaleen Easy Buy', desc: 'Offline Android point of sale, stock control and installment collections.' },
               { to: '/products/bizadvisor', name: 'BizAdvisor', desc: 'Offline Android income and expense tracking with analysis. Live preview available.' },
-              { to: '/products/business-copilot', name: 'Business Copilot', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
+              { to: '/products/business-pilot-ai', name: 'Business Pilot AI', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
               { to: '/products/jm-news-cms', name: 'JM News CMS', desc: 'Publishing platform with customisable themes and full editorial controls.' },
             ].map((item) => (
               <Link

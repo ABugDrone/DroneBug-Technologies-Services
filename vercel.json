@@ -28,20 +28,20 @@
       "destination": "/products/amirable-suite.html"
     },
     {
-      "source": "/products/golden-kobo-plus-ledger",
-      "destination": "/products/golden-kobo-plus-ledger.html"
+      "source": "/products/dronebug-business-ledger",
+      "destination": "/products/dronebug-business-ledger.html"
     },
     {
-      "source": "/products/mobile-ims-easybuy",
-      "destination": "/products/mobile-ims-easybuy.html"
+      "source": "/products/shamhaleen-easy-buy",
+      "destination": "/products/shamhaleen-easy-buy.html"
     },
     {
       "source": "/products/bizadvisor",
       "destination": "/products/bizadvisor.html"
     },
     {
-      "source": "/products/business-copilot",
-      "destination": "/products/business-copilot.html"
+      "source": "/products/business-pilot-ai",
+      "destination": "/products/business-pilot-ai.html"
     },
     {
       "source": "/products/jm-news-cms",
@@ -140,7 +140,7 @@
     },
     {
       "source": "/products/orgs",
-      "destination": "https://www.dronebugtech.shop/products/business-copilot",
+      "destination": "https://www.dronebugtech.shop/products/business-pilot-ai",
       "permanent": true
     },
     {
@@ -163,6 +163,21 @@
         }
       ],
       "destination": "https://www.dronebugtech.shop/$1",
+      "permanent": true
+    },
+    {
+      "source": "/products/golden-kobo-plus-ledger",
+      "destination": "https://www.dronebugtech.shop/products/dronebug-business-ledger",
+      "permanent": true
+    },
+    {
+      "source": "/products/mobile-ims-easybuy",
+      "destination": "https://www.dronebugtech.shop/products/shamhaleen-easy-buy",
+      "permanent": true
+    },
+    {
+      "source": "/products/business-copilot",
+      "destination": "https://www.dronebugtech.shop/products/business-pilot-ai",
       "permanent": true
     }
   ],
