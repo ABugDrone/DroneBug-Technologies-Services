@@ -52,7 +52,7 @@ The Desktop Hotel Management(Offline first) is a full front-desk, room, housekee
 
 ### Money, people and content tools
 Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.
-- BizAdvisor — offline Android income and expense tracker
+- BizAdvisor — AI-powered business advisor in seven languages. Live demo available.
 - Business Pilot AI — offline AI business assistant for laptops
 - JM News CMS — content management with customisable themes
 - Mobile Sheet Tool(offline) — Android registry and sheet reports for Mobgal Khairu
@@ -390,30 +390,37 @@ Related: Inventory and records software (https://www.dronebugtech.shop/solutions
 
 ---
 
-## BizAdvisor — business money tracking, reimagined
+## BizAdvisor — AI-powered business advice, in your language
 URL: https://www.dronebugtech.shop/products/bizadvisor
-Title: BizAdvisor — Offline Business Money Tracking | DroneBug
-A live preview of BizAdvisor, the offline-first Android app for income, expenses and clear business insight. The backend, model training and frontend polish are still under way.
-### Track money without a connection
-Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your finances without exporting anything to a service.
-- Income and expense tracking
-- Built-in calculator
-- Clear spending analysis
-- Preferred country currency
+Title: BizAdvisor — AI-Powered Business Advisor | DroneBug
+Your intelligent business companion. BizAdvisor gives founders, small business owners and investors tailored advice in seven languages. Try the live demo now.
+### An AI advisor for real business decisions
+Whether you are launching a startup, scaling a business, or working through investment and operations questions, Biz Advisor listens to the problem and gives guidance shaped around your situation. The advice is practical and culturally relevant, not generic text.
+- Startup and launch guidance
+- Scaling and operations advice
+- Investment and finance questions
+- Practical answers shaped to your context
 
-### What is being built now
-The live preview is available at biz-advisor.vercel.app. Work continues on the systems behind it, the model that will power the advice features, and the final screens. This page will be updated as each part is completed.
-- Backend systems in progress
-- Model training under way
-- Frontend being polished
-- Preview available now
+### Seven languages, one assistant
+Business conversations happen in many languages. The advisor understands and responds in English, French, Arabic, Hausa, Yoruba, Igbo and Chinese, so advice feels natural to the person asking.
+- English
+- French
+- Arabic
+- Hausa
+- Yoruba
+- Igbo
+- Chinese
 
-### Multiple ledgers, one device
-Multiple ledgers let you keep separate books for different purposes while everything stays on the phone. There is no account to create and no internet requirement for the tracker.
-- Separate ledgers on one phone
-- Works with no internet
-- No account required
-Related: Open the BizAdvisor preview (https://biz-advisor.vercel.app); All products (https://www.dronebugtech.shop/products); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
+### Built for accessibility and privacy
+The service was created to make quality business guidance reachable regardless of location or budget. Conversations are protected with enterprise-grade security, and the experience is designed for first-time founders as well as established owners.
+- Free to explore in the live preview
+- Secure conversations
+- Useful for startups, SMEs and investors
+- Available on the web
+
+### Try the live demo
+Open the working demo at https://biz-advisor.vercel.app to meet the advisor. DroneBug Technologies continues to expand the model and features behind the service.
+Related: Try the live demo (https://biz-advisor.vercel.app); About Biz Advisor (https://biz-advisor.vercel.app/about); All products (https://www.dronebugtech.shop/products); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications)
 
 ---
 
@@ -496,7 +503,7 @@ Offline does not mean isolated. A well-designed local tool should still produce 
 - A clear upgrade path without losing history
 
 ### Where DroneBug fits
-DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), Desktop Hotel Management(Offline first) and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
+DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), and Desktop Hotel Management(Offline first) are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
 Related: See the software (https://www.dronebugtech.shop/products); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); More guides (https://www.dronebugtech.shop/resources)
 
 ---

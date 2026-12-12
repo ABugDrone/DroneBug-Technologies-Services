@@ -25,6 +25,7 @@ export interface SitePage {
   lastmod: string;
   availability?: string;
   cta?: { href: string; label: string };
+  demoUrl?: string;
   schema?: Record<string, unknown>;
 }
 

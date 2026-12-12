@@ -119,7 +119,7 @@
           "h2": "Money, people and content tools",
           "body": "Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.",
           "bullets": [
-            "BizAdvisor — offline Android income and expense tracker",
+            "BizAdvisor — AI-powered business advisor in seven languages. Live demo available.",
             "Business Pilot AI — offline AI business assistant for laptops",
             "JM News CMS — content management with customisable themes",
             "Mobile Sheet Tool(offline) — Android registry and sheet reports for Mobgal Khairu"
@@ -1080,69 +1080,83 @@
     {
       "route": "/products/bizadvisor",
       "kind": "product",
-      "availability": "Preview live — backend, model training and frontend polish in progress",
+      "availability": "Live preview — advisor available now",
       "cta": {
         "href": "https://biz-advisor.vercel.app",
-        "label": "Open BizAdvisor preview"
+        "label": "Try the live demo"
       },
-      "title": "BizAdvisor — Offline Business Money Tracking | DroneBug",
-      "description": "BizAdvisor is an offline Android income and expense tracker with built-in analysis and multiple ledgers. Live preview available while the backend and AI model are being developed.",
-      "h1": "BizAdvisor — business money tracking, reimagined",
-      "lede": "A live preview of BizAdvisor, the offline-first Android app for income, expenses and clear business insight. The backend, model training and frontend polish are still under way.",
+      "title": "BizAdvisor — AI-Powered Business Advisor | DroneBug",
+      "description": "BizAdvisor is an AI-powered business advisor from DroneBug Technologies. Get tailored guidance for startups, small businesses and investors in English, French, Arabic, Hausa, Yoruba, Igbo and Chinese.",
+      "h1": "BizAdvisor — AI-powered business advice, in your language",
+      "lede": "Your intelligent business companion. BizAdvisor gives founders, small business owners and investors tailored advice in seven languages. Try the live demo now.",
       "sections": [
         {
-          "h2": "Track money without a connection",
-          "body": "Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your finances without exporting anything to a service.",
+          "h2": "An AI advisor for real business decisions",
+          "body": "Whether you are launching a startup, scaling a business, or working through investment and operations questions, Biz Advisor listens to the problem and gives guidance shaped around your situation. The advice is practical and culturally relevant, not generic text.",
           "bullets": [
-            "Income and expense tracking",
-            "Built-in calculator",
-            "Clear spending analysis",
-            "Preferred country currency"
+            "Startup and launch guidance",
+            "Scaling and operations advice",
+            "Investment and finance questions",
+            "Practical answers shaped to your context"
           ]
         },
         {
-          "h2": "What is being built now",
-          "body": "The live preview is available at biz-advisor.vercel.app. Work continues on the systems behind it, the model that will power the advice features, and the final screens. This page will be updated as each part is completed.",
+          "h2": "Seven languages, one assistant",
+          "body": "Business conversations happen in many languages. The advisor understands and responds in English, French, Arabic, Hausa, Yoruba, Igbo and Chinese, so advice feels natural to the person asking.",
           "bullets": [
-            "Backend systems in progress",
-            "Model training under way",
-            "Frontend being polished",
-            "Preview available now"
+            "English",
+            "French",
+            "Arabic",
+            "Hausa",
+            "Yoruba",
+            "Igbo",
+            "Chinese"
           ]
         },
         {
-          "h2": "Multiple ledgers, one device",
-          "body": "Multiple ledgers let you keep separate books for different purposes while everything stays on the phone. There is no account to create and no internet requirement for the tracker.",
+          "h2": "Built for accessibility and privacy",
+          "body": "The service was created to make quality business guidance reachable regardless of location or budget. Conversations are protected with enterprise-grade security, and the experience is designed for first-time founders as well as established owners.",
           "bullets": [
-            "Separate ledgers on one phone",
-            "Works with no internet",
-            "No account required"
+            "Free to explore in the live preview",
+            "Secure conversations",
+            "Useful for startups, SMEs and investors",
+            "Available on the web"
           ]
+        },
+        {
+          "h2": "Try the live demo",
+          "body": "Open the working demo at https://biz-advisor.vercel.app to meet the advisor. DroneBug Technologies continues to expand the model and features behind the service.",
+          "bullets": []
         }
       ],
       "links": [
         {
           "href": "https://biz-advisor.vercel.app",
-          "text": "Open the BizAdvisor preview"
+          "text": "Try the live demo"
+        },
+        {
+          "href": "https://biz-advisor.vercel.app/about",
+          "text": "About Biz Advisor"
         },
         {
           "href": "/products",
           "text": "All products"
         },
         {
-          "href": "/solutions/custom-software-development",
-          "text": "Custom software development"
+          "href": "/solutions/ai-powered-applications",
+          "text": "AI-powered applications"
         }
       ],
       "image": "/og-mypettytrading.png",
-      "imageAlt": "BizAdvisor business money tracking app preview",
+      "imageAlt": "BizAdvisor AI business advisor demo",
       "lastmod": "2026-12-12",
       "schema": {
-        "@type": "MobileApplication",
-        "name": "BizAdvisor",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "Android"
-      }
+        "@type": "SoftwareApplication",
+        "name": "BizAdvisor — AI-Powered Business Advisor",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web-based"
+      },
+      "demoUrl": "https://biz-advisor.vercel.app"
     },
     {
       "route": "/products/business-pilot-ai",
@@ -1351,7 +1365,7 @@
         },
         {
           "h2": "Where DroneBug fits",
-          "body": "DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), Desktop Hotel Management(Offline first) and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
+          "body": "DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), and Desktop Hotel Management(Offline first) are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
           "bullets": []
         }
       ],

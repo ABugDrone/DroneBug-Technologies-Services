@@ -65,6 +65,31 @@ export default function ContentPage({ page }: { page: SitePage }) {
           ))}
         </div>
 
+        {page.demoUrl && (
+          <section className="mt-10 rounded-2xl border border-purple-300/40 dark:border-purple-400/20 bg-purple-50/70 dark:bg-purple-950/20 p-8 sm:p-10">
+            <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white mb-3">Try the live demo</h2>
+            <p className="text-sm sm:text-base text-zinc-600 dark:text-zinc-300 leading-relaxed mb-5">
+              Open Biz Advisor in a new tab:{' '}
+              <a
+                href={page.demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-purple-700 dark:text-purple-300 underline underline-offset-4 break-all"
+              >
+                {page.demoUrl}
+              </a>
+            </p>
+            <a
+              href={page.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-fuchsia-500 rounded-full hover:shadow-lg hover:shadow-purple-500/25 transition-all active:scale-[0.97]"
+            >
+              Try demo
+            </a>
+          </section>
+        )}
+
         <section className="mt-10 rounded-2xl border border-white/30 dark:border-white/10 bg-white/60 dark:bg-[#07161d]/70 p-6 sm:p-8">
           <h2 className="text-lg font-semibold text-zinc-900 dark:text-white mb-4">Explore more</h2>
           <div className="flex flex-wrap gap-2.5">
