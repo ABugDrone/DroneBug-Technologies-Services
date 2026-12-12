@@ -7,48 +7,161 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/products", "destination": "/products.html" },
-    { "source": "/products/dirms", "destination": "/products/dirms.html" },
-    { "source": "/products/dsms", "destination": "/products/dsms.html" },
-    { "source": "/products/mypettytrading", "destination": "/products/mypettytrading.html" },
-    { "source": "/products/amirable-suite", "destination": "/products/amirable-suite.html" },
-    { "source": "/products/golden-kobo-plus-ledger", "destination": "/products/golden-kobo-plus-ledger.html" },
-    { "source": "/products/mobile-ims-easybuy", "destination": "/products/mobile-ims-easybuy.html" },
-    { "source": "/products/finvault", "destination": "/products/finvault.html" },
-    { "source": "/products/orgs", "destination": "/products/orgs.html" },
-    { "source": "/products/jm-news-cms", "destination": "/products/jm-news-cms.html" },
-    { "source": "/products/:path*", "destination": "/index.html" },
-    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
-    { "source": "/partners", "destination": "/partners.html" },
-    { "source": "/partners/:path*", "destination": "/index.html" },
-    { "source": "/documentation", "destination": "/documentation.html" },
-    { "source": "/documentation/:path*", "destination": "/index.html" },
-    { "source": "/solutions", "destination": "/solutions.html" },
-    { "source": "/solutions/custom-software-development", "destination": "/solutions/custom-software-development.html" },
-    { "source": "/solutions/ai-powered-applications", "destination": "/solutions/ai-powered-applications.html" },
-    { "source": "/solutions/inventory-management-software", "destination": "/solutions/inventory-management-software.html" },
-    { "source": "/solutions/hotel-management-software", "destination": "/solutions/hotel-management-software.html" },
-    { "source": "/solutions/android-inventory-app", "destination": "/solutions/android-inventory-app.html" },
-    { "source": "/solutions/pos-system-for-pc", "destination": "/solutions/pos-system-for-pc.html" },
-    { "source": "/resources", "destination": "/resources.html" },
-    { "source": "/resources/offline-first-software-for-african-businesses", "destination": "/resources/offline-first-software-for-african-businesses.html" },
-    { "source": "/resources/how-to-choose-a-pos-and-inventory-system", "destination": "/resources/how-to-choose-a-pos-and-inventory-system.html" },
-    { "source": "/resources/hotel-management-software-checklist", "destination": "/resources/hotel-management-software-checklist.html" },
-    { "source": "/resources/android-inventory-app-vs-desktop-pos", "destination": "/resources/android-inventory-app-vs-desktop-pos.html" },
-    { "source": "/resources/inventory-management-for-supermarkets", "destination": "/resources/inventory-management-for-supermarkets.html" },
-    { "source": "/resources/barcode-and-thermal-receipt-guide", "destination": "/resources/barcode-and-thermal-receipt-guide.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/products",
+      "destination": "/products.html"
+    },
+    {
+      "source": "/products/dirms",
+      "destination": "/products/dirms.html"
+    },
+    {
+      "source": "/products/dsms",
+      "destination": "/products/dsms.html"
+    },
+    {
+      "source": "/products/mypettytrading",
+      "destination": "/products/mypettytrading.html"
+    },
+    {
+      "source": "/products/amirable-suite",
+      "destination": "/products/amirable-suite.html"
+    },
+    {
+      "source": "/products/golden-kobo-plus-ledger",
+      "destination": "/products/golden-kobo-plus-ledger.html"
+    },
+    {
+      "source": "/products/mobile-ims-easybuy",
+      "destination": "/products/mobile-ims-easybuy.html"
+    },
+    {
+      "source": "/products/bizadvisor",
+      "destination": "/products/bizadvisor.html"
+    },
+    {
+      "source": "/products/business-copilot",
+      "destination": "/products/business-copilot.html"
+    },
+    {
+      "source": "/products/jm-news-cms",
+      "destination": "/products/jm-news-cms.html"
+    },
+    {
+      "source": "/products/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/partners",
+      "destination": "/partners.html"
+    },
+    {
+      "source": "/partners/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/documentation",
+      "destination": "/documentation.html"
+    },
+    {
+      "source": "/documentation/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/solutions",
+      "destination": "/solutions.html"
+    },
+    {
+      "source": "/solutions/custom-software-development",
+      "destination": "/solutions/custom-software-development.html"
+    },
+    {
+      "source": "/solutions/ai-powered-applications",
+      "destination": "/solutions/ai-powered-applications.html"
+    },
+    {
+      "source": "/solutions/inventory-management-software",
+      "destination": "/solutions/inventory-management-software.html"
+    },
+    {
+      "source": "/solutions/hotel-management-software",
+      "destination": "/solutions/hotel-management-software.html"
+    },
+    {
+      "source": "/solutions/android-inventory-app",
+      "destination": "/solutions/android-inventory-app.html"
+    },
+    {
+      "source": "/solutions/pos-system-for-pc",
+      "destination": "/solutions/pos-system-for-pc.html"
+    },
+    {
+      "source": "/resources",
+      "destination": "/resources.html"
+    },
+    {
+      "source": "/resources/offline-first-software-for-african-businesses",
+      "destination": "/resources/offline-first-software-for-african-businesses.html"
+    },
+    {
+      "source": "/resources/how-to-choose-a-pos-and-inventory-system",
+      "destination": "/resources/how-to-choose-a-pos-and-inventory-system.html"
+    },
+    {
+      "source": "/resources/hotel-management-software-checklist",
+      "destination": "/resources/hotel-management-software-checklist.html"
+    },
+    {
+      "source": "/resources/android-inventory-app-vs-desktop-pos",
+      "destination": "/resources/android-inventory-app-vs-desktop-pos.html"
+    },
+    {
+      "source": "/resources/inventory-management-for-supermarkets",
+      "destination": "/resources/inventory-management-for-supermarkets.html"
+    },
+    {
+      "source": "/resources/barcode-and-thermal-receipt-guide",
+      "destination": "/resources/barcode-and-thermal-receipt-guide.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "redirects": [
     {
+      "source": "/products/finvault",
+      "destination": "https://www.dronebugtech.shop/products/bizadvisor",
+      "permanent": true
+    },
+    {
+      "source": "/products/orgs",
+      "destination": "https://www.dronebugtech.shop/products/business-copilot",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "dronebug.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "dronebug.vercel.app"
+        }
+      ],
       "destination": "https://www.dronebugtech.shop/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "dronebugtech.shop" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "dronebugtech.shop"
+        }
+      ],
       "destination": "https://www.dronebugtech.shop/$1",
       "permanent": true
     }
@@ -56,36 +169,84 @@
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
       ]
     },
     {
       "source": "/sitemap.xml",
-      "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }, { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
     },
     {
       "source": "/robots.txt",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
     },
     {
       "source": "/llms.txt",
-      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
     },
     {
       "source": "/app-ads.txt",
       "headers": [
-        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
       ]
     }
   ]

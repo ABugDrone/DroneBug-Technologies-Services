@@ -52,10 +52,10 @@ The Amirable Suite is a full front-desk, room, housekeeping, guest and billing s
 
 ### Money, people and content tools
 Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.
-- FinVault — offline Android income and expense tracker
-- ORGs — organisational report gathering with AI-powered summaries
+- BizAdvisor — offline Android income and expense tracker
+- Business Copilot — organisational report gathering with AI-powered summaries
 - JM News CMS — content management with customisable themes
-Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); FinVault (https://www.dronebugtech.shop/products/finvault); ORGs (https://www.dronebugtech.shop/products/orgs); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); BizAdvisor (https://www.dronebugtech.shop/products/bizadvisor); Business Copilot (https://www.dronebugtech.shop/products/business-copilot); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -221,7 +221,7 @@ URL: https://www.dronebugtech.shop/solutions/ai-powered-applications
 Title: AI-Powered Applications & Offline AI Solutions | DroneBug
 We add artificial intelligence where it removes effort, not where it adds a demo. Automatic summaries, fast document search, classification, assisted data entry and practical workflow automation — with local options that work with no internet.
 ### Practical AI features we build
-The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our ORGs report system already uses AI-powered summaries alongside full-text search.
+The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot report system already uses AI-powered summaries alongside full-text search.
 - Automatic summaries of reports and long documents
 - Full-text search across internal records
 - Classification, tagging and smart grouping
@@ -240,7 +240,7 @@ We start by checking whether AI is actually the right answer. The consultation c
 
 ### AI skills and training
 Alongside development we provide hands-on AI and software engineering training — workshops, corporate training, curriculum design and mentorship — so teams can maintain and extend what we build together.
-Related: ORGs — reports with AI-powered summaries (https://www.dronebugtech.shop/products/orgs); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); Guides and resources (https://www.dronebugtech.shop/resources); Book a consultation (https://www.dronebugtech.shop#pricing)
+Related: Business Copilot — reports with AI-powered summaries (https://www.dronebugtech.shop/products/business-copilot); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); Guides and resources (https://www.dronebugtech.shop/resources); Book a consultation (https://www.dronebugtech.shop#pricing)
 
 ---
 
@@ -389,30 +389,37 @@ Related: Inventory and records software (https://www.dronebugtech.shop/solutions
 
 ---
 
-## FinVault — offline income and expense tracker
-URL: https://www.dronebugtech.shop/products/finvault
-Title: FinVault — Offline Income & Expense Tracker for Android | DroneBug
-A completely offline Android expense and income tracker, calculator and analysis tool. FinVault gives you a clear view of how your personal finances are being handled, in your own preferred country currency.
-### See where the money goes
-Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your personal finances without exporting anything to a service.
+## BizAdvisor — business money tracking, reimagined
+URL: https://www.dronebugtech.shop/products/bizadvisor
+Title: BizAdvisor — Offline Business Money Tracking | DroneBug
+A live preview of BizAdvisor, the offline-first Android app for income, expenses and clear business insight. The backend, model training and frontend polish are still under way.
+### Track money without a connection
+Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your finances without exporting anything to a service.
 - Income and expense tracking
 - Built-in calculator
-- Personal finance analysis
+- Clear spending analysis
 - Preferred country currency
 
+### What is being built now
+The live preview is available at biz-advisor.vercel.app. Work continues on the systems behind it, the model that will power the advice features, and the final screens. This page will be updated as each part is completed.
+- Backend systems in progress
+- Model training under way
+- Frontend being polished
+- Preview available now
+
 ### Multiple ledgers, one device
-Multi-ledger support lets you keep separate books for different purposes while everything stays on the phone. There is no account to create, no internet requirement and no personal financial information sent anywhere.
+Multiple ledgers let you keep separate books for different purposes while everything stays on the phone. There is no account to create and no internet requirement for the tracker.
 - Separate ledgers on one phone
 - Works with no internet
 - No account required
-Related: All products (https://www.dronebugtech.shop/products); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
+Related: Open the BizAdvisor preview (https://biz-advisor.vercel.app); All products (https://www.dronebugtech.shop/products); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
 
 ---
 
-## ORGs — Organisational Report Gathering System
-URL: https://www.dronebugtech.shop/products/orgs
-Title: ORGs — Organisational Report Gathering System | DroneBug
-A unified desktop workspace for managing reports, files, departments and internal workflows, with AI-powered summaries and full-text search across an organisation's documents.
+## Business Copilot — reports and knowledge in one place
+URL: https://www.dronebugtech.shop/products/business-copilot
+Title: Business Copilot — Organisational Reports & AI Summaries | DroneBug
+A unified desktop workspace for organisational reports, files and internal workflows, with AI-powered summaries and fast search across a business’s documents.
 ### Reports and documents in one place
 Create, edit and track organisational reports with approval workflows. Organise files by folder and format, open them directly by path, and search across reports and documents with AI-powered summaries that shorten long material.
 - Report creation and approval workflows
@@ -428,7 +435,7 @@ Hierarchical department and subdepartment structures map to the way an organisat
 - Calendar and event planning
 
 ### Installed desktop application
-ORGs is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.
+Business Copilot is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.
 Related: AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); All products (https://www.dronebugtech.shop/products)
 
 ---
@@ -487,7 +494,7 @@ Offline does not mean isolated. A well-designed local tool should still produce 
 - A clear upgrade path without losing history
 
 ### Where DroneBug fits
-DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and FinVault are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
+DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
 Related: See the software (https://www.dronebugtech.shop/products); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); More guides (https://www.dronebugtech.shop/resources)
 
 ---

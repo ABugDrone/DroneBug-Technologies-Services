@@ -147,8 +147,8 @@ export default function Products() {
               { to: '/products/amirable-suite', name: 'Amirable Suite', desc: 'Hotel management for Windows — front desk, rooms, housekeeping, guests and billing.' },
               { to: '/products/golden-kobo-plus-ledger', name: 'Golden Kobo Plus Ledger', desc: 'A private offline ledger with one continuous book per business and dated reports.' },
               { to: '/products/mobile-ims-easybuy', name: 'ShamHalee EasyBuy Mobile IMS', desc: 'Offline Android point of sale, stock control and installment collections.' },
-              { to: '/products/finvault', name: 'FinVault', desc: 'Offline Android income and expense tracking in your preferred currency.' },
-              { to: '/products/orgs', name: 'ORGs', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
+              { to: '/products/bizadvisor', name: 'BizAdvisor', desc: 'Offline Android income and expense tracking with analysis. Live preview available.' },
+              { to: '/products/business-copilot', name: 'Business Copilot', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
               { to: '/products/jm-news-cms', name: 'JM News CMS', desc: 'Publishing platform with customisable themes and full editorial controls.' },
             ].map((item) => (
               <Link

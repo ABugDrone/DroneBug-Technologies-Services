@@ -119,8 +119,8 @@
           "h2": "Money, people and content tools",
           "body": "Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.",
           "bullets": [
-            "FinVault — offline Android income and expense tracker",
-            "ORGs — organisational report gathering with AI-powered summaries",
+            "BizAdvisor — offline Android income and expense tracker",
+            "Business Copilot — organisational report gathering with AI-powered summaries",
             "JM News CMS — content management with customisable themes"
           ]
         }
@@ -147,12 +147,12 @@
           "text": "ShamHalee EasyBuy Mobile IMS"
         },
         {
-          "href": "/products/finvault",
-          "text": "FinVault"
+          "href": "/products/bizadvisor",
+          "text": "BizAdvisor"
         },
         {
-          "href": "/products/orgs",
-          "text": "ORGs"
+          "href": "/products/business-copilot",
+          "text": "Business Copilot"
         },
         {
           "href": "/products/jm-news-cms",
@@ -642,7 +642,7 @@
       "sections": [
         {
           "h2": "Practical AI features we build",
-          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our ORGs report system already uses AI-powered summaries alongside full-text search.",
+          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot report system already uses AI-powered summaries alongside full-text search.",
           "bullets": [
             "Automatic summaries of reports and long documents",
             "Full-text search across internal records",
@@ -674,8 +674,8 @@
       ],
       "links": [
         {
-          "href": "/products/orgs",
-          "text": "ORGs — reports with AI-powered summaries"
+          "href": "/products/business-copilot",
+          "text": "Business Copilot — reports with AI-powered summaries"
         },
         {
           "href": "/solutions/custom-software-development",
@@ -1078,31 +1078,41 @@
       }
     },
     {
-      "route": "/products/finvault",
+      "route": "/products/bizadvisor",
       "kind": "product",
-      "availability": "Available by enquiry — demo and licence on request",
+      "availability": "Preview live — backend, model training and frontend polish in progress",
       "cta": {
-        "href": "/#contact",
-        "label": "Request access"
+        "href": "https://biz-advisor.vercel.app",
+        "label": "Open BizAdvisor preview"
       },
-      "title": "FinVault — Offline Income & Expense Tracker for Android | DroneBug",
-      "description": "FinVault is a completely offline Android expense and income tracker with calculator, analysis and multi-ledger support, showing your personal finances in your preferred country currency.",
-      "h1": "FinVault — offline income and expense tracker",
-      "lede": "A completely offline Android expense and income tracker, calculator and analysis tool. FinVault gives you a clear view of how your personal finances are being handled, in your own preferred country currency.",
+      "title": "BizAdvisor — Offline Business Money Tracking | DroneBug",
+      "description": "BizAdvisor is an offline Android income and expense tracker with built-in analysis and multiple ledgers. Live preview available while the backend and AI model are being developed.",
+      "h1": "BizAdvisor — business money tracking, reimagined",
+      "lede": "A live preview of BizAdvisor, the offline-first Android app for income, expenses and clear business insight. The backend, model training and frontend polish are still under way.",
       "sections": [
         {
-          "h2": "See where the money goes",
-          "body": "Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your personal finances without exporting anything to a service.",
+          "h2": "Track money without a connection",
+          "body": "Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your finances without exporting anything to a service.",
           "bullets": [
             "Income and expense tracking",
             "Built-in calculator",
-            "Personal finance analysis",
+            "Clear spending analysis",
             "Preferred country currency"
           ]
         },
         {
+          "h2": "What is being built now",
+          "body": "The live preview is available at biz-advisor.vercel.app. Work continues on the systems behind it, the model that will power the advice features, and the final screens. This page will be updated as each part is completed.",
+          "bullets": [
+            "Backend systems in progress",
+            "Model training under way",
+            "Frontend being polished",
+            "Preview available now"
+          ]
+        },
+        {
           "h2": "Multiple ledgers, one device",
-          "body": "Multi-ledger support lets you keep separate books for different purposes while everything stays on the phone. There is no account to create, no internet requirement and no personal financial information sent anywhere.",
+          "body": "Multiple ledgers let you keep separate books for different purposes while everything stays on the phone. There is no account to create and no internet requirement for the tracker.",
           "bullets": [
             "Separate ledgers on one phone",
             "Works with no internet",
@@ -1111,6 +1121,10 @@
         }
       ],
       "links": [
+        {
+          "href": "https://biz-advisor.vercel.app",
+          "text": "Open the BizAdvisor preview"
+        },
         {
           "href": "/products",
           "text": "All products"
@@ -1121,27 +1135,27 @@
         }
       ],
       "image": "/og-mypettytrading.png",
-      "imageAlt": "MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls",
+      "imageAlt": "BizAdvisor business money tracking app preview",
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "MobileApplication",
-        "name": "FinVault",
+        "name": "BizAdvisor",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Android"
       }
     },
     {
-      "route": "/products/orgs",
+      "route": "/products/business-copilot",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "ORGs — Organisational Report Gathering System | DroneBug",
-      "description": "ORGs is a desktop report gathering and file management system with department workflows, AI-powered summaries, full-text search, attendance tracking and internal messaging.",
-      "h1": "ORGs — Organisational Report Gathering System",
-      "lede": "A unified desktop workspace for managing reports, files, departments and internal workflows, with AI-powered summaries and full-text search across an organisation's documents.",
+      "title": "Business Copilot — Organisational Reports & AI Summaries | DroneBug",
+      "description": "Business Copilot is a desktop workspace for reports, files, departments and internal workflows, with AI-powered summaries and full-text search.",
+      "h1": "Business Copilot — reports and knowledge in one place",
+      "lede": "A unified desktop workspace for organisational reports, files and internal workflows, with AI-powered summaries and fast search across a business’s documents.",
       "sections": [
         {
           "h2": "Reports and documents in one place",
@@ -1165,7 +1179,7 @@
         },
         {
           "h2": "Installed desktop application",
-          "body": "ORGs is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.",
+          "body": "Business Copilot is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.",
           "bullets": []
         }
       ],
@@ -1184,7 +1198,7 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "SoftwareApplication",
-        "name": "ORGs — Organisational Report Gathering System",
+        "name": "Business Copilot — Organisational Report Workspace",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, macOS, Linux"
       }
@@ -1332,7 +1346,7 @@
         },
         {
           "h2": "Where DroneBug fits",
-          "body": "DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and FinVault are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
+          "body": "DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
           "bullets": []
         }
       ],

@@ -69,10 +69,12 @@ export default function ContentPage({ page }: { page: SitePage }) {
           <h2 className="text-lg font-semibold text-zinc-900 dark:text-white mb-4">Explore more</h2>
           <div className="flex flex-wrap gap-2.5">
             {page.links.map((link) =>
-              link.href.startsWith('/#') ? (
+              link.href.startsWith('/#') || link.href.startsWith('http') ? (
                 <a
                   key={link.href}
                   href={link.href}
+                  target={link.href.startsWith('http') ? '_blank' : undefined}
+                  rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 rounded-full hover:bg-sky-100 dark:hover:bg-sky-900/50 transition-colors"
                 >
                   {link.text} <ArrowRight size={14} />

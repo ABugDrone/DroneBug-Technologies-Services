@@ -112,7 +112,7 @@ function routeSchema(page) {
         '@type': 'ListItem',
         position: index + 1,
         name: link.text,
-        url: link.href.startsWith('/#') ? `${SITE}/` : `${SITE}${link.href}`,
+        url: link.href.startsWith('http') ? link.href : link.href.startsWith('/#') ? `${SITE}/` : `${SITE}${link.href}`,
       })),
     });
   }
@@ -260,7 +260,7 @@ URL: ${SITE}${page.route}
 Title: ${page.title}
 ${page.lede}
 ${page.sections.map((section) => `### ${section.h2}\n${section.body}${section.bullets?.length ? `\n${section.bullets.map((b) => `- ${b}`).join('\n')}` : ''}`).join('\n\n')}
-Related: ${page.links.map((link) => `${link.text} (${SITE}${link.href.startsWith('/#') ? link.href.slice(1) : link.href})`).join('; ')}
+Related: ${page.links.map((link) => `${link.text} (${link.href.startsWith('http') ? link.href : `${SITE}${link.href.startsWith('/#') ? link.href.slice(1) : link.href}`})`).join('; ')}
 `,
   )
   .join('\n---\n\n')}
