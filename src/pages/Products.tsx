@@ -136,6 +136,42 @@ export default function Products() {
             </div>
           </motion.div>
         </div>
+
+        <div className="mt-14">
+          <h2 className="text-2xl sm:text-3xl font-bold text-zinc-900 dark:text-white mb-2">More software by DroneBug</h2>
+          <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-6">
+            Focused tools for hospitality, ledgers, Android retail, personal finance, reporting and publishing.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { to: '/products/amirable-suite', name: 'Amirable Suite', desc: 'Hotel management for Windows — front desk, rooms, housekeeping, guests and billing.' },
+              { to: '/products/golden-kobo-plus-ledger', name: 'Golden Kobo Plus Ledger', desc: 'A private offline ledger with one continuous book per business and dated reports.' },
+              { to: '/products/mobile-ims-easybuy', name: 'ShamHalee EasyBuy Mobile IMS', desc: 'Offline Android point of sale, stock control and installment collections.' },
+              { to: '/products/finvault', name: 'FinVault', desc: 'Offline Android income and expense tracking in your preferred currency.' },
+              { to: '/products/orgs', name: 'ORGs', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
+              { to: '/products/jm-news-cms', name: 'JM News CMS', desc: 'Publishing platform with customisable themes and full editorial controls.' },
+            ].map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="group block rounded-2xl border border-white/30 dark:border-white/10 bg-white/60 dark:bg-[#07161d]/70 p-5 hover:bg-white/80 dark:hover:bg-[#0b2029]/80 transition-colors"
+              >
+                <h3 className="text-base font-semibold text-zinc-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400">
+                  {item.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{item.desc}</p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link to="/solutions" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full">
+              Explore solutions
+            </Link>
+            <Link to="/resources" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 rounded-full">
+              Read the guides
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );

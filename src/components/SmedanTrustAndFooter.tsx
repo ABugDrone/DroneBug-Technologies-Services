@@ -146,7 +146,10 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
                 &copy; {new Date().getFullYear()} {BRAND.shortName}. All rights reserved.
               </span>
             </div>
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+              <Link to="/solutions" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Solutions</Link>
+              <Link to="/products" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Products</Link>
+              <Link to="/resources" className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Guides</Link>
               <Link
                 to="/documentation"
                 className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"

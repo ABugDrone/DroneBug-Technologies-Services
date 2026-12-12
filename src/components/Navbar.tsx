@@ -101,16 +101,46 @@ export default function Navbar({
                         <span className="block text-sm font-semibold text-zinc-900 dark:text-white">MyPettyTrading</span>
                         <span className="block text-xs text-zinc-500 dark:text-zinc-400">Android Pocket Bookkeeper · Available</span>
                       </Link>
+                      <Link
+                        to="/products/amirable-suite"
+                        onClick={() => setProdOpen(false)}
+                        className="block px-4 py-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+                      >
+                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">Amirable Suite</span>
+                        <span className="block text-xs text-zinc-500 dark:text-zinc-400">Hotel Management · Windows</span>
+                      </Link>
+                      <Link
+                        to="/products/golden-kobo-plus-ledger"
+                        onClick={() => setProdOpen(false)}
+                        className="block px-4 py-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+                      >
+                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">Golden Kobo Plus Ledger</span>
+                        <span className="block text-xs text-zinc-500 dark:text-zinc-400">Offline Business Ledger</span>
+                      </Link>
+                      <Link
+                        to="/products/mobile-ims-easybuy"
+                        onClick={() => setProdOpen(false)}
+                        className="block px-4 py-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+                      >
+                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">ShamHalee EasyBuy Mobile IMS</span>
+                        <span className="block text-xs text-zinc-500 dark:text-zinc-400">Android POS &amp; Installment Ledger</span>
+                      </Link>
+                      <Link
+                        to="/products"
+                        onClick={() => setProdOpen(false)}
+                        className="block px-4 py-3 rounded-xl bg-sky-50 dark:bg-sky-900/30 transition-colors"
+                      >
+                        <span className="block text-sm font-semibold text-sky-700 dark:text-sky-300">All software →</span>
+                      </Link>
                     </div>
                   </motion.div>
                 )}
               </AnimatePresence>
             </div>
+            <NavLink to="/solutions" className={linkCls}>Solutions</NavLink>
+            <NavLink to="/resources" className={linkCls}>Guides</NavLink>
             <NavLink to="/partners" className={linkCls}>Partners</NavLink>
             <NavLink to="/documentation" className={linkCls}>Docs</NavLink>
-            <button onClick={() => goAnchor('#solutions')} className="px-2 lg:px-3 py-1.5 text-sm text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
-              Solutions
-            </button>
             <button onClick={() => goAnchor('#pricing')} className="px-2 lg:px-3 py-1.5 text-sm text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
               Pricing
             </button>
@@ -178,6 +208,21 @@ export default function Navbar({
               <Link to="/products/mypettytrading" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
                 MyPettyTrading — Available
               </Link>
+              <Link to="/solutions" onClick={() => setMobileOpen(false)} className="text-lg font-medium text-zinc-800 dark:text-zinc-200 py-3 border-b border-zinc-200 dark:border-zinc-800">
+                Solutions
+              </Link>
+              <Link to="/resources" onClick={() => setMobileOpen(false)} className="text-lg font-medium text-zinc-800 dark:text-zinc-200 py-3 border-b border-zinc-200 dark:border-zinc-800">
+                Guides &amp; resources
+              </Link>
+              <Link to="/products/amirable-suite" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
+                Amirable Suite — Hotel Management
+              </Link>
+              <Link to="/products/golden-kobo-plus-ledger" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
+                Golden Kobo Plus Ledger
+              </Link>
+              <Link to="/products/mobile-ims-easybuy" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
+                ShamHalee EasyBuy Mobile IMS
+              </Link>
               <Link to="/partners" onClick={() => setMobileOpen(false)} className="text-lg font-medium text-zinc-800 dark:text-zinc-200 py-3 border-b border-zinc-200 dark:border-zinc-800">
                 Our Partners
               </Link>
@@ -185,7 +230,6 @@ export default function Navbar({
                 Documentation
               </Link>
               {[
-                { label: 'Solutions', hash: '#solutions' },
                 { label: 'Pricing', hash: '#pricing' },
                 { label: 'FAQ', hash: '#faq' },
                 { label: 'Contact', hash: '#contact' },

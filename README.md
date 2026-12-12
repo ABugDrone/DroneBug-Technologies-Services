@@ -49,10 +49,19 @@ src/
 │   ├── SmedanTrustAndFooter.tsx
 │   ├── PaymentModal.tsx
 │   └── ui/               # shadcn/ui
-├── data/dronebugData.ts  # BRAND, SOCIAL_LINKS, STATS, SERVICES, PRICING_TIERS, PAYMENT_CHANNELS
+├── data/
+│   ├── dronebugData.ts   # BRAND, SOCIAL_LINKS, STATS, SERVICES, PRICING_TIERS, PAYMENT_CHANNELS
+│   ├── productsData.ts   # product metadata, feature chapters, partner logo registry
+│   ├── siteContent.json  # single source of truth for every SEO page and product page
+│   └── siteContent.ts    # typed access to siteContent.json
+├── pages/
+│   ├── ContentPage.tsx   # shared renderer for solutions, products and guide pages
+│   └── ...               # dedicated pages for Home, Products, DIRMS, DSMS, etc.
 ├── lib/utils.ts
 ├── App.tsx
 └── main.tsx
+
+scripts/prerender-routes.mjs  # per-route HTML, schema, sitemap, llms.txt, llms-full.txt
 ```
 
 Key config:
@@ -104,8 +113,10 @@ vercel domains add www.dronebugtech.shop
 
 ```bash
 curl -I https://www.dronebugtech.shop/robots.txt          # Sitemap: https://www.dronebugtech.shop/sitemap.xml
-curl https://www.dronebugtech.shop/sitemap.xml             # 5 URLs
-curl https://www.dronebugtech.shop/llms.txt                # AI crawlable markdown
+curl https://www.dronebugtech.shop/sitemap.xml             # 23 URLs with image entries and real lastmod dates
+curl https://www.dronebugtech.shop/llms.txt                # AI crawlable index
+curl https://www.dronebugtech.shop/llms-full.txt           # full text of every page, generated at build
+curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o '<h1>[^<]*<' # real HTML content
 # View Source → <link rel="canonical"> + <meta property="og:image"> = www.dronebugtech.shop/og-card.png
 # Rich Results: https://search.google.com/test/rich-results
 # OG: https://www.opengraph.xyz/  https://cards-dev.twitter.com/validator
@@ -113,6 +124,7 @@ curl https://www.dronebugtech.shop/llms.txt                # AI crawlable markdo
 
 ## Version history
 
+- 2026-12-12 Global search visibility release. Every route now ships real, crawler-visible HTML with headings, body copy and internal links instead of an empty application shell. Added four solution pages (custom software development, AI-powered applications, inventory and records management, hotel management), six product pages drawn from verified ABugDrone repositories (Amirable Suite, Golden Kobo Plus Ledger, ShamHalee EasyBuy Mobile IMS, FinVault, ORGs, JM News CMS) and three practical buying guides, with navigation and footer links throughout. Schema is now scoped per page: false site search and invalid homepage breadcrumbs removed, LocalBusiness and Worldwide service area added, and product, service, article, collection and how-to schemas generated per route. Sitemap, llms.txt and llms-full.txt are generated from one content model at build time; llms-full.txt grew from 3.6 KB to 42 KB. Supplied logos and screenshots were re-encoded to WebP at display size without redrawing, cutting image payload from 43.2 MB to 1.4 MB and total dist from 59 MB to 21 MB.
 - 2026-12-09 Social previews rebuilt at 1200x630 from the supplied artwork, with a clean 512x512 schema logo, refreshed OG/Twitter copy, alt text and theme colours; per-product cards for DIRMS, DSMS and MyPettyTrading.
 - 2026-12-09 Brand refresh: latest DroneBug rebrand logo applied across the header, hero, footer and social preview. Light and dark themes retuned to the logo's cyan, teal, lime and deep-navy palette, with tighter logo presentation and calmer surfaces. Homepage slogan and value proposition rewritten. DIRMS updated to v2.1.0 Storebox with six additional annotated feature screens; four new partner logos added.
 - 2026-11-19 AdMob and Play verification: `app-ads.txt` published at the root; privacy policy expanded with SDK, consent, data and permission detail.

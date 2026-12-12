@@ -12,7 +12,7 @@
     <title>DroneBug Technologies & Services — Precision Systems, Simplified Workflows</title>
     <meta name="description" content="DroneBug Technologies & Services: lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and expert consultancy. We cut costs, eliminate busywork and accelerate growth with powerful, effortless automation." />
     <meta name="author" content="DroneBug Technologies & Services" />
-    <meta name="keywords" content="DroneBug, dronebugtech, SMEDAN verified, Yola tech support, Adamawa tech company, freelance tech support Nigeria, hybrid tech support, in-person tech support Yola, online tech services, Nigeria software development, desktop applications, offline AI, machine learning, React Next.js, mobile app development, tech consultancy" />
+    <meta name="keywords" content="custom software development company, software development services, AI powered apps, AI application development, desktop application development, Android app development, mobile app development, inventory management software, point of sale software, sales and records management, hotel management software, offline business software, bookkeeping app, business automation, DroneBug Technologies" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow" />
@@ -60,7 +60,7 @@
     <meta name="apple-mobile-web-app-title" content="DroneBug" />
 
     <!-- Structured Data — Organization -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" data-schema="global">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -70,6 +70,7 @@
       "url": "https://www.dronebugtech.shop/",
       "logo": "https://www.dronebugtech.shop/logo.png",
       "image": "https://www.dronebugtech.shop/og-card.png",
+      "areaServed": ["NG", "Worldwide"],
       "description": "DroneBug Technologies & Services: lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy. We cut costs, eliminate busywork and accelerate growth with powerful, effortless automation.",
       "foundingDate": "2016",
       "email": "dronebugtechnologies@gmail.com",
@@ -91,8 +92,37 @@
     }
     </script>
 
-    <!-- Structured Data — Website + SearchAction -->
-    <script type="application/ld+json">
+    <!-- Structured Data — Local business -->
+    <script type="application/ld+json" data-schema="global">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "@id": "https://www.dronebugtech.shop/#localbusiness",
+      "name": "DroneBug Technologies & Services",
+      "url": "https://www.dronebugtech.shop/",
+      "image": "https://www.dronebugtech.shop/logo.png",
+      "telephone": "+2347035716349",
+      "email": "dronebugtechnologies@gmail.com",
+      "priceRange": "NGN",
+      "parentOrganization": { "@id": "https://www.dronebugtech.shop/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Yola",
+        "addressRegion": "Adamawa",
+        "addressCountry": "NG"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Yola" },
+        { "@type": "AdministrativeArea", "name": "Adamawa State" },
+        { "@type": "Country", "name": "Nigeria" },
+        { "@type": "Place", "name": "Worldwide" }
+      ],
+      "availableLanguage": ["en", "ha"]
+    }
+    </script>
+
+    <!-- Structured Data — Website -->
+    <script type="application/ld+json" data-schema="global">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
@@ -100,26 +130,21 @@
       "url": "https://www.dronebugtech.shop/",
       "name": "DroneBug Technologies & Services",
       "publisher": { "@id": "https://www.dronebugtech.shop/#organization" },
-      "inLanguage": "en-NG",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://www.dronebugtech.shop/#search?query={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "inLanguage": "en-NG"
     }
     </script>
 
     <!-- Structured Data — Services -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" data-schema="home-only">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
       "name": "DroneBug Services",
       "itemListElement": [
-        { "@type": "Service", "position": 1, "name": "Desktop Applications", "description": "Lightweight, cost-cutting desktop tools — offline-first, minimal footprint, cross-platform.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" }, "areaServed": "NG" },
-        { "@type": "Service", "position": 2, "name": "AI & ML Solutions", "description": "Custom AI models and smart automation — online and fully offline inference.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
-        { "@type": "Service", "position": 3, "name": "Mobile Development", "description": "Native & cross-platform React Native / Flutter apps with push, offline sync, store deployment.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
-        { "@type": "Service", "position": 4, "name": "Fullstack Web", "description": "React / Next.js web apps — real-time data, responsive, SEO optimized.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
+        { "@type": "Service", "position": 1, "name": "Desktop Applications", "description": "Lightweight, cost-cutting desktop tools that work completely offline.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" }, "areaServed": "NG" },
+        { "@type": "Service", "position": 2, "name": "AI & ML Solutions", "description": "Smart automation and AI features that can run with no internet.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
+        { "@type": "Service", "position": 3, "name": "Mobile Development", "description": "Android and iPhone apps with notifications, local records and store deployment.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
+        { "@type": "Service", "position": 4, "name": "Fullstack Web", "description": "Fast, responsive websites and customer portals that work on every device.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
         { "@type": "Service", "position": 5, "name": "Branding & Design", "description": "Logo, UI/UX, brand guidelines, marketing collateral.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } },
         { "@type": "Service", "position": 6, "name": "Tech Education", "description": "Contract AI/ML & software engineering training — workshops, curriculum, mentorship.", "provider": { "@id": "https://www.dronebugtech.shop/#organization" } }
       ]
@@ -127,7 +152,7 @@
     </script>
 
     <!-- Structured Data — Offers (Pricing) -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" data-schema="home-only">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -141,7 +166,7 @@
     </script>
 
     <!-- Structured Data — FAQPage -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" data-schema="home-only">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -157,7 +182,7 @@
     </script>
 
     <!-- Structured Data — Products (DIRMS + DSMS) -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" data-schema="home-only">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -187,19 +212,6 @@
     }
     </script>
 
-    <!-- Structured Data — Breadcrumbs -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dronebugtech.shop/" },
-        { "@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://www.dronebugtech.shop/#solutions" },
-        { "@type": "ListItem", "position": 3, "name": "Pricing", "item": "https://www.dronebugtech.shop/#pricing" },
-        { "@type": "ListItem", "position": 4, "name": "Contact", "item": "https://www.dronebugtech.shop/#contact" }
-      ]
-    }
-    </script>
   </head>
   <body>
     <div id="root"></div>

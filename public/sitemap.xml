@@ -1,35 +1,233 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.dronebugtech.shop/</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/products</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/products/dirms</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/products/dsms</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dsms.png</image:loc>
+      <image:title>DSMS — DroneBug Sheets Management System</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/products/mypettytrading</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-mypettytrading.png</image:loc>
+      <image:title>MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/privacy-policy</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/partners</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.dronebugtech.shop/documentation</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/custom-software-development</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/ai-powered-applications</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/inventory-management-software</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/hotel-management-software</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/amirable-suite</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/golden-kobo-plus-ledger</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/mobile-ims-easybuy</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-mypettytrading.png</image:loc>
+      <image:title>MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/finvault</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-mypettytrading.png</image:loc>
+      <image:title>MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/orgs</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/jm-news-cms</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/hotel-management-software-checklist</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-card.png</image:loc>
+      <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
+    </image:image>
   </url>
 </urlset>

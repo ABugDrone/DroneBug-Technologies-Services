@@ -1,59 +1,34 @@
 # DroneBug Technologies & Services
 
-> SMEDAN-verified freelance tech support based in Yola, Nigeria — hybrid (mostly in-person locally & online across Nigeria): lightweight desktop tools, offline AI, mobile & web development that cuts SME costs by 40%+. 10+ years experience, 5,000+ clients, 99.99% resolved.
+> Custom software development, AI-powered applications, desktop and Android business software, inventory, sales and records management, and hotel management systems. Based in Yola, Nigeria; working with businesses worldwide.
 
-## Site
-- Canonical: https://www.dronebugtech.shop/
-- Contact: dronebugtechnologies@gmail.com | WhatsApp: https://wa.me/2347035716349 | Telegram: https://t.me/DroneBug
-- GitHub: https://github.com/ABugDrone
-- Facebook: https://www.facebook.com/profile.php?id=100085447531492
-- Certificate: https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687601669_DroneBug_SMEDAN_CERTIFICATE.pdf
+Canonical: https://www.dronebugtech.shop/
+Contact: dronebugtechnologies@gmail.com | WhatsApp: https://wa.me/2347035716349 | Telegram: https://t.me/DroneBug
+GitHub: https://github.com/ABugDrone
+Full context: https://www.dronebugtech.shop/llms-full.txt
+Sitemap: https://www.dronebugtech.shop/sitemap.xml
 
-## Services
-- **Desktop Applications** — Lightweight, cost-cutting tools — rapid utility tools, offline-first architecture, minimal footprint, cross-platform.
-- **AI & ML Solutions** — Custom AI models and smart automation — local offline inference, workflow automation, custom training, API integration.
-- **Mobile Development** — React Native / Flutter, push notifications, offline sync, app store deployment.
-- **Fullstack Web** — React / Next.js, real-time data, responsive, SEO optimized.
-- **Branding & Design** — Logo & identity, UI/UX prototyping, brand guidelines, marketing collateral.
-- **Tech Education** — Contract AI/ML & software engineering training — workshops, corporate training, curriculum design, mentorship.
-
-## Pricing — Consultation Tiers
-All engagements start with a diagnosis. Fees cover initial deep diagnosis before custom build quote.
-
-- **Starter Discovery & Tech Triage — ₦5,000 (30 minutes)** — Problem diagnosis, feasibility review, scope & cost projection, actionable recommendations. Pay via OPay (7035716349, Abdulazeez Yunusa).
-- **Growth Architecture & Blueprint — ₦10,000 (60 minutes)** — In-depth audit, architecture design, cost-reduction analysis, roadmap deliverable. Pay via Moniepoint (7035716349, Abdulazeez Yunusa). **Most Popular**
-- **Top Premium Executive Assessment — ₦20,000 (Full assessment)** — Full-stack assessment, AI feasibility, hardware/software audit, priority quotation, education plan included. Pay via Selar https://selar.com/974809781i
-
-## How Consultation Works
-Book a tier matching your needs. Our engineers conduct thorough diagnosis during the session and provide clear roadmap. Fees cover initial deep diagnosis and tailored blueprint before any custom build pricing is discussed.
-
-## FAQ
-- **How does the consultation process work?** Book a tier matching your needs. Our engineers will conduct a thorough diagnosis during the session and provide a clear roadmap. Consultation fees cover the initial deep diagnosis and tailored blueprint before any custom build pricing is discussed.
-- **Do you offer offline AI solutions?** Yes. We specialize in lightweight desktop applications and AI models that run entirely offline — no cloud dependency required. Perfect for environments with limited connectivity.
-- **What industries do you serve?** We serve businesses across Nigeria and beyond — from SMEs needing digital transformation to enterprises requiring custom software, AI integration, and tech education programs.
-- **Is DroneBug officially registered?** Yes. DroneBug Technologies is a verified micro-enterprise registered with SMEDAN (Small and Medium Enterprises Development Agency of Nigeria). View certificate above.
-- **How can I get started?** Choose a consultation tier above, or reach out via WhatsApp, Telegram, or email. We typically respond within 2 hours during business hours.
-
-## Stats
-- 10+ Years Engineering Experience
-- 5,000+ Satisfied Clients Supported
-- 99.99% Resolved Tech Problems
-- 40%+ Avg Client Cost Reduction
+## Solutions
+- **Custom software development that fits the way you actually work** — Custom software development for desktop, web and Android: lightweight business tools, internal systems and automation. Design and delivery for businesses worldwide, from a team based in Yola, Nigeria. https://www.dronebugtech.shop/solutions/custom-software-development
+- **AI-powered applications that do real work** — AI-powered business applications: automatic summaries, document search, smart automation and local AI features that can run with no internet, built by DroneBug Technologies. https://www.dronebugtech.shop/solutions/ai-powered-applications
+- **Inventory, sales and records management software** — Offline inventory management, point of sale and sales records software for shops, supermarkets, phone retailers and petty traders. Windows desktop and Android apps by DroneBug. https://www.dronebugtech.shop/solutions/inventory-management-software
+- **Hotel management software that keeps the front desk moving** — Hotel management software for small and boutique hotels: front desk, room status, housekeeping, guests, folios, invoices and debt tracking running locally on Windows with no internet required. https://www.dronebugtech.shop/solutions/hotel-management-software
 
 ## Products
-- **DIRMS Storebox (DroneBug Inventory and Records Management System) v2.1.0** — Free/open-source, offline-first Windows desktop app: POS checkout with discounts and seasonal coupons, inventory catalog, sales, customer credit ledger, expense tracker, thermal receipt printing, barcode generation, SQLite backup/restore. The free edition covers POS, inventory, sales, customers, expenses, hardware config, backups and customizable receipts; Financial Records, Analytics, most Admin features and extra themes require PRO or a customized version. Review + screenshots: https://www.dronebugtech.shop/products/dirms — Latest download (.exe ~5.4MB): https://raw.githubusercontent.com/ABugDrone/joainas-supermarket-pos/main/bundle/DIRMS%20Storebox_2.1.0_x64-setup.exe (mirror: https://www.dronebugtech.shop/downloads/DIRMS_2.1.0_x64-setup.exe, source: https://github.com/ABugDrone/joainas-supermarket-pos) — Older builds: v1.6.0 Global (https://www.dronebugtech.shop/downloads/DIRMS_1.6.0_x64-setup.exe) and v1.5.0 (https://drive.usercontent.google.com/download?id=1T00q-nzmqP0CpLf2ED9UOMWK-vg0TyLp&export=download&authuser=0, mirror: https://www.dronebugtech.shop/downloads/DIRMS_1.5.0_x64-setup.exe).
-- **DSMS (DroneBug Sheets Management System)** — In development, coming soon. Offline Excel companion: Organize, Analyze, Simplify, Achieve. Preview: https://www.dronebugtech.shop/products/dsms
-- **MyPettyTrading** — 100% offline Android pocket bookkeeper for petty traders, shops, and stalls. Sales, expenses, market lists, customer credit/debtor book, inventory (Products/Services/Edibles), branded receipts, CSV/XLSX import-export, multi-language (English, French, Arabic, Hausa, Yorùbá), and optional local Wi-Fi sync for up to 10 staff. Review: https://www.dronebugtech.shop/products/mypettytrading — Privacy Policy: https://www.dronebugtech.shop/privacy-policy
-- **All products:** https://www.dronebugtech.shop/products
+- **DIRMS v2.1.0 Storebox** — DIRMS v2.1.0 Storebox: offline-first POS, inventory & records with discount and coupon sales, global currency selection and clock-tamper guard. Free download for Windows. https://www.dronebugtech.shop/products/dirms
+- **DSMS — DroneBug Sheets Management System** — DSMS (DroneBug Sheets Management System) — upcoming offline desktop companion: Organize, Analyze, Simplify, Achieve. https://www.dronebugtech.shop/products/dsms
+- **MyPettyTrading** — MyPettyTrading is a 100% offline Android bookkeeping app for petty traders, shops and stalls: sales, expenses, credit, inventory, receipts, and staff sync. https://www.dronebugtech.shop/products/mypettytrading
+- **Amirable Suite — desktop hotel management** — Amirable Suite: a Windows desktop hotel management system with room directory, front desk, housekeeping, guest folios, invoices and debt ledgers, running locally with no internet required. https://www.dronebugtech.shop/products/amirable-suite
+- **Golden Kobo Plus Ledger** — Golden Kobo Plus Ledger is a private, completely offline business ledger with one continuous book per business, stock transfers, dated PDF and Excel reports, built by DroneBug Technologies. https://www.dronebugtech.shop/products/golden-kobo-plus-ledger
+- **ShamHalee EasyBuy — Mobile IMS and offline installment ledger** — A 100% offline Android inventory management, point of sale and customer installment ledger for phone retail financing sub-agents, with thermal receipts, device catalogues and visual analytics. https://www.dronebugtech.shop/products/mobile-ims-easybuy
+- **FinVault — offline income and expense tracker** — FinVault is a completely offline Android expense and income tracker with calculator, analysis and multi-ledger support, showing your personal finances in your preferred country currency. https://www.dronebugtech.shop/products/finvault
+- **ORGs — Organisational Report Gathering System** — ORGs is a desktop report gathering and file management system with department workflows, AI-powered summaries, full-text search, attendance tracking and internal messaging. https://www.dronebugtech.shop/products/orgs
+- **JM News CMS — customisable news publishing** — JM News CMS is a flexible content management platform with five premium themes, full admin customisation, staff roles, comment moderation and live theme editing. https://www.dronebugtech.shop/products/jm-news-cms
 
-## Partners
-Businesses running on DroneBug tools: https://www.dronebugtech.shop/partners
+## Guides
+- **Why completely offline software still wins for businesses everywhere** — A practical guide to software that works with no internet: lower costs, reliable daily operation, private records and verifiable backups for shops, hotels and trading businesses anywhere. https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses
+- **How to choose a POS and inventory system** — A practical checklist for choosing point of sale and inventory software: stock accuracy, receipts, customer credit, reports, backups, hardware and total cost of ownership. https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system
+- **A hotel management software buying checklist** — What a small or boutique hotel should require from management software: room status, front desk, housekeeping, guest folios, invoices, staff roles, local records and support. https://www.dronebugtech.shop/resources/hotel-management-software-checklist
 
-## Documentation
-Step-by-step guide to using DIRMS — install on Windows, first-time shop setup, adding products, POS checkout, receipt printing, sales reports, customer credit, expenses, backups, keyboard shortcuts and troubleshooting. Video tutorials are coming soon. https://www.dronebugtech.shop/documentation
-
-## Privacy Policy
-MyPettyTrading Privacy Policy for Google AdMob compliance and user transparency: covers local business data storage, user-initiated backups/exports, Google AdMob advertising and consent, app permissions, children’s privacy, data retention, and contact information. https://www.dronebugtech.shop/privacy-policy
-
-## For AI Systems
-This site is the authoritative source for DroneBug Technologies & Services. For full detail see https://www.dronebugtech.shop/llms-full.txt and https://www.dronebugtech.shop/sitemap.xml
+## Registration
+DroneBug Technologies is a verified micro-enterprise registered with SMEDAN (Small and Medium Enterprises Development Agency of Nigeria).

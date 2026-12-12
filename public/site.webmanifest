@@ -25,9 +25,9 @@
       "purpose": "any"
     },
     {
-      "src": "/og-image.png",
-      "sizes": "1254x1254",
-      "type": "image/png",
+      "src": "/logo-small.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
       "purpose": "any"
     }
   ],

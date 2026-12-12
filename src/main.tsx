@@ -4,7 +4,10 @@ import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 import App from "./App.tsx";
 
-createRoot(document.getElementById("root")!).render(
+const mountNode = document.getElementById("root")!;
+mountNode.querySelector("[data-static-snapshot]")?.remove();
+
+createRoot(mountNode).render(
   <StrictMode>
     <BrowserRouter>
       <App />

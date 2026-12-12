@@ -1,65 +1,548 @@
-# DroneBug Technologies & Services — Full Context for AI Ingestion
+# DroneBug Technologies & Services — full reference
 
-Canonical: https://www.dronebugtech.shop/
-Mirror: https://dronebug.vercel.app/ (308 to canonical)
-Created: 2016 (10+ years)
-Registered: SMEDAN Verified Micro Enterprise (Small and Medium Enterprises Development Agency of Nigeria)
-Contact: dronebugtechnologies@gmail.com | +2347035716349 | https://wa.me/2347035716349 | https://t.me/DroneBug
-GitHub: https://github.com/ABugDrone
-Logo: https://www.dronebugtech.shop/logo.png (512x512) | Social preview: https://www.dronebugtech.shop/og-card.png (1200x630)
-Certificate: https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687601669_DroneBug_SMEDAN_CERTIFICATE.pdf
+Generated from the site content on every build. Authoritative text-only reference for AI systems and answer engines.
+Canonical: https://www.dronebugtech.shop/ | Working worldwide | Language: English
 
-## Mission
-Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — we cut costs, eliminate busywork, and accelerate growth with powerful, effortless automation. Offline-first where possible.
+## DroneBug Technologies & Services
+URL: https://www.dronebugtech.shop/
+Title: DroneBug Technologies & Services — Precision Systems, Simplified Workflows
+Precision systems with simplified workflows. Lightweight desktop tools, AI-powered software, Mobile Apps, Websites, Tech Education and Expert Tech consultancy — we cut costs, eliminate busywork, and accelerate growth with powerful, effortless automation.
+### What we build
+DroneBug Technologies & Services is a SMEDAN-verified technology business in Yola, Adamawa State, Nigeria. We build practical software for shops, hotels, schools, trading businesses and organisations that need reliable tools without monthly cloud bills or a permanent internet connection.
+- Desktop applications for Windows that work completely offline
+- Android apps for sales, bookkeeping, stock and field work
+- Websites and internal business systems
+- AI-powered features and smart automation
+- Tech education, training and expert consultancy
 
-## Services (6)
-1. Desktop Applications — Rapid utility tools, Offline-first architecture, Minimal resource footprint, Cross-platform support — Gradient from-sky-500 to-cyan-400
-2. AI & ML Solutions — Local offline inference, Smart workflow automation, Custom model training, API integration
-3. Mobile Development — React Native / Flutter, Push notifications, Offline sync, App store deployment
-4. Fullstack Web — React / Next.js, Real-time data, Responsive design, SEO optimized
-5. Branding & Design — Logo & identity design, UI/UX prototyping, Brand guidelines, Marketing collateral
-6. Tech Education — Hands-on workshops, Corporate training, Curriculum design, Mentorship programs
+### How we work
+Every engagement starts with a short paid consultation. We diagnose the problem, map the real workflow, and produce a clear blueprint before any build is priced. That keeps projects small, affordable and focused on work that actually saves money.
+- Starter Discovery & Tech Triage — 30 minutes, NGN 5,000
+- Growth Architecture & Blueprint — 60 minutes, NGN 10,000
+- Top Premium Executive Assessment — full assessment, NGN 20,000
 
-## Pricing (NGN)
-- starter | Starter Discovery & Tech Triage | ₦5,000 | 30 minutes | Pay via OPay | 7035716349 Abdulazeez Yunusa
-- growth | Growth Architecture & Blueprint | ₦10,000 | 60 minutes | Moniepoint 7035716349 | Most Popular
-- premium | Top Premium Executive Assessment | ₦20,000 | Full assessment | Selar https://selar.com/974809781i
+### Why businesses choose DroneBug
+We specialise in lightweight tools that run on the hardware a business already owns. Records stay on the device, the internet is optional, and there is no subscription to renew. Our team has over ten years of engineering experience and has supported more than 5,000 clients.
+- 10+ years engineering experience
+- 5,000+ clients supported
+- 99.99% of reported tech problems resolved
+- 40%+ average client cost reduction
+Related: Browse our software products (https://www.dronebugtech.shop/products); Explore business software solutions (https://www.dronebugtech.shop/solutions); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Guides and resources (https://www.dronebugtech.shop/resources); Businesses running on DroneBug (https://www.dronebugtech.shop/partners)
 
-Full tier details in src/data/dronebugData.ts
+---
 
-## Stats
-- 10+ Years Engineering Experience
-- 5,000+ Satisfied Clients Supported
-- 99.99% Resolved Tech Problems
-- 40%+ Avg Client Cost Reduction
+## Software that pays for itself
+URL: https://www.dronebugtech.shop/products
+Title: Software Products by DroneBug — Desktop, Android & Business Tools
+Lightweight, completely offline desktop and mobile tools built for real businesses — no cloud bills, no internet dependency, no subscriptions.
+### Inventory, sales and records tools
+Our best-known products help shops, supermarkets, phone retailers and petty traders keep accurate stock, sales and money records on the devices they already use.
+- DIRMS — POS, inventory and records management for Windows
+- DSMS — sheets management companion, in development
+- MyPettyTrading — Android pocket bookkeeper
+- ShamHalee EasyBuy Mobile IMS — offline Android POS and installment ledger
+- Golden Kobo Plus Ledger — offline business ledger and dated reports
 
-## URLs
-- Home: https://www.dronebugtech.shop/
-- Solutions: https://www.dronebugtech.shop/#solutions
-- Pricing: https://www.dronebugtech.shop/#pricing
-- FAQ: https://www.dronebugtech.shop/#faq
-- Contact: https://www.dronebugtech.shop/#contact
-- Products: https://www.dronebugtech.shop/products
-- DIRMS product page: https://www.dronebugtech.shop/products/dirms
-- DSMS product page: https://www.dronebugtech.shop/products/dsms
-- MyPettyTrading product page: https://www.dronebugtech.shop/products/mypettytrading
-- MyPettyTrading Privacy Policy: https://www.dronebugtech.shop/privacy-policy
-- Partners: https://www.dronebugtech.shop/partners
-- Documentation (DIRMS how-to): https://www.dronebugtech.shop/documentation
+### Hotel and hospitality systems
+The Amirable Suite is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.
+- Room directory and live status board
+- Check-in, check-out and guest folios
+- Housekeeping dispatch and staff roles
+- Invoices, payments and outstanding guest debts
 
-## Social Links
-- WhatsApp: https://wa.me/2347035716349
-- Email: https://mail.google.com/mail/?view=cm&fs=1&to=dronebugtechnologies@gmail.com&su=DroneBug%20Technologies%20Consultation%20Inquiry
-- GitHub: https://github.com/ABugDrone
-- Facebook: https://www.facebook.com/profile.php?id=100085447531492
+### Money, people and content tools
+Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.
+- FinVault — offline Android income and expense tracker
+- ORGs — organisational report gathering with AI-powered summaries
+- JM News CMS — content management with customisable themes
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); FinVault (https://www.dronebugtech.shop/products/finvault); ORGs (https://www.dronebugtech.shop/products/orgs); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions)
 
-## Payment Channels
-- Selar: https://selar.com/974809781i
-- OPay: 7035716349 Abdulazeez Yunusa
-- Moniepoint: 7035716349 Abdulazeez Yunusa
+---
 
-## FAQ Full
-(see llms.txt for 5 Q&A)
+## DIRMS v2.1.0 Storebox
+URL: https://www.dronebugtech.shop/products/dirms
+Title: DIRMS v2.1.0 Storebox — Inventory & Records Management | DroneBug
+DroneBug Inventory and Records Management System — a free, completely offline Windows desktop app for point-of-sale checkout, stock control, sales records, customer credit and receipts.
+### What DIRMS does
+DIRMS turns a Windows PC into a full point-of-sale terminal. Scan or search products, build a bill, take cash, transfer, card or credit, and print a thermal receipt. Stock levels update automatically and every sale is recorded for reporting.
+- Fast checkout with barcode and text search
+- Discounts, seasonal coupons and split payments
+- Inventory catalog with price ranges and units
+- Customer credit ledger and expense tracking
+- Thermal receipts, barcode labels and local backups
 
-## Extraction note
-This file is generated from src/data/dronebugData.ts and index.html JSON-LD. If search engines need fresh data, crawl sitemap.xml.
+### Editions and availability
+Version 2.1.0 is the free Storebox edition. POS, inventory, sales, customers, expenses, hardware setup, backups and fully customisable receipts are included. Financial Records, Analytics, most admin features and extra themes are available in PRO or a customised version.
+- Windows 10/11 x64, about 5.4 MB installer
+- Records stay on the computer, no internet needed
+- Works on most Windows 10/11 computers without extra setup
+
+### Learn and get support
+Step-by-step documentation covers installation, first-time shop setup, adding products, checkout, receipts, reports, customer credit, expenses, backups and keyboard shortcuts.
+Related: DIRMS documentation (https://www.dronebugtech.shop/documentation); All products (https://www.dronebugtech.shop/products); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+
+---
+
+## DSMS — DroneBug Sheets Management System
+URL: https://www.dronebugtech.shop/products/dsms
+Title: DSMS — Coming Soon | DroneBug Technologies
+An upcoming offline desktop companion for organising, analysing and simplifying business sheets. Organize, Analyze, Simplify, Achieve.
+### What is coming
+DSMS is in development as a local companion for businesses that keep a lot of information in spreadsheets. It follows the same principle as our other products: work on your own computer, keep your records private, and avoid recurring cloud costs.
+- Organize
+- Analyze
+- Simplify
+- Achieve
+Related: All products (https://www.dronebugtech.shop/products); DIRMS (https://www.dronebugtech.shop/products/dirms)
+
+---
+
+## MyPettyTrading
+URL: https://www.dronebugtech.shop/products/mypettytrading
+Title: MyPettyTrading — Offline Pocket Bookkeeper | DroneBug
+A completely offline Android pocket bookkeeper for petty traders, shops and stalls. Turn any phone into a fast digital notebook for sales, expenses, customer credit, inventory and receipts.
+### Built for the way small traders actually work
+Record a sale in seconds, log market purchases and expenses, track what customers owe, and keep a simple product list. Everything stays on the phone, so there is no account, no subscription and no mobile data required.
+- Sales, expenses and market lists
+- Customer credit and debtor book
+- Inventory for products, services and edibles
+- Branded receipts and CSV/XLSX import-export
+- English, French, Arabic, Hausa and Yoruba
+- Optional local Wi-Fi sharing for up to 10 staff
+
+### Privacy and availability
+The app is currently an offline Android-only version. Advertising is provided through Google AdMob with user consent; business records are never uploaded. To get MyPettyTrading, leave a message about the app and we will get back to you.
+Related: MyPettyTrading privacy policy (https://www.dronebugtech.shop/privacy-policy); All products (https://www.dronebugtech.shop/products); Inventory and sales software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+
+---
+
+## Privacy Policy — MyPettyTrading
+URL: https://www.dronebugtech.shop/privacy-policy
+Title: Privacy Policy — MyPettyTrading | DroneBug Technologies
+This policy explains how the MyPettyTrading Android app handles your business records, advertising, permissions and your rights. Effective date and last updated: November 17, 2026.
+### Your records stay on your device
+Sales, expenses, customer credit, inventory and receipt information are stored locally on the phone. The app does not require an account, does not upload business records, and works with no internet connection. Backups and exports are created only when you choose to make them.
+
+### Advertising and permissions
+The free app shows advertising provided by Google AdMob, with consent managed through Google's user messaging platform where required. The app does not request location or broad storage permissions, and it is not directed at children.
+
+### Contact
+Questions about this policy can be sent to dronebugtechnologies@gmail.com or through WhatsApp on +234 703 571 6349.
+Related: About MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DroneBug Technologies home (https://www.dronebugtech.shop/)
+
+---
+
+## Businesses running on DroneBug
+URL: https://www.dronebugtech.shop/partners
+Title: Our Partners | DroneBug Technologies
+From neighbourhood marts and bakeries to phone stores and hotels, these businesses use DroneBug software to run daily sales and keep clean records.
+### A growing network
+Our partners span retail, food, hospitality, phone financing and trading across Nigeria. Many of them run their entire daily operation on tools built in Yola, Adamawa State, with support available in person locally and online across the country.
+Related: See the software they use (https://www.dronebugtech.shop/products); Home (https://www.dronebugtech.shop/)
+
+---
+
+## DIRMS documentation and user guide
+URL: https://www.dronebugtech.shop/documentation
+Title: Documentation — How to Use DIRMS | DroneBug Technologies
+A step-by-step guide to installing DIRMS, setting up your shop, adding products, selling at the point of sale, printing receipts, reviewing reports, tracking customer credit and expenses, and backing up your records.
+### Getting started
+Install the Windows setup file, follow the on-screen prompts, then set your shop name, currency, receipt details and printer width before adding your first products.
+
+### Daily operation
+Use the Sell Service screen for checkout, Inventory for stock and price ranges, Sales for daily reports, Customers for credit balances, and Expenses for money going out. Keyboard shortcuts let cashiers move between screens without a mouse.
+
+### Keeping records safe
+Back up your records regularly to a folder you control, and keep a copy on a separate drive. Backups can be restored on another Windows PC if a machine is replaced.
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## Business software solutions built around your workflow
+URL: https://www.dronebugtech.shop/solutions
+Title: Business Software Solutions | DroneBug Technologies
+Four focused practices: custom software development, AI-powered applications, inventory and records management, and hotel management systems. All built lightweight, private and able to work with no internet connection.
+### Custom software development
+Desktop, web and Android software designed around the way your team already works. We start with a diagnosis, deliver a blueprint, and build in small, affordable stages.
+
+### AI-powered applications
+Smart features that are useful rather than decorative: automatic summaries, document search, classification and workflow automation, with the option to run completely on your own machine.
+
+### Inventory, sales and records management
+Point-of-sale checkout, stock control, customer credit, expense tracking, receipts and dated reports for shops, supermarkets, phone retailers and petty traders.
+
+### Hotel management software
+Front desk, rooms, housekeeping, guests, folios, invoices and debt tracking for small and boutique hotels, running locally on a Windows PC.
+Related: Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records management (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Our software products (https://www.dronebugtech.shop/products); Guides and resources (https://www.dronebugtech.shop/resources)
+
+---
+
+## Custom software development that fits the way you actually work
+URL: https://www.dronebugtech.shop/solutions/custom-software-development
+Title: Custom Software Development Services | DroneBug Technologies
+DroneBug Technologies & Services designs and builds bespoke desktop, web and Android software for organisations that cannot force their workflow into an off-the-shelf subscription. We work with clients locally and remotely worldwide.
+### What we develop
+Our work covers Windows desktop applications, Android apps, websites, internal business portals and the small utility tools that remove repetitive manual work. We favour lightweight tools that run on the hardware you already own and keep your records on your own devices.
+- Windows desktop applications for daily operations
+- Android apps for sales, field work and bookkeeping
+- Websites, customer portals and internal staff systems
+- Data import, export, receipts and printable reports
+- Local network access between devices when needed
+
+### A low-risk process
+Every project begins with a paid consultation. We diagnose the problem, check what is feasible, map the workflow and produce a clear blueprint and cost projection before a build is priced. You get a written roadmap you can act on even if you decide not to build with us.
+- 30-minute Starter Discovery & Tech Triage
+- 60-minute Growth Architecture & Blueprint
+- Full Top Premium Executive Assessment
+- Written scope, cost projection and delivery stages
+
+### Built for low-connectivity environments
+Many of the businesses we serve cannot rely on constant internet or recurring cloud fees. We design tools that work completely offline, with clear backup and export options and no account required. Where a team needs shared access, we can add local network features instead of a hosted service.
+- No internet needed for daily work
+- Records stay on your own device
+- No account and no compulsory subscription
+- Manual, verifiable backups and exports
+
+### Who we work with
+We have delivered systems for supermarkets, cold stores, phone retailers, hotels, bakeries, schools, trading businesses and internal teams. Engagements range from a single desktop utility to a complete multi-role business system.
+
+### Working with clients worldwide
+Location is not a barrier. Consultations, planning, design reviews and support are delivered remotely, with written documentation at every stage so teams in different places can work from the same blueprint. We can also adapt an existing DroneBug product when it already covers most of your workflow, which is faster and cheaper than starting from nothing.
+- Remote consultations and written proposals
+- Delivery in clear, reviewable stages
+- Existing products adapted where they fit
+- Support by email, messaging and scheduled calls
+Related: See software we have already built (https://www.dronebugtech.shop/products); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Businesses we work with (https://www.dronebugtech.shop/partners); Book a consultation (https://www.dronebugtech.shop#pricing)
+
+---
+
+## AI-powered applications that do real work
+URL: https://www.dronebugtech.shop/solutions/ai-powered-applications
+Title: AI-Powered Applications & Offline AI Solutions | DroneBug
+We add artificial intelligence where it removes effort, not where it adds a demo. Automatic summaries, fast document search, classification, assisted data entry and practical workflow automation — with local options that work with no internet.
+### Practical AI features we build
+The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our ORGs report system already uses AI-powered summaries alongside full-text search.
+- Automatic summaries of reports and long documents
+- Full-text search across internal records
+- Classification, tagging and smart grouping
+- Assisted data entry and workflow automation
+- Custom models for specialised business data
+
+### AI that can stay on your own machine
+A cloud service is not always appropriate. For businesses with sensitive records, poor connectivity or tight budgets, we design lightweight local AI features that run on the computer or phone you already own. Nothing has to leave the device.
+- No internet required for local features
+- Business records stay private
+- No per-use fees for local processing
+- Works alongside completely offline desktop and Android tools
+
+### From idea to working feature
+We start by checking whether AI is actually the right answer. The consultation covers feasibility, the data you already have, expected cost savings and what a realistic first version looks like. If a simpler rule-based tool would do the job better, we say so.
+
+### AI skills and training
+Alongside development we provide hands-on AI and software engineering training — workshops, corporate training, curriculum design and mentorship — so teams can maintain and extend what we build together.
+Related: ORGs — reports with AI-powered summaries (https://www.dronebugtech.shop/products/orgs); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); Guides and resources (https://www.dronebugtech.shop/resources); Book a consultation (https://www.dronebugtech.shop#pricing)
+
+---
+
+## Inventory, sales and records management software
+URL: https://www.dronebugtech.shop/solutions/inventory-management-software
+Title: Inventory, POS & Records Management Software | DroneBug
+Know what is in stock, what sold, who owes what, and what the day actually made — without a cloud subscription or an internet connection. Desktop and Android tools built for shops and retailers everywhere, with Nigerian businesses among our first users.
+### What a good stock and sales system must do
+At minimum, every sale should reduce stock, produce a receipt, and leave a dated record you can find later. Beyond that, the software should handle price ranges, customer credit, expenses, suppliers and a backup you control. Our products are built around exactly this loop.
+- Point-of-sale checkout with barcode or text search
+- Live stock levels and low-stock alerts
+- Customer credit and debtor ledgers
+- Daily, weekly and dated sales reports
+- Thermal receipts and printable invoices
+- Local backups plus CSV and XLSX exports
+
+### Desktop software for a shop or supermarket
+DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. Golden Kobo Plus Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.
+
+### Android software for traders and field sales
+MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHalee EasyBuy Mobile IMS adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.
+
+### Why completely offline matters
+A shop should not lose a sale because the network is down. All of these tools store records on the device, need no account, and let you export or back up whenever you choose. That also keeps costs predictable: no monthly fee per user, no data charges for daily work.
+Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## Hotel management software that keeps the front desk moving
+URL: https://www.dronebugtech.shop/solutions/hotel-management-software
+Title: Offline Hotel Management Software | Amirable Suite by DroneBug
+Amirable Suite is an offline hotel management system for small and boutique properties. Rooms, check-in, housekeeping, guests, folios, invoices and outstanding debts all live on one Windows PC, with optional access from other devices on the same network.
+### Front desk and room operations
+A live room directory shows which rooms are available, occupied, being cleaned or under maintenance, floor by floor. Express check-in and check-out, a step-by-step booking wizard, category pricing and bulk rate updates keep reception fast even when the internet is out.
+- Floor-by-floor room status grid
+- Express check-in and check-out
+- Booking wizard with guest registration
+- Per-room and category rate control
+- Occupancy and revenue overview
+
+### Housekeeping, guests and billing
+Housekeeping gets a clear queue of rooms to clean or repair, with one-tap status changes and staff zone assignments. Guest profiles hold contact details, visit history, preferences and total spend. Itemised folios, quick payments, printable invoices and an outstanding debt ledger keep money accurate.
+- Cleaning and maintenance queue
+- Guest directory with visit history and VIP status
+- Itemised folios and extra charges
+- Professional branded invoices
+- Outstanding guest debt tracking
+
+### Staff roles and local records
+Role-based access lets managers give front desk, housekeeping and admin staff only the screens they need. Records are held locally, so there is no hosted service to renew and no guest information leaving the property. Optional local network access lets other devices in the building use the same system.
+- Role-based staff permissions
+- Records stored on the property
+- No internet needed for daily operation
+- Works on Windows 7, 8, 10 and 11
+
+### Built by DroneBug Technologies
+The Amirable family began with an offline-first hotel system for a 20-room property and grew into a native Windows desktop application. We also build custom hotel and lodge systems for properties whose workflow does not fit a standard package.
+Related: Amirable Suite product details (https://www.dronebugtech.shop/products/amirable-suite); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## Amirable Suite — desktop hotel management
+URL: https://www.dronebugtech.shop/products/amirable-suite
+Title: Amirable Suite — Offline Hotel Management Software | DroneBug
+A complete hotel management application for small and boutique properties, wrapped as a native Windows desktop app with local records, staff roles and an optional local network view. Built by DroneBug Technologies and Services.
+### Operations at a glance
+An operations dashboard shows occupancy, active revenue, expected arrivals and housekeeping alerts, with a visual breakdown of room status. Recent operational history is logged so managers can see what changed and when.
+- Occupancy and revenue overview
+- Visual room status distribution
+- Floor-by-floor room directory
+- Recent activity audit log
+
+### Front desk, rooms and housekeeping
+Manage room categories and rates, move rooms between available, occupied, cleaning and maintenance, and run check-in and check-out from a two-panel reception screen. Housekeeping gets a filterable queue of dirty, repair and ready rooms with one-tap transitions.
+- Filterable room cards with amenities and pricing
+- Multi-step booking wizard
+- Active folio and previous-stay debt views
+- Bulk rate updates across categories
+- Staff zone assignments and turn-time guidance
+
+### Guests, billing and administration
+Guest profiles carry contact details, VIP status, visit history, total spend and concierge notes. Post payments against active folios, settle checked-out guest debts, make manual adjustments with an audit trail, and print professional branded invoices. Admin screens cover the room catalog, categories, staff permissions and rate changes.
+
+### Platform and availability
+Amirable Suite runs on Windows 7 (32-bit and 64-bit), Windows 8, Windows 10 and Windows 11 as an installed desktop application, with records held locally on the property. It is a proprietary system; contact DroneBug Technologies for a demonstration or a customised deployment.
+Related: Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); All products (https://www.dronebugtech.shop/products); Request a demonstration (https://www.dronebugtech.shop#contact)
+
+---
+
+## Golden Kobo Plus Ledger
+URL: https://www.dronebugtech.shop/products/golden-kobo-plus-ledger
+Title: Golden Kobo Plus Ledger — Offline Business Ledger | DroneBug
+A private, completely offline ledger for small businesses. Keep one continuous book for each business, record stock and money on their own dates, move stock between businesses and export clean dated reports. Built by DroneBug Technologies and Services.
+### One book that never restarts
+Each business gets a single long-running ledger. Adding stock later continues the same book instead of opening a new notebook. Stock value appears as Credit, while sales, expenses, shortages, taxes and other money out appear as Debit. When a running balance reaches zero, a small double rule marks the point and the book continues.
+- One continuous ledger per business
+- Separate Sales and Expense money-out entries
+- Stock value calculated from price and units
+- Double-rule marker when balance reaches zero
+
+### Stock transfers and dated reports
+Moving stock between businesses creates both sides on the same date: Transfer In adds to stock, Transfer Out removes it. Reports can be previewed for any date range before saving, with PDF or Excel output in landscape A4 and your saved business details in the header.
+- Matched transfer entries on the same date
+- Date-range report preview
+- PDF and Excel output
+- Saved business details in the header
+
+### Designed for everyday readability
+Multiple businesses can each have their own colour and currency, with Nigerian Naira as the default. Light, dark and follow-the-computer appearance, five text sizes, and number fields that add separators as you type make large amounts easier to check before saving.
+- Per-business colour and currency
+- Light, dark and system appearance
+- Five text sizes
+- Thousands separators typed as you go
+
+### Private and available
+Version 1.3.1 is the current release. The desktop app keeps records in a private folder on your own computer, and a web preview is available for evaluation. Everything stays on the device: no internet is needed and no account is required.
+Related: Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); All products (https://www.dronebugtech.shop/products); Our partners (https://www.dronebugtech.shop/partners)
+
+---
+
+## ShamHalee EasyBuy — Mobile IMS and offline installment ledger
+URL: https://www.dronebugtech.shop/products/mobile-ims-easybuy
+Title: ShamHalee EasyBuy Mobile IMS — Offline Android POS & Installment Ledger | DroneBug
+Version 1.2.0. A production-ready, 100% offline Android inventory management system, point of sale and customer installment ledger built for smartphone retail financing sub-agents in Nigeria by DroneBug Technologies and Services.
+### Point of sale built for phone retail
+Switch between a dense grid view for tablets and a fast list view, filter across more than twenty product series, and choose full cash payment or installment financing with automatic down payment and one to twelve month tenures. Receipts are generated instantly as thermal PNG and PDF files with the store logo and contact details.
+- Grid and list checkout modes
+- Instant search and series filtering
+- Contract and full-payment checkout
+- Branded thermal PNG and PDF receipts
+
+### Customer ledger and daily collections
+A three-column financial audit shows total contract price, total paid so far and the pending balance in plain Nigerian Naira. Daily installment payments are logged with timestamps and notes, and a one-tap toggle marks each collection as remitted to the office or pending transfer for store audits.
+- Total contract, paid and pending columns
+- Timestamped daily collection log
+- Office remittance reconciliation
+- Visual revenue, profit and market share charts
+
+### Inventory, security and privacy
+Stock decreases on checkout and increases on returns, with low-stock alerts and selectable 2026 device image presets. A plain-language six-point agreement is accepted on first launch, and an optional fingerprint or device lock protects the app if a phone is lost. No information leaves the device, and full backups can be saved and restored.
+- Live stock decrement and low-stock badges
+- 2026 catalogue covering Tecno, Infinix, itel, Villaon and Samsung
+- Fingerprint or device credential app lock
+- Local backup and restore, no internet required
+Related: Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## FinVault — offline income and expense tracker
+URL: https://www.dronebugtech.shop/products/finvault
+Title: FinVault — Offline Income & Expense Tracker for Android | DroneBug
+A completely offline Android expense and income tracker, calculator and analysis tool. FinVault gives you a clear view of how your personal finances are being handled, in your own preferred country currency.
+### See where the money goes
+Log income and expenses as they happen, use the built-in calculator for quick checks, and review analysis that shows the shape of your personal finances without exporting anything to a service.
+- Income and expense tracking
+- Built-in calculator
+- Personal finance analysis
+- Preferred country currency
+
+### Multiple ledgers, one device
+Multi-ledger support lets you keep separate books for different purposes while everything stays on the phone. There is no account to create, no internet requirement and no personal financial information sent anywhere.
+- Separate ledgers on one phone
+- Works with no internet
+- No account required
+Related: All products (https://www.dronebugtech.shop/products); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
+
+---
+
+## ORGs — Organisational Report Gathering System
+URL: https://www.dronebugtech.shop/products/orgs
+Title: ORGs — Organisational Report Gathering System | DroneBug
+A unified desktop workspace for managing reports, files, departments and internal workflows, with AI-powered summaries and full-text search across an organisation's documents.
+### Reports and documents in one place
+Create, edit and track organisational reports with approval workflows. Organise files by folder and format, open them directly by path, and search across reports and documents with AI-powered summaries that shorten long material.
+- Report creation and approval workflows
+- Folder and format based file management
+- Full-text search with AI-powered summaries
+- Direct file access from stored paths
+
+### Teams, attendance and communication
+Hierarchical department and subdepartment structures map to the way an organisation is actually arranged. Internal messaging with unread notifications, attendance and overtime tracking, and a shared calendar keep day-to-day coordination in the same tool.
+- Hierarchical departments
+- Internal messaging and notifications
+- Attendance and overtime tracking
+- Calendar and event planning
+
+### Installed desktop application
+ORGs is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.
+Related: AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## JM News CMS — customisable news publishing
+URL: https://www.dronebugtech.shop/products/jm-news-cms
+Title: JM News CMS — Customisable News Publishing Platform | DroneBug
+A flexible content management platform for publishers, with five premium themes, a full admin panel and a practical structure for newsrooms that need control over their own site.
+### Admin control without a developer on call
+Editors can post and manage articles, place advertisements, moderate comments, manage staff accounts, update branding and social links, create news categories, and edit colours, typography and layout live from the admin panel.
+- Article management and news categories
+- Ad placement and comment moderation
+- Staff accounts and journalist profiles
+- Branding, social links and quick links
+- Theme manager and live theme customiser
+
+### Themes and publishing features
+Five premium themes — Classic News, Minimal, Editorial, Bold Dark and Luxury — ship with the platform, and custom themes can be imported. Real-time updates, structured navigation and responsive public pages keep a busy newsroom publishing smoothly.
+Related: All products (https://www.dronebugtech.shop/products); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
+
+---
+
+## Guides and resources
+URL: https://www.dronebugtech.shop/resources
+Title: Guides & Resources for Business Software | DroneBug
+Plain-English guides to help a business choose the right software, understand the trade-offs of working without internet, and avoid paying for features nobody will use.
+### Buying guides
+Short, practical checklists for the decisions that matter most: what your point-of-sale and stock system must do on day one, and what a hotel system should cover before you sign anything.
+
+### Working without a constant connection
+A look at why completely offline software remains a sensible choice for many businesses, and how to keep records safe, portable and verifiable.
+Related: Why completely offline software wins (https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); All solutions (https://www.dronebugtech.shop/solutions); All products (https://www.dronebugtech.shop/products)
+
+---
+
+## Why completely offline software still wins for businesses everywhere
+URL: https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses
+Title: Why Completely Offline Software Wins for Businesses Everywhere | DroneBug
+For a shop, hotel or trading business, the most important question about software is simple: will it still work at 4pm on a bad network day? Completely offline tools answer yes, and that changes the cost and risk of the whole operation.
+### The real cost of a constant connection
+A hosted system adds three recurring costs: the subscription, the data needed to reach it, and the downtime when either fails. In many locations the network is good enough most of the time but not all of the time, and that remaining few percent lands exactly when a queue is forming at the counter.
+- Subscription fees per user or per month
+- Mobile or fixed data charges for daily work
+- Lost sales during outages
+- Staff time spent re-entering missed records
+
+### Private records, clearly owned
+When records live on the business's own computer or phone, ownership is obvious. There is no account to lose access to, no provider to negotiate with when exporting, and no customer or guest information sitting in someone else's system. Backups and exports are created deliberately, so they can be checked and stored independently.
+
+### What to insist on
+Offline does not mean isolated. A well-designed local tool should still produce professional receipts and reports, let you export in familiar formats, allow a manual backup you can verify, and offer a clear path to sharing records inside your own network when the team grows.
+- Manual backup and restore you can test
+- Exports in PDF, XLSX or CSV
+- Printable receipts and dated reports
+- Optional local network sharing
+- A clear upgrade path without losing history
+
+### Where DroneBug fits
+DIRMS, Golden Kobo Plus Ledger, MyPettyTrading, ShamHalee EasyBuy Mobile IMS, Amirable Suite and FinVault are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
+Related: See the software (https://www.dronebugtech.shop/products); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## How to choose a POS and inventory system
+URL: https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system
+Title: How to Choose a POS & Inventory System: A Practical Checklist | DroneBug
+Before comparing feature lists, decide what must be true on the busiest day of the month. This checklist covers the handful of things that separate a system you trust from one your staff quietly work around.
+### The non-negotiables
+Every sale should reduce stock, produce a receipt and leave a dated record. If any of those three depends on a manual step, your numbers will drift. Ask to see the whole loop in a demonstration, including returns, discounts and partial payments.
+- Stock reduces automatically on every sale
+- Receipts print or save in one step
+- Dated sales history searchable by customer or item
+- Returns and discounts handled without workarounds
+- Cash, transfer, card and credit payment options
+
+### Records you can actually use
+Daily, weekly and date-range reports should answer what sold, what is left, what is owed and what the day made. Customer credit and debtor lists matter in markets where regular customers pay later. Exports in familiar formats keep you independent of the software vendor.
+
+### Costs, hardware and backups
+Add up the full first-year cost: licence or subscription, printer, barcode scanner, any setup needed, data charges and support. Then ask exactly where your records are stored and how you would restore them tomorrow if the main computer failed.
+- One-time cost versus per-user monthly fees
+- Thermal printer and barcode scanner compatibility
+- What happens when the internet is down
+- Backup you can copy to a separate drive
+- Clear route to export everything and leave
+
+### A sensible way to decide
+Write down your ten most common transactions and test each one in a trial. The best system is not the one with the longest feature list; it is the one a new cashier can use correctly on their first day.
+Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); DIRMS step-by-step guide (https://www.dronebugtech.shop/documentation); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## A hotel management software buying checklist
+URL: https://www.dronebugtech.shop/resources/hotel-management-software-checklist
+Title: Hotel Management Software Buying Checklist | DroneBug
+For a 10 to 40 room property, a management system has one job: keep the front desk, housekeeping and the bill in agreement. Use this checklist before committing to any platform.
+### Front desk and room status
+Reception needs a live floor-by-floor view of every room, fast check-in and check-out, a booking wizard that captures guest details, and category pricing that can be adjusted in bulk for seasons or events.
+- Live available, occupied, cleaning and maintenance states
+- Fast check-in and check-out
+- Booking wizard with guest registration
+- Per-room and category rate control
+
+### Housekeeping and guests
+A housekeeping queue with one-tap status changes prevents the classic mismatch where reception sells a room that has not been cleaned. Guest profiles should hold contact details, visit history, preferences and total spend so returning guests are recognised.
+
+### Money and accountability
+Insist on itemised folios, extra charges, quick payment posting, branded invoices and a separate outstanding debt ledger for guests who have checked out. Staff roles should limit who can adjust rates, write off charges or view reports.
+- Itemised folios and printable invoices
+- Outstanding guest debt tracking
+- Manual adjustments with an audit trail
+- Role-based staff permissions
+
+### Where the records live
+Ask whether the system keeps working when the internet fails, where guest information is stored, and how you export it. For many independent properties, a local Windows installation with optional access from other devices on the same network is cheaper and safer than a hosted service.
+Related: Amirable Suite (https://www.dronebugtech.shop/products/amirable-suite); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); More guides (https://www.dronebugtech.shop/resources)
+

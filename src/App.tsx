@@ -14,6 +14,8 @@ import MyPettyTrading from './pages/MyPettyTrading';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Partners from './pages/Partners';
 import Documentation from './pages/Documentation';
+import ContentPage from './pages/ContentPage';
+import { CONTENT_PAGES } from './data/siteContent';
 import { PRICING_TIERS, WHATSAPP_URL } from './data/dronebugData';
 import type { PricingTier } from './types';
 
@@ -151,6 +153,9 @@ function App() {
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/partners" element={<Partners />} />
           <Route path="/documentation" element={<Documentation />} />
+          {CONTENT_PAGES.map((page) => (
+            <Route key={page.route} path={page.route} element={<ContentPage page={page} />} />
+          ))}
           <Route path="*" element={<Home onOpenPayment={handleBooking} onOpenBooking={setSelectedTier} />} />
         </Routes>
         <PartnersMarquee />

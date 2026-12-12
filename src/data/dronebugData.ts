@@ -9,7 +9,7 @@ export const BRAND = {
   email: 'dronebugtechnologies@gmail.com',
   gmailComposeUrl:
     'https://mail.google.com/mail/?view=cm&fs=1&to=dronebugtechnologies@gmail.com&su=DroneBug%20Technologies%20Consultation%20Inquiry',
-  logoUrl: '/og-image.png',
+  logoUrl: '/logo-small.webp',
   logoRemoteUrl: 'https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687568457_Dronebug_2026_rebranded_logo.png',
   smedanCertUrl: 'https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687601669_DroneBug_SMEDAN_CERTIFICATE.pdf',
   shareUrl: SHARE_URL,
