@@ -150,7 +150,7 @@ function snapshot(page) {
         ${page.availability ? `<p>Availability: ${esc(page.availability)}</p>` : ''}
         <p>${esc(page.lede)}</p>
         ${sections}
-        ${page.demoUrl ? `<section><h2>Try the live demo</h2><p><a href="${esc(page.demoUrl)}">${esc(page.demoUrl)}</a></p></section>` : ''}
+        ${page.demoUrl ? `<section><h2>Try the live demo</h2><p>Try demo: <a href="${esc(page.demoUrl)}">${esc(page.demoUrl)}</a></p></section>` : ''}
         <section><h2>Explore more</h2><ul>${links}</ul></section>
       </article></main>
       <footer>
