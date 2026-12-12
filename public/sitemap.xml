@@ -131,7 +131,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.dronebugtech.shop/products/amirable-suite</loc>
+    <loc>https://www.dronebugtech.shop/products/desktop-hotel-management</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -151,7 +151,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.dronebugtech.shop/products/shamhaleen-easy-buy</loc>
+    <loc>https://www.dronebugtech.shop/products/customized-android-business-app</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -278,6 +278,16 @@
     <image:image>
       <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
       <image:title>Barcode scanner and thermal receipt printer setup for a shop point of sale</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/products/mobile-sheet-tool</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-mypettytrading.png</image:loc>
+      <image:title>DroneBug offline Android mobile sheet tool</image:title>
     </image:image>
   </url>
 </urlset>

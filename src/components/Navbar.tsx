@@ -102,11 +102,11 @@ export default function Navbar({
                         <span className="block text-xs text-zinc-500 dark:text-zinc-400">Android Pocket Bookkeeper · Available</span>
                       </Link>
                       <Link
-                        to="/products/amirable-suite"
+                        to="/products/desktop-hotel-management"
                         onClick={() => setProdOpen(false)}
                         className="block px-4 py-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
                       >
-                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">Amirable Suite</span>
+                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">Desktop Hotel Management(Offline first)</span>
                         <span className="block text-xs text-zinc-500 dark:text-zinc-400">Hotel Management · Windows</span>
                       </Link>
                       <Link
@@ -118,11 +118,11 @@ export default function Navbar({
                         <span className="block text-xs text-zinc-500 dark:text-zinc-400">Offline Business Ledger</span>
                       </Link>
                       <Link
-                        to="/products/shamhaleen-easy-buy"
+                        to="/products/customized-android-business-app"
                         onClick={() => setProdOpen(false)}
                         className="block px-4 py-3 rounded-xl hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
                       >
-                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">ShamHaleen Easy Buy</span>
+                        <span className="block text-sm font-semibold text-zinc-900 dark:text-white">Customized android business app(Offline first)</span>
                         <span className="block text-xs text-zinc-500 dark:text-zinc-400">Android POS &amp; Installment Ledger</span>
                       </Link>
                       <Link
@@ -214,14 +214,14 @@ export default function Navbar({
               <Link to="/resources" onClick={() => setMobileOpen(false)} className="text-lg font-medium text-zinc-800 dark:text-zinc-200 py-3 border-b border-zinc-200 dark:border-zinc-800">
                 Guides &amp; resources
               </Link>
-              <Link to="/products/amirable-suite" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
-                Amirable Suite — Hotel Management
+              <Link to="/products/desktop-hotel-management" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
+                Desktop Hotel Management(Offline first) — Hotel Management
               </Link>
               <Link to="/products/dronebug-business-ledger" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
                 DroneBug Business Ledger
               </Link>
-              <Link to="/products/shamhaleen-easy-buy" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
-                ShamHaleen Easy Buy
+              <Link to="/products/customized-android-business-app" onClick={() => setMobileOpen(false)} className="text-base text-zinc-600 dark:text-zinc-300 pl-4 py-2 border-b border-zinc-200 dark:border-zinc-800">
+                Customized android business app(Offline first)
               </Link>
               <Link to="/partners" onClick={() => setMobileOpen(false)} className="text-lg font-medium text-zinc-800 dark:text-zinc-200 py-3 border-b border-zinc-200 dark:border-zinc-800">
                 Our Partners

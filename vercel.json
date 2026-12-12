@@ -24,16 +24,16 @@
       "destination": "/products/mypettytrading.html"
     },
     {
-      "source": "/products/amirable-suite",
-      "destination": "/products/amirable-suite.html"
+      "source": "/products/desktop-hotel-management",
+      "destination": "/products/desktop-hotel-management.html"
     },
     {
       "source": "/products/dronebug-business-ledger",
       "destination": "/products/dronebug-business-ledger.html"
     },
     {
-      "source": "/products/shamhaleen-easy-buy",
-      "destination": "/products/shamhaleen-easy-buy.html"
+      "source": "/products/customized-android-business-app",
+      "destination": "/products/customized-android-business-app.html"
     },
     {
       "source": "/products/bizadvisor",
@@ -130,6 +130,10 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/products/mobile-sheet-tool",
+      "destination": "/products/mobile-sheet-tool.html"
     }
   ],
   "redirects": [
@@ -178,6 +182,16 @@
     {
       "source": "/products/business-copilot",
       "destination": "https://www.dronebugtech.shop/products/business-pilot-ai",
+      "permanent": true
+    },
+    {
+      "source": "/products/amirable-suite",
+      "destination": "https://www.dronebugtech.shop/products/desktop-hotel-management",
+      "permanent": true
+    },
+    {
+      "source": "/products/shamhaleen-easy-buy",
+      "destination": "https://www.dronebugtech.shop/products/customized-android-business-app",
       "permanent": true
     }
   ],

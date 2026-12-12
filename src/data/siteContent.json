@@ -101,13 +101,13 @@
             "DIRMS — POS, inventory and records management for Windows",
             "DSMS — sheets management companion, in development",
             "MyPettyTrading — Android pocket bookkeeper",
-            "ShamHaleen Easy Buy — offline Android POS and installment ledger",
+            "Customized android business app(Offline first) — offline Android POS and installment ledger",
             "DroneBug Business Ledger — offline business ledger and dated reports"
           ]
         },
         {
           "h2": "Hotel and hospitality systems",
-          "body": "The Amirable Suite is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.",
+          "body": "The Desktop Hotel Management(Offline first) is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.",
           "bullets": [
             "Room directory and live status board",
             "Check-in, check-out and guest folios",
@@ -121,7 +121,8 @@
           "bullets": [
             "BizAdvisor — offline Android income and expense tracker",
             "Business Pilot AI — offline AI business assistant for laptops",
-            "JM News CMS — content management with customisable themes"
+            "JM News CMS — content management with customisable themes",
+            "Mobile Sheet Tool(offline) — Android registry and sheet reports for Mobgal Khairu"
           ]
         }
       ],
@@ -135,16 +136,16 @@
           "text": "MyPettyTrading review"
         },
         {
-          "href": "/products/amirable-suite",
-          "text": "Amirable Suite hotel system"
+          "href": "/products/desktop-hotel-management",
+          "text": "Desktop Hotel Management(Offline first) hotel system"
         },
         {
           "href": "/products/dronebug-business-ledger",
           "text": "DroneBug Business Ledger"
         },
         {
-          "href": "/products/shamhaleen-easy-buy",
-          "text": "ShamHaleen Easy Buy"
+          "href": "/products/customized-android-business-app",
+          "text": "Customized android business app(Offline first)"
         },
         {
           "href": "/products/bizadvisor",
@@ -725,7 +726,7 @@
         },
         {
           "h2": "Android software for traders and field sales",
-          "body": "MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHaleen Easy Buy adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.",
+          "body": "MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. Customized android business app(Offline first) adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.",
           "bullets": []
         },
         {
@@ -744,8 +745,8 @@
           "text": "DroneBug Business Ledger"
         },
         {
-          "href": "/products/shamhaleen-easy-buy",
-          "text": "ShamHaleen Easy Buy"
+          "href": "/products/customized-android-business-app",
+          "text": "Customized android business app(Offline first)"
         },
         {
           "href": "/products/mypettytrading",
@@ -795,10 +796,10 @@
     {
       "route": "/solutions/hotel-management-software",
       "kind": "service",
-      "title": "Offline Hotel Management Software | Amirable Suite by DroneBug",
+      "title": "Offline Hotel Management Software | Desktop Hotel Management(Offline first) by DroneBug",
       "description": "Hotel management software for small and boutique hotels: front desk, room status, housekeeping, guests, folios, invoices and debt tracking running locally on Windows with no internet required.",
       "h1": "Hotel management software that keeps the front desk moving",
-      "lede": "Amirable Suite is an offline hotel management system for small and boutique properties. Rooms, check-in, housekeeping, guests, folios, invoices and outstanding debts all live on one Windows PC, with optional access from other devices on the same network.",
+      "lede": "Desktop Hotel Management(Offline first) is an offline hotel management system for small and boutique properties. Rooms, check-in, housekeeping, guests, folios, invoices and outstanding debts all live on one Windows PC, with optional access from other devices on the same network.",
       "sections": [
         {
           "h2": "Front desk and room operations",
@@ -834,14 +835,14 @@
         },
         {
           "h2": "Built by DroneBug Technologies",
-          "body": "The Amirable family began with an offline-first hotel system for a 20-room property and grew into a native Windows desktop application. We also build custom hotel and lodge systems for properties whose workflow does not fit a standard package.",
+          "body": "This hotel system began with an offline-first hotel system for a 20-room property and grew into a native Windows desktop application. We also build custom hotel and lodge systems for properties whose workflow does not fit a standard package.",
           "bullets": []
         }
       ],
       "links": [
         {
-          "href": "/products/amirable-suite",
-          "text": "Amirable Suite product details"
+          "href": "/products/desktop-hotel-management",
+          "text": "Desktop Hotel Management(Offline first) product details"
         },
         {
           "href": "/resources/hotel-management-software-checklist",
@@ -865,16 +866,16 @@
       }
     },
     {
-      "route": "/products/amirable-suite",
+      "route": "/products/desktop-hotel-management",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "Amirable Suite — Offline Hotel Management Software | DroneBug",
-      "description": "Amirable Suite: a Windows desktop hotel management system with room directory, front desk, housekeeping, guest folios, invoices and debt ledgers, running locally with no internet required.",
-      "h1": "Amirable Suite — desktop hotel management",
+      "title": "Desktop Hotel Management(Offline first) | DroneBug",
+      "description": "A desktop hotel management system that works completely offline: rooms, front desk, housekeeping, guests, folios, invoices and outstanding debts on one Windows computer.",
+      "h1": "Desktop Hotel Management(Offline first)",
       "lede": "A complete hotel management application for small and boutique properties, wrapped as a native Windows desktop app with local records, staff roles and an optional local network view. Built by DroneBug Technologies and Services.",
       "sections": [
         {
@@ -905,7 +906,7 @@
         },
         {
           "h2": "Platform and availability",
-          "body": "Amirable Suite runs on Windows 7 (32-bit and 64-bit), Windows 8, Windows 10 and Windows 11 as an installed desktop application, with records held locally on the property. It is a proprietary system; contact DroneBug Technologies for a demonstration or a customised deployment.",
+          "body": "Desktop Hotel Management(Offline first) runs on Windows 7 (32-bit and 64-bit), Windows 8, Windows 10 and Windows 11 as an installed desktop application, with records held locally on the property. It is a proprietary system; contact DroneBug Technologies for a demonstration or a customised deployment.",
           "bullets": []
         }
       ],
@@ -928,10 +929,9 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "SoftwareApplication",
-        "name": "Amirable Suite — Desktop Hotel Management Application",
+        "name": "Desktop Hotel Management(Offline first)",
         "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Windows 7/8/10/11",
-        "softwareVersion": "1.0"
+        "operatingSystem": "Windows 7/8/10/11"
       }
     },
     {
@@ -1009,17 +1009,17 @@
       }
     },
     {
-      "route": "/products/shamhaleen-easy-buy",
+      "route": "/products/customized-android-business-app",
       "kind": "product",
       "availability": "Available by enquiry — demo and licence on request",
       "cta": {
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "ShamHaleen Easy Buy — Customized Android App for Business Use | DroneBug",
-      "description": "ShamHaleen Easy Buy is a customized Android app for business use: offline point of sale, stock control and installment collections with branded receipts and customer balances.",
-      "h1": "ShamHaleen Easy Buy — customized Android app for business use",
-      "lede": "A customized Android app for business use, built by DroneBug Technologies and Services. Take a sale, track stock, log installment collections and print receipts with no internet required.",
+      "title": "Customized android business app(Offline first) | DroneBug",
+      "description": "A customized Android business app that works completely offline: point of sale, stock control, installment collections, customer balances and branded receipts.",
+      "h1": "Customized android business app(Offline first)",
+      "lede": "A customized Android business app built by DroneBug Technologies for shop and field use. Take a sale, track stock, log installment collections and print receipts with no internet required.",
       "sections": [
         {
           "h2": "Point of sale built for phone retail",
@@ -1071,7 +1071,7 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "MobileApplication",
-        "name": "ShamHaleen Easy Buy",
+        "name": "Customized android business app(Offline first)",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Android 7.0 and above",
         "softwareVersion": "1.2.0"
@@ -1351,7 +1351,7 @@
         },
         {
           "h2": "Where DroneBug fits",
-          "body": "DIRMS, DroneBug Business Ledger, MyPettyTrading, ShamHaleen Easy Buy, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
+          "body": "DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), Desktop Hotel Management(Offline first) and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.",
           "bullets": []
         }
       ],
@@ -1477,8 +1477,8 @@
       ],
       "links": [
         {
-          "href": "/products/amirable-suite",
-          "text": "Amirable Suite"
+          "href": "/products/desktop-hotel-management",
+          "text": "Desktop Hotel Management(Offline first)"
         },
         {
           "href": "/solutions/hotel-management-software",
@@ -1523,7 +1523,7 @@
         },
         {
           "h2": "DroneBug Android tools",
-          "body": "ShamHaleen Easy Buy is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.",
+          "body": "Customized android business app(Offline first) is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.",
           "bullets": []
         },
         {
@@ -1534,8 +1534,8 @@
       ],
       "links": [
         {
-          "href": "/products/shamhaleen-easy-buy",
-          "text": "ShamHaleen Easy Buy"
+          "href": "/products/customized-android-business-app",
+          "text": "Customized android business app(Offline first)"
         },
         {
           "href": "/products/mypettytrading",
@@ -1674,8 +1674,8 @@
           "text": "POS systems for PC"
         },
         {
-          "href": "/products/shamhaleen-easy-buy",
-          "text": "ShamHaleen Easy Buy"
+          "href": "/products/customized-android-business-app",
+          "text": "Customized android business app(Offline first)"
         },
         {
           "href": "/products/dirms",
@@ -1802,6 +1802,69 @@
       "image": "/og-dirms.png",
       "imageAlt": "Barcode scanner and thermal receipt printer setup for a shop point of sale",
       "lastmod": "2026-12-12"
+    },
+    {
+      "route": "/products/mobile-sheet-tool",
+      "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
+      "title": "Mobile Sheet Tool(offline) | DroneBug",
+      "description": "Mobile Sheet Tool(offline) is an Android member registry and sheet tool for Mobgal Khairu, with CSV and XLSX import and export and A4 letterhead PDF reports, working completely offline.",
+      "h1": "Mobile Sheet Tool(offline)",
+      "lede": "An offline Android tool built for Mobgal Khairu: keep a member registry, bring sheets in and out, and produce clean A4 letterhead reports without an internet connection.",
+      "sections": [
+        {
+          "h2": "Built around a real organisation",
+          "body": "This tool was developed for Mobgal Khairu Youth Movement to keep member information in one place on an Android phone. Records are entered on the device and remain there; no account or internet connection is required for daily use.",
+          "bullets": [
+            "Android member registry",
+            "Records kept on the device",
+            "No account required",
+            "Works with no internet"
+          ]
+        },
+        {
+          "h2": "Sheets and reports without a connection",
+          "body": "The app imports and exports spreadsheets so existing lists can be brought in and shared again when needed. It also produces A4 letters with the organisation letterhead, ready to print or send.",
+          "bullets": [
+            "CSV and XLSX import",
+            "CSV and XLSX export",
+            "A4 letterhead PDF reports",
+            "Print or share when you are ready"
+          ]
+        },
+        {
+          "h2": "Availability",
+          "body": "The tool is a custom build for Mobgal Khairu. DroneBug Technologies can demonstrate it and create similar offline Android tools for other organisations.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android business apps"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        }
+      ],
+      "image": "/og-mypettytrading.png",
+      "imageAlt": "DroneBug offline Android mobile sheet tool",
+      "lastmod": "2026-12-12",
+      "schema": {
+        "@type": "MobileApplication",
+        "name": "Mobile Sheet Tool(offline)",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android"
+      }
     }
   ]
 }

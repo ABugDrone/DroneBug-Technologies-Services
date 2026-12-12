@@ -40,11 +40,11 @@ Our best-known products help shops, supermarkets, phone retailers and petty trad
 - DIRMS — POS, inventory and records management for Windows
 - DSMS — sheets management companion, in development
 - MyPettyTrading — Android pocket bookkeeper
-- ShamHaleen Easy Buy — offline Android POS and installment ledger
+- Customized android business app(Offline first) — offline Android POS and installment ledger
 - DroneBug Business Ledger — offline business ledger and dated reports
 
 ### Hotel and hospitality systems
-The Amirable Suite is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.
+The Desktop Hotel Management(Offline first) is a full front-desk, room, housekeeping, guest and billing system that runs locally on a Windows PC, with optional access from other devices on the same network.
 - Room directory and live status board
 - Check-in, check-out and guest folios
 - Housekeeping dispatch and staff roles
@@ -55,7 +55,8 @@ Beyond retail and hospitality we build focused tools for personal finance, organ
 - BizAdvisor — offline Android income and expense tracker
 - Business Pilot AI — offline AI business assistant for laptops
 - JM News CMS — content management with customisable themes
-Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); BizAdvisor (https://www.dronebugtech.shop/products/bizadvisor); Business Pilot AI (https://www.dronebugtech.shop/products/business-pilot-ai); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
+- Mobile Sheet Tool(offline) — Android registry and sheet reports for Mobgal Khairu
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Desktop Hotel Management(Offline first) hotel system (https://www.dronebugtech.shop/products/desktop-hotel-management); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); Customized android business app(Offline first) (https://www.dronebugtech.shop/products/customized-android-business-app); BizAdvisor (https://www.dronebugtech.shop/products/bizadvisor); Business Pilot AI (https://www.dronebugtech.shop/products/business-pilot-ai); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -261,18 +262,18 @@ At minimum, every sale should reduce stock, produce a receipt, and leave a dated
 DIRMS v2.1.0 Storebox is a free Windows application for supermarkets, cold stores, pharmacies and small warehouses. It combines checkout, inventory, sales logs, credit, expenses, receipts and backups on one computer. DroneBug Business Ledger takes a different approach: one continuous dated book per business, with stock and money recorded on their own dates and clean PDF or Excel reports.
 
 ### Android software for traders and field sales
-MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. ShamHaleen Easy Buy adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.
+MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expenses, credit and inventory. Customized android business app(Offline first) adds a full offline point of sale, a 2026 phone catalogue, installment collection tracking, thermal receipts and visual sales charts for device financing sub-agents.
 
 ### Why completely offline matters
 A shop should not lose a sale because the network is down. All of these tools store records on the device, need no account, and let you export or back up whenever you choose. That also keeps costs predictable: no monthly fee per user, no data charges for daily work.
-Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
+Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); DroneBug Business Ledger (https://www.dronebugtech.shop/products/dronebug-business-ledger); Customized android business app(Offline first) (https://www.dronebugtech.shop/products/customized-android-business-app); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
 
 ---
 
 ## Hotel management software that keeps the front desk moving
 URL: https://www.dronebugtech.shop/solutions/hotel-management-software
-Title: Offline Hotel Management Software | Amirable Suite by DroneBug
-Amirable Suite is an offline hotel management system for small and boutique properties. Rooms, check-in, housekeeping, guests, folios, invoices and outstanding debts all live on one Windows PC, with optional access from other devices on the same network.
+Title: Offline Hotel Management Software | Desktop Hotel Management(Offline first) by DroneBug
+Desktop Hotel Management(Offline first) is an offline hotel management system for small and boutique properties. Rooms, check-in, housekeeping, guests, folios, invoices and outstanding debts all live on one Windows PC, with optional access from other devices on the same network.
 ### Front desk and room operations
 A live room directory shows which rooms are available, occupied, being cleaned or under maintenance, floor by floor. Express check-in and check-out, a step-by-step booking wizard, category pricing and bulk rate updates keep reception fast even when the internet is out.
 - Floor-by-floor room status grid
@@ -297,14 +298,14 @@ Role-based access lets managers give front desk, housekeeping and admin staff on
 - Works on Windows 7, 8, 10 and 11
 
 ### Built by DroneBug Technologies
-The Amirable family began with an offline-first hotel system for a 20-room property and grew into a native Windows desktop application. We also build custom hotel and lodge systems for properties whose workflow does not fit a standard package.
-Related: Amirable Suite product details (https://www.dronebugtech.shop/products/amirable-suite); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); All products (https://www.dronebugtech.shop/products)
+This hotel system began with an offline-first hotel system for a 20-room property and grew into a native Windows desktop application. We also build custom hotel and lodge systems for properties whose workflow does not fit a standard package.
+Related: Desktop Hotel Management(Offline first) product details (https://www.dronebugtech.shop/products/desktop-hotel-management); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); All products (https://www.dronebugtech.shop/products)
 
 ---
 
-## Amirable Suite — desktop hotel management
-URL: https://www.dronebugtech.shop/products/amirable-suite
-Title: Amirable Suite — Offline Hotel Management Software | DroneBug
+## Desktop Hotel Management(Offline first)
+URL: https://www.dronebugtech.shop/products/desktop-hotel-management
+Title: Desktop Hotel Management(Offline first) | DroneBug
 A complete hotel management application for small and boutique properties, wrapped as a native Windows desktop app with local records, staff roles and an optional local network view. Built by DroneBug Technologies and Services.
 ### Operations at a glance
 An operations dashboard shows occupancy, active revenue, expected arrivals and housekeeping alerts, with a visual breakdown of room status. Recent operational history is logged so managers can see what changed and when.
@@ -325,7 +326,7 @@ Manage room categories and rates, move rooms between available, occupied, cleani
 Guest profiles carry contact details, VIP status, visit history, total spend and concierge notes. Post payments against active folios, settle checked-out guest debts, make manual adjustments with an audit trail, and print professional branded invoices. Admin screens cover the room catalog, categories, staff permissions and rate changes.
 
 ### Platform and availability
-Amirable Suite runs on Windows 7 (32-bit and 64-bit), Windows 8, Windows 10 and Windows 11 as an installed desktop application, with records held locally on the property. It is a proprietary system; contact DroneBug Technologies for a demonstration or a customised deployment.
+Desktop Hotel Management(Offline first) runs on Windows 7 (32-bit and 64-bit), Windows 8, Windows 10 and Windows 11 as an installed desktop application, with records held locally on the property. It is a proprietary system; contact DroneBug Technologies for a demonstration or a customised deployment.
 Related: Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); All products (https://www.dronebugtech.shop/products); Request a demonstration (https://www.dronebugtech.shop#contact)
 
 ---
@@ -361,10 +362,10 @@ Related: Inventory and records software (https://www.dronebugtech.shop/solutions
 
 ---
 
-## ShamHaleen Easy Buy — customized Android app for business use
-URL: https://www.dronebugtech.shop/products/shamhaleen-easy-buy
-Title: ShamHaleen Easy Buy — Customized Android App for Business Use | DroneBug
-A customized Android app for business use, built by DroneBug Technologies and Services. Take a sale, track stock, log installment collections and print receipts with no internet required.
+## Customized android business app(Offline first)
+URL: https://www.dronebugtech.shop/products/customized-android-business-app
+Title: Customized android business app(Offline first) | DroneBug
+A customized Android business app built by DroneBug Technologies for shop and field use. Take a sale, track stock, log installment collections and print receipts with no internet required.
 ### Point of sale built for phone retail
 Switch between a dense grid view for tablets and a fast list view, filter across more than twenty product series, and choose full cash payment or installment financing with automatic down payment and one to twelve month tenures. Receipts are generated instantly as thermal PNG and PDF files with the store logo and contact details.
 - Grid and list checkout modes
@@ -495,7 +496,7 @@ Offline does not mean isolated. A well-designed local tool should still produce 
 - A clear upgrade path without losing history
 
 ### Where DroneBug fits
-DIRMS, DroneBug Business Ledger, MyPettyTrading, ShamHaleen Easy Buy, Amirable Suite and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
+DIRMS, DroneBug Business Ledger, MyPettyTrading, Customized android business app(Offline first), Desktop Hotel Management(Offline first) and BizAdvisor are all built around this principle. They differ in what they manage, but they share the same promise: daily work continues with no internet, and your records stay with you.
 Related: See the software (https://www.dronebugtech.shop/products); Inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); More guides (https://www.dronebugtech.shop/resources)
 
 ---
@@ -552,7 +553,7 @@ Insist on itemised folios, extra charges, quick payment posting, branded invoice
 
 ### Where the records live
 Ask whether the system keeps working when the internet fails, where guest information is stored, and how you export it. For many independent properties, a local Windows installation with optional access from other devices on the same network is cheaper and safer than a hosted service.
-Related: Amirable Suite (https://www.dronebugtech.shop/products/amirable-suite); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); More guides (https://www.dronebugtech.shop/resources)
+Related: Desktop Hotel Management(Offline first) (https://www.dronebugtech.shop/products/desktop-hotel-management); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); More guides (https://www.dronebugtech.shop/resources)
 
 ---
 
@@ -575,11 +576,11 @@ A useful inventory app is more than a list of products. Every sale should reduce
 - Receipts, backups and familiar exports
 
 ### DroneBug Android tools
-ShamHaleen Easy Buy is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.
+Customized android business app(Offline first) is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.
 
 ### Choosing between Android and a computer
 If most sales happen at one fixed counter with a receipt printer, a Windows point of sale is usually faster for a busy queue. If selling happens in several places or the budget is tight, Android is the practical choice. Many businesses use both: a PC system at the main shop and an Android app for field sales.
-Related: ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS comparison (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+Related: Customized android business app(Offline first) (https://www.dronebugtech.shop/products/customized-android-business-app); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS comparison (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
 
 ---
 
@@ -628,7 +629,7 @@ A mature desktop system typically offers deeper reports, price controls and role
 
 ### Cost and a hybrid approach
 Compare the full first-year cost rather than the headline price: device, printer, setup, support and any subscription. Many businesses end up with both — a desktop system at the main store and an Android app for market days, deliveries or a second branch.
-Related: Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); ShamHaleen Easy Buy (https://www.dronebugtech.shop/products/shamhaleen-easy-buy); DIRMS (https://www.dronebugtech.shop/products/dirms); More guides (https://www.dronebugtech.shop/resources)
+Related: Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Customized android business app(Offline first) (https://www.dronebugtech.shop/products/customized-android-business-app); DIRMS (https://www.dronebugtech.shop/products/dirms); More guides (https://www.dronebugtech.shop/resources)
 
 ---
 
@@ -679,4 +680,28 @@ Place the scanner and printer where staff can reach them without moving stock. K
 ### Branding and records
 Add your shop name, address and phone number to the receipt header. A printed receipt is both a customer courtesy and proof of sale. Keep the digital copy in the system so you can reprint it later or include it in a dated report.
 Related: DIRMS receipt and hardware setup (https://www.dronebugtech.shop/products/dirms); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## Mobile Sheet Tool(offline)
+URL: https://www.dronebugtech.shop/products/mobile-sheet-tool
+Title: Mobile Sheet Tool(offline) | DroneBug
+An offline Android tool built for Mobgal Khairu: keep a member registry, bring sheets in and out, and produce clean A4 letterhead reports without an internet connection.
+### Built around a real organisation
+This tool was developed for Mobgal Khairu Youth Movement to keep member information in one place on an Android phone. Records are entered on the device and remain there; no account or internet connection is required for daily use.
+- Android member registry
+- Records kept on the device
+- No account required
+- Works with no internet
+
+### Sheets and reports without a connection
+The app imports and exports spreadsheets so existing lists can be brought in and shared again when needed. It also produces A4 letters with the organisation letterhead, ready to print or send.
+- CSV and XLSX import
+- CSV and XLSX export
+- A4 letterhead PDF reports
+- Print or share when you are ready
+
+### Availability
+The tool is a custom build for Mobgal Khairu. DroneBug Technologies can demonstrate it and create similar offline Android tools for other organisations.
+Related: All products (https://www.dronebugtech.shop/products); Android business apps (https://www.dronebugtech.shop/solutions/android-inventory-app); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development)
 

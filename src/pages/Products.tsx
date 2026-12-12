@@ -144,12 +144,13 @@ export default function Products() {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { to: '/products/amirable-suite', name: 'Amirable Suite', desc: 'Hotel management for Windows — front desk, rooms, housekeeping, guests and billing.' },
+              { to: '/products/desktop-hotel-management', name: 'Desktop Hotel Management(Offline first)', desc: 'Hotel management for Windows — front desk, rooms, housekeeping, guests and billing.' },
               { to: '/products/dronebug-business-ledger', name: 'DroneBug Business Ledger', desc: 'A private offline ledger with one continuous book per business and dated reports.' },
-              { to: '/products/shamhaleen-easy-buy', name: 'ShamHaleen Easy Buy', desc: 'Offline Android point of sale, stock control and installment collections.' },
+              { to: '/products/customized-android-business-app', name: 'Customized android business app(Offline first)', desc: 'Offline Android point of sale, stock control and installment collections.' },
               { to: '/products/bizadvisor', name: 'BizAdvisor', desc: 'Offline Android income and expense tracking with analysis. Live preview available.' },
               { to: '/products/business-pilot-ai', name: 'Business Pilot AI', desc: 'Report gathering, file organisation and AI-powered summaries for teams.' },
               { to: '/products/jm-news-cms', name: 'JM News CMS', desc: 'Publishing platform with customisable themes and full editorial controls.' },
+              { to: '/products/mobile-sheet-tool', name: 'Mobile Sheet Tool(offline)', desc: 'Android member registry with sheet import, export and A4 letterhead reports.' },
             ].map((item) => (
               <Link
                 key={item.to}
