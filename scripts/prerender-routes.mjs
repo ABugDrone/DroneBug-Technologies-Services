@@ -147,6 +147,7 @@ function snapshot(page) {
       </nav>
       <main><article>
         <h1>${esc(page.h1)}</h1>
+        ${page.availability ? `<p>Availability: ${esc(page.availability)}</p>` : ''}
         <p>${esc(page.lede)}</p>
         ${sections}
         <section><h2>Explore more</h2><ul>${links}</ul></section>

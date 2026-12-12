@@ -230,4 +230,54 @@
       <image:title>DroneBug Technologies &amp; Services logo with the slogan Precision systems. Simplified workflows.</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/android-inventory-app</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-mypettytrading.png</image:loc>
+      <image:title>DroneBug Android inventory and point of sale apps working without internet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/solutions/pos-system-for-pc</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS v2.1.0 Storebox — offline Windows point of sale and inventory software</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS point of sale and DroneBug Android inventory apps compared</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>DIRMS inventory management for supermarkets and cold stores</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.dronebugtech.shop/og-dirms.png</image:loc>
+      <image:title>Barcode scanner and thermal receipt printer setup for a shop point of sale</image:title>
+    </image:image>
+  </url>
 </urlset>

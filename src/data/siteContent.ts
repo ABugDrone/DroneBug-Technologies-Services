@@ -23,6 +23,8 @@ export interface SitePage {
   image: string;
   imageAlt: string;
   lastmod: string;
+  availability?: string;
+  cta?: { href: string; label: string };
   schema?: Record<string, unknown>;
 }
 

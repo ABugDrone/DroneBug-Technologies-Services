@@ -28,10 +28,15 @@
     { "source": "/solutions/ai-powered-applications", "destination": "/solutions/ai-powered-applications.html" },
     { "source": "/solutions/inventory-management-software", "destination": "/solutions/inventory-management-software.html" },
     { "source": "/solutions/hotel-management-software", "destination": "/solutions/hotel-management-software.html" },
+    { "source": "/solutions/android-inventory-app", "destination": "/solutions/android-inventory-app.html" },
+    { "source": "/solutions/pos-system-for-pc", "destination": "/solutions/pos-system-for-pc.html" },
     { "source": "/resources", "destination": "/resources.html" },
     { "source": "/resources/offline-first-software-for-african-businesses", "destination": "/resources/offline-first-software-for-african-businesses.html" },
     { "source": "/resources/how-to-choose-a-pos-and-inventory-system", "destination": "/resources/how-to-choose-a-pos-and-inventory-system.html" },
     { "source": "/resources/hotel-management-software-checklist", "destination": "/resources/hotel-management-software-checklist.html" },
+    { "source": "/resources/android-inventory-app-vs-desktop-pos", "destination": "/resources/android-inventory-app-vs-desktop-pos.html" },
+    { "source": "/resources/inventory-management-for-supermarkets", "destination": "/resources/inventory-management-for-supermarkets.html" },
+    { "source": "/resources/barcode-and-thermal-receipt-guide", "destination": "/resources/barcode-and-thermal-receipt-guide.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "redirects": [

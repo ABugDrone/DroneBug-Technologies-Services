@@ -41,14 +41,46 @@
         }
       ],
       "links": [
-        { "href": "/products", "text": "Browse our software products" },
-        { "href": "/solutions", "text": "Explore business software solutions" },
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" },
-        { "href": "/solutions/ai-powered-applications", "text": "AI-powered applications" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory, sales and records software" },
-        { "href": "/solutions/hotel-management-software", "text": "Hotel management software" },
-        { "href": "/resources", "text": "Guides and resources" },
-        { "href": "/partners", "text": "Businesses running on DroneBug" }
+        {
+          "href": "/products",
+          "text": "Browse our software products"
+        },
+        {
+          "href": "/solutions",
+          "text": "Explore business software solutions"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        },
+        {
+          "href": "/solutions/ai-powered-applications",
+          "text": "AI-powered applications"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory, sales and records software"
+        },
+        {
+          "href": "/solutions/hotel-management-software",
+          "text": "Hotel management software"
+        },
+        {
+          "href": "/resources",
+          "text": "Guides and resources"
+        },
+        {
+          "href": "/partners",
+          "text": "Businesses running on DroneBug"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory and POS apps"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS systems for PC"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -94,15 +126,50 @@
         }
       ],
       "links": [
-        { "href": "/products/dirms", "text": "DIRMS review and download" },
-        { "href": "/products/mypettytrading", "text": "MyPettyTrading review" },
-        { "href": "/products/amirable-suite", "text": "Amirable Suite hotel system" },
-        { "href": "/products/golden-kobo-plus-ledger", "text": "Golden Kobo Plus Ledger" },
-        { "href": "/products/mobile-ims-easybuy", "text": "ShamHalee EasyBuy Mobile IMS" },
-        { "href": "/products/finvault", "text": "FinVault" },
-        { "href": "/products/orgs", "text": "ORGs" },
-        { "href": "/products/jm-news-cms", "text": "JM News CMS" },
-        { "href": "/solutions", "text": "All solutions" }
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS review and download"
+        },
+        {
+          "href": "/products/mypettytrading",
+          "text": "MyPettyTrading review"
+        },
+        {
+          "href": "/products/amirable-suite",
+          "text": "Amirable Suite hotel system"
+        },
+        {
+          "href": "/products/golden-kobo-plus-ledger",
+          "text": "Golden Kobo Plus Ledger"
+        },
+        {
+          "href": "/products/mobile-ims-easybuy",
+          "text": "ShamHalee EasyBuy Mobile IMS"
+        },
+        {
+          "href": "/products/finvault",
+          "text": "FinVault"
+        },
+        {
+          "href": "/products/orgs",
+          "text": "ORGs"
+        },
+        {
+          "href": "/products/jm-news-cms",
+          "text": "JM News CMS"
+        },
+        {
+          "href": "/solutions",
+          "text": "All solutions"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory apps"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS systems for PC"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -111,6 +178,7 @@
     {
       "route": "/products/dirms",
       "kind": "existing",
+      "availability": "Free download",
       "title": "DIRMS v2.1.0 Storebox — Inventory & Records Management | DroneBug",
       "description": "DIRMS v2.1.0 Storebox: offline-first POS, inventory & records with discount and coupon sales, global currency selection and clock-tamper guard. Free download for Windows.",
       "h1": "DIRMS v2.1.0 Storebox",
@@ -143,9 +211,18 @@
         }
       ],
       "links": [
-        { "href": "/documentation", "text": "DIRMS documentation" },
-        { "href": "/products", "text": "All products" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory, sales and records software" }
+        {
+          "href": "/documentation",
+          "text": "DIRMS documentation"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory, sales and records software"
+        }
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
@@ -156,13 +233,18 @@
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows 10/11 x64",
         "softwareVersion": "2.1.0",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NGN" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "NGN"
+        },
         "downloadUrl": "https://raw.githubusercontent.com/ABugDrone/joainas-supermarket-pos/main/bundle/DIRMS%20Storebox_2.1.0_x64-setup.exe"
       }
     },
     {
       "route": "/products/dsms",
       "kind": "existing",
+      "availability": "In development",
       "title": "DSMS — Coming Soon | DroneBug Technologies",
       "description": "DSMS (DroneBug Sheets Management System) — upcoming offline desktop companion: Organize, Analyze, Simplify, Achieve.",
       "h1": "DSMS — DroneBug Sheets Management System",
@@ -171,12 +253,23 @@
         {
           "h2": "What is coming",
           "body": "DSMS is in development as a local companion for businesses that keep a lot of information in spreadsheets. It follows the same principle as our other products: work on your own computer, keep your records private, and avoid recurring cloud costs.",
-          "bullets": ["Organize", "Analyze", "Simplify", "Achieve"]
+          "bullets": [
+            "Organize",
+            "Analyze",
+            "Simplify",
+            "Achieve"
+          ]
         }
       ],
       "links": [
-        { "href": "/products", "text": "All products" },
-        { "href": "/products/dirms", "text": "DIRMS" }
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS"
+        }
       ],
       "image": "/og-dsms.png",
       "imageAlt": "DSMS — DroneBug Sheets Management System",
@@ -191,6 +284,11 @@
     {
       "route": "/products/mypettytrading",
       "kind": "existing",
+      "availability": "Coming to Google Play soon — message us to get it",
+      "cta": {
+        "href": "https://wa.me/p/29123150204001326/2347035716349",
+        "label": "Message us about the app"
+      },
       "title": "MyPettyTrading — Offline Pocket Bookkeeper | DroneBug",
       "description": "MyPettyTrading is a 100% offline Android bookkeeping app for petty traders, shops and stalls: sales, expenses, credit, inventory, receipts, and staff sync.",
       "h1": "MyPettyTrading",
@@ -215,9 +313,18 @@
         }
       ],
       "links": [
-        { "href": "/privacy-policy", "text": "MyPettyTrading privacy policy" },
-        { "href": "/products", "text": "All products" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and sales software" }
+        {
+          "href": "/privacy-policy",
+          "text": "MyPettyTrading privacy policy"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and sales software"
+        }
       ],
       "image": "/og-mypettytrading.png",
       "imageAlt": "MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls",
@@ -227,7 +334,11 @@
         "name": "MyPettyTrading",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Android",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NGN" }
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "NGN"
+        }
       }
     },
     {
@@ -255,8 +366,14 @@
         }
       ],
       "links": [
-        { "href": "/products/mypettytrading", "text": "About MyPettyTrading" },
-        { "href": "/", "text": "DroneBug Technologies home" }
+        {
+          "href": "/products/mypettytrading",
+          "text": "About MyPettyTrading"
+        },
+        {
+          "href": "/",
+          "text": "DroneBug Technologies home"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -277,8 +394,14 @@
         }
       ],
       "links": [
-        { "href": "/products", "text": "See the software they use" },
-        { "href": "/", "text": "Home" }
+        {
+          "href": "/products",
+          "text": "See the software they use"
+        },
+        {
+          "href": "/",
+          "text": "Home"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -309,8 +432,14 @@
         }
       ],
       "links": [
-        { "href": "/products/dirms", "text": "DIRMS review and download" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS review and download"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        }
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
@@ -319,11 +448,31 @@
         "@type": "HowTo",
         "name": "How to set up and use DIRMS",
         "step": [
-          { "@type": "HowToStep", "name": "Install", "text": "Run the Windows setup file and follow the on-screen prompts." },
-          { "@type": "HowToStep", "name": "Set up your shop", "text": "Enter shop name, currency, receipt details and printer settings." },
-          { "@type": "HowToStep", "name": "Add products", "text": "Create your catalog with barcodes, units, cost and selling prices and opening stock." },
-          { "@type": "HowToStep", "name": "Sell and print", "text": "Check out on the Sell Service screen and print or save the receipt." },
-          { "@type": "HowToStep", "name": "Back up", "text": "Save a dated backup of your records to a folder and keep a second copy elsewhere." }
+          {
+            "@type": "HowToStep",
+            "name": "Install",
+            "text": "Run the Windows setup file and follow the on-screen prompts."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Set up your shop",
+            "text": "Enter shop name, currency, receipt details and printer settings."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Add products",
+            "text": "Create your catalog with barcodes, units, cost and selling prices and opening stock."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Sell and print",
+            "text": "Check out on the Sell Service screen and print or save the receipt."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Back up",
+            "text": "Save a dated backup of your records to a folder and keep a second copy elsewhere."
+          }
         ]
       }
     },
@@ -357,12 +506,38 @@
         }
       ],
       "links": [
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" },
-        { "href": "/solutions/ai-powered-applications", "text": "AI-powered applications" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory, sales and records management" },
-        { "href": "/solutions/hotel-management-software", "text": "Hotel management software" },
-        { "href": "/products", "text": "Our software products" },
-        { "href": "/resources", "text": "Guides and resources" }
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        },
+        {
+          "href": "/solutions/ai-powered-applications",
+          "text": "AI-powered applications"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory, sales and records management"
+        },
+        {
+          "href": "/solutions/hotel-management-software",
+          "text": "Hotel management software"
+        },
+        {
+          "href": "/products",
+          "text": "Our software products"
+        },
+        {
+          "href": "/resources",
+          "text": "Guides and resources"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory apps"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS systems for PC"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -424,17 +599,38 @@
         }
       ],
       "links": [
-        { "href": "/products", "text": "See software we have already built" },
-        { "href": "/solutions/ai-powered-applications", "text": "AI-powered applications" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and records software" },
-        { "href": "/solutions/hotel-management-software", "text": "Hotel management software" },
-        { "href": "/partners", "text": "Businesses we work with" },
-        { "href": "/#pricing", "text": "Book a consultation" }
+        {
+          "href": "/products",
+          "text": "See software we have already built"
+        },
+        {
+          "href": "/solutions/ai-powered-applications",
+          "text": "AI-powered applications"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and records software"
+        },
+        {
+          "href": "/solutions/hotel-management-software",
+          "text": "Hotel management software"
+        },
+        {
+          "href": "/partners",
+          "text": "Businesses we work with"
+        },
+        {
+          "href": "/#pricing",
+          "text": "Book a consultation"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
       "lastmod": "2026-12-12",
-      "schema": { "@type": "Service", "serviceType": "Custom Software Development" }
+      "schema": {
+        "@type": "Service",
+        "serviceType": "Custom Software Development"
+      }
     },
     {
       "route": "/solutions/ai-powered-applications",
@@ -477,15 +673,30 @@
         }
       ],
       "links": [
-        { "href": "/products/orgs", "text": "ORGs — reports with AI-powered summaries" },
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" },
-        { "href": "/resources", "text": "Guides and resources" },
-        { "href": "/#pricing", "text": "Book a consultation" }
+        {
+          "href": "/products/orgs",
+          "text": "ORGs — reports with AI-powered summaries"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        },
+        {
+          "href": "/resources",
+          "text": "Guides and resources"
+        },
+        {
+          "href": "/#pricing",
+          "text": "Book a consultation"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
       "lastmod": "2026-12-12",
-      "schema": { "@type": "Service", "serviceType": "AI-Powered Application Development" }
+      "schema": {
+        "@type": "Service",
+        "serviceType": "AI-Powered Application Development"
+      }
     },
     {
       "route": "/solutions/inventory-management-software",
@@ -524,18 +735,62 @@
         }
       ],
       "links": [
-        { "href": "/products/dirms", "text": "DIRMS — free Windows POS and inventory" },
-        { "href": "/products/golden-kobo-plus-ledger", "text": "Golden Kobo Plus Ledger" },
-        { "href": "/products/mobile-ims-easybuy", "text": "ShamHalee EasyBuy Mobile IMS" },
-        { "href": "/products/mypettytrading", "text": "MyPettyTrading" },
-        { "href": "/products/dsms", "text": "DSMS — sheets companion" },
-        { "href": "/resources/how-to-choose-a-pos-and-inventory-system", "text": "How to choose a POS and inventory system" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS — free Windows POS and inventory"
+        },
+        {
+          "href": "/products/golden-kobo-plus-ledger",
+          "text": "Golden Kobo Plus Ledger"
+        },
+        {
+          "href": "/products/mobile-ims-easybuy",
+          "text": "ShamHalee EasyBuy Mobile IMS"
+        },
+        {
+          "href": "/products/mypettytrading",
+          "text": "MyPettyTrading"
+        },
+        {
+          "href": "/products/dsms",
+          "text": "DSMS — sheets companion"
+        },
+        {
+          "href": "/resources/how-to-choose-a-pos-and-inventory-system",
+          "text": "How to choose a POS and inventory system"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory apps"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS systems for PC"
+        },
+        {
+          "href": "/resources/android-inventory-app-vs-desktop-pos",
+          "text": "Android app vs desktop POS"
+        },
+        {
+          "href": "/resources/inventory-management-for-supermarkets",
+          "text": "Supermarket inventory guide"
+        },
+        {
+          "href": "/resources/barcode-and-thermal-receipt-guide",
+          "text": "Barcode and receipt setup"
+        }
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
       "lastmod": "2026-12-12",
-      "schema": { "@type": "Service", "serviceType": "Inventory, POS and Records Management Software" }
+      "schema": {
+        "@type": "Service",
+        "serviceType": "Inventory, POS and Records Management Software"
+      }
     },
     {
       "route": "/solutions/hotel-management-software",
@@ -584,19 +839,39 @@
         }
       ],
       "links": [
-        { "href": "/products/amirable-suite", "text": "Amirable Suite product details" },
-        { "href": "/resources/hotel-management-software-checklist", "text": "Hotel software buying checklist" },
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/products/amirable-suite",
+          "text": "Amirable Suite product details"
+        },
+        {
+          "href": "/resources/hotel-management-software-checklist",
+          "text": "Hotel software buying checklist"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
       "lastmod": "2026-12-12",
-      "schema": { "@type": "Service", "serviceType": "Hotel Management Software" }
+      "schema": {
+        "@type": "Service",
+        "serviceType": "Hotel Management Software"
+      }
     },
     {
       "route": "/products/amirable-suite",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
       "title": "Amirable Suite — Offline Hotel Management Software | DroneBug",
       "description": "Amirable Suite: a Windows desktop hotel management system with room directory, front desk, housekeeping, guest folios, invoices and debt ledgers, running locally with no internet required.",
       "h1": "Amirable Suite — desktop hotel management",
@@ -635,9 +910,18 @@
         }
       ],
       "links": [
-        { "href": "/solutions/hotel-management-software", "text": "Hotel management software" },
-        { "href": "/products", "text": "All products" },
-        { "href": "/#contact", "text": "Request a demonstration" }
+        {
+          "href": "/solutions/hotel-management-software",
+          "text": "Hotel management software"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/#contact",
+          "text": "Request a demonstration"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -653,6 +937,11 @@
     {
       "route": "/products/golden-kobo-plus-ledger",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
       "title": "Golden Kobo Plus Ledger — Offline Business Ledger | DroneBug",
       "description": "Golden Kobo Plus Ledger is a private, completely offline business ledger with one continuous book per business, stock transfers, dated PDF and Excel reports, built by DroneBug Technologies.",
       "h1": "Golden Kobo Plus Ledger",
@@ -695,9 +984,18 @@
         }
       ],
       "links": [
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and records software" },
-        { "href": "/products", "text": "All products" },
-        { "href": "/partners", "text": "Our partners" }
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and records software"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/partners",
+          "text": "Our partners"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -713,6 +1011,11 @@
     {
       "route": "/products/mobile-ims-easybuy",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
       "title": "ShamHalee EasyBuy Mobile IMS — Offline Android POS & Installment Ledger | DroneBug",
       "description": "A 100% offline Android inventory management, point of sale and customer installment ledger for phone retail financing sub-agents, with thermal receipts, device catalogues and visual analytics.",
       "h1": "ShamHalee EasyBuy — Mobile IMS and offline installment ledger",
@@ -750,9 +1053,18 @@
         }
       ],
       "links": [
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and records software" },
-        { "href": "/products/mypettytrading", "text": "MyPettyTrading" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and records software"
+        },
+        {
+          "href": "/products/mypettytrading",
+          "text": "MyPettyTrading"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        }
       ],
       "image": "/og-mypettytrading.png",
       "imageAlt": "MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls",
@@ -768,6 +1080,11 @@
     {
       "route": "/products/finvault",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request access"
+      },
       "title": "FinVault — Offline Income & Expense Tracker for Android | DroneBug",
       "description": "FinVault is a completely offline Android expense and income tracker with calculator, analysis and multi-ledger support, showing your personal finances in your preferred country currency.",
       "h1": "FinVault — offline income and expense tracker",
@@ -786,12 +1103,22 @@
         {
           "h2": "Multiple ledgers, one device",
           "body": "Multi-ledger support lets you keep separate books for different purposes while everything stays on the phone. There is no account to create, no internet requirement and no personal financial information sent anywhere.",
-          "bullets": ["Separate ledgers on one phone", "Works with no internet", "No account required"]
+          "bullets": [
+            "Separate ledgers on one phone",
+            "Works with no internet",
+            "No account required"
+          ]
         }
       ],
       "links": [
-        { "href": "/products", "text": "All products" },
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" }
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        }
       ],
       "image": "/og-mypettytrading.png",
       "imageAlt": "MyPettyTrading app icon and splash screen — offline bookkeeping for shops and stalls",
@@ -806,6 +1133,11 @@
     {
       "route": "/products/orgs",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
       "title": "ORGs — Organisational Report Gathering System | DroneBug",
       "description": "ORGs is a desktop report gathering and file management system with department workflows, AI-powered summaries, full-text search, attendance tracking and internal messaging.",
       "h1": "ORGs — Organisational Report Gathering System",
@@ -838,8 +1170,14 @@
         }
       ],
       "links": [
-        { "href": "/solutions/ai-powered-applications", "text": "AI-powered applications" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/solutions/ai-powered-applications",
+          "text": "AI-powered applications"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -854,6 +1192,11 @@
     {
       "route": "/products/jm-news-cms",
       "kind": "product",
+      "availability": "Available by enquiry — demo and licence on request",
+      "cta": {
+        "href": "/#contact",
+        "label": "Request a demo"
+      },
       "title": "JM News CMS — Customisable News Publishing Platform | DroneBug",
       "description": "JM News CMS is a flexible content management platform with five premium themes, full admin customisation, staff roles, comment moderation and live theme editing.",
       "h1": "JM News CMS — customisable news publishing",
@@ -877,8 +1220,14 @@
         }
       ],
       "links": [
-        { "href": "/products", "text": "All products" },
-        { "href": "/solutions/custom-software-development", "text": "Custom software development" }
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/solutions/custom-software-development",
+          "text": "Custom software development"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -910,11 +1259,38 @@
         }
       ],
       "links": [
-        { "href": "/resources/offline-first-software-for-african-businesses", "text": "Why completely offline software wins" },
-        { "href": "/resources/how-to-choose-a-pos-and-inventory-system", "text": "How to choose a POS and inventory system" },
-        { "href": "/resources/hotel-management-software-checklist", "text": "Hotel software buying checklist" },
-        { "href": "/solutions", "text": "All solutions" },
-        { "href": "/products", "text": "All products" }
+        {
+          "href": "/resources/offline-first-software-for-african-businesses",
+          "text": "Why completely offline software wins"
+        },
+        {
+          "href": "/resources/how-to-choose-a-pos-and-inventory-system",
+          "text": "How to choose a POS and inventory system"
+        },
+        {
+          "href": "/resources/hotel-management-software-checklist",
+          "text": "Hotel software buying checklist"
+        },
+        {
+          "href": "/solutions",
+          "text": "All solutions"
+        },
+        {
+          "href": "/products",
+          "text": "All products"
+        },
+        {
+          "href": "/resources/android-inventory-app-vs-desktop-pos",
+          "text": "Android app vs desktop POS"
+        },
+        {
+          "href": "/resources/inventory-management-for-supermarkets",
+          "text": "Supermarket inventory guide"
+        },
+        {
+          "href": "/resources/barcode-and-thermal-receipt-guide",
+          "text": "Barcode and receipt setup"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -961,9 +1337,18 @@
         }
       ],
       "links": [
-        { "href": "/products", "text": "See the software" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and records software" },
-        { "href": "/resources", "text": "More guides" }
+        {
+          "href": "/products",
+          "text": "See the software"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and records software"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
@@ -1011,10 +1396,22 @@
         }
       ],
       "links": [
-        { "href": "/products/dirms", "text": "DIRMS — free Windows POS and inventory" },
-        { "href": "/solutions/inventory-management-software", "text": "Inventory and records software" },
-        { "href": "/documentation", "text": "DIRMS step-by-step guide" },
-        { "href": "/resources", "text": "More guides" }
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS — free Windows POS and inventory"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "Inventory and records software"
+        },
+        {
+          "href": "/documentation",
+          "text": "DIRMS step-by-step guide"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
@@ -1060,12 +1457,331 @@
         }
       ],
       "links": [
-        { "href": "/products/amirable-suite", "text": "Amirable Suite" },
-        { "href": "/solutions/hotel-management-software", "text": "Hotel management software" },
-        { "href": "/resources", "text": "More guides" }
+        {
+          "href": "/products/amirable-suite",
+          "text": "Amirable Suite"
+        },
+        {
+          "href": "/solutions/hotel-management-software",
+          "text": "Hotel management software"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
       ],
       "image": "/og-card.png",
       "imageAlt": "DroneBug Technologies & Services logo with the slogan Precision systems. Simplified workflows.",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "route": "/solutions/android-inventory-app",
+      "kind": "service",
+      "title": "Android Inventory & POS App for Shops | DroneBug",
+      "description": "Offline Android inventory management and point of sale apps for shops, stalls and field agents: stock control, sales records, customer credit, receipts and reports with no internet needed.",
+      "h1": "Android inventory and POS apps that work with no internet",
+      "lede": "A phone in your pocket can run a real stock and sales system. DroneBug builds Android apps that take a sale, reduce stock, record credit and print a receipt even when there is no signal.",
+      "sections": [
+        {
+          "h2": "When a phone is the right tool",
+          "body": "Small shops, market stalls, mobile sellers and field agents rarely have a fixed counter with a computer. An Android app goes where the sale happens: on the shop floor, at a temporary stand, or at a customer location. Records stay on the device, so a weak connection never blocks a transaction.",
+          "bullets": [
+            "Sell and update stock from the same screen",
+            "Work with no internet or account",
+            "Print or share a receipt on the spot",
+            "Carry the business records in your pocket"
+          ]
+        },
+        {
+          "h2": "What the app must actually do",
+          "body": "A useful inventory app is more than a list of products. Every sale should reduce the stock count, produce a dated record and support the way customers really pay, including part payments and credit. Look for clear debtor balances, low-stock alerts, simple backups and exports you control.",
+          "bullets": [
+            "Fast product search and barcode entry",
+            "Customer credit and installment tracking",
+            "Low-stock alerts and dated sales history",
+            "Receipts, backups and familiar exports"
+          ]
+        },
+        {
+          "h2": "DroneBug Android tools",
+          "body": "ShamHalee EasyBuy Mobile IMS is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.",
+          "bullets": []
+        },
+        {
+          "h2": "Choosing between Android and a computer",
+          "body": "If most sales happen at one fixed counter with a receipt printer, a Windows point of sale is usually faster for a busy queue. If selling happens in several places or the budget is tight, Android is the practical choice. Many businesses use both: a PC system at the main shop and an Android app for field sales.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/products/mobile-ims-easybuy",
+          "text": "ShamHalee EasyBuy Mobile IMS"
+        },
+        {
+          "href": "/products/mypettytrading",
+          "text": "MyPettyTrading"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS system for PC"
+        },
+        {
+          "href": "/resources/android-inventory-app-vs-desktop-pos",
+          "text": "Android app vs desktop POS comparison"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "All inventory and records software"
+        }
+      ],
+      "image": "/og-mypettytrading.png",
+      "imageAlt": "DroneBug Android inventory and point of sale apps working without internet",
+      "lastmod": "2026-12-12",
+      "schema": {
+        "@type": "Service",
+        "serviceType": "Android Inventory and POS App Development"
+      }
+    },
+    {
+      "route": "/solutions/pos-system-for-pc",
+      "kind": "service",
+      "title": "POS System for PC — Offline Windows Point of Sale | DroneBug",
+      "description": "A Windows point of sale system for supermarkets, shops and warehouses: barcode checkout, stock control, customer credit, thermal receipts, dated reports and local records with no internet needed.",
+      "h1": "A POS system for PC that keeps the queue moving",
+      "lede": "For a fixed counter with a barcode scanner and receipt printer, a Windows point of sale is still the fastest setup. DIRMS combines checkout, inventory, credit and reports in one lightweight desktop application that works completely offline.",
+      "sections": [
+        {
+          "h2": "Where a desktop system earns its place",
+          "body": "If your business sells from one or two fixed locations, handles many items, prints thermal receipts and needs daily reports, a PC system is hard to beat. Staff can scan items at speed, see live prices and stock, and take cash, transfer, card or credit in the same window.",
+          "bullets": [
+            "Fast barcode and text-search checkout",
+            "Multiple payment types including store credit",
+            "Live stock levels and price control",
+            "Thermal receipt printing and local backups"
+          ]
+        },
+        {
+          "h2": "Hardware that matters",
+          "body": "You do not need an expensive terminal. A standard Windows computer, a barcode scanner and a receipt printer cover most shops. Choose a printer with a known paper width and confirm that the software can produce the receipt layout you need before buying hardware.",
+          "bullets": [
+            "Windows 10 or 11 computer",
+            "58 mm or 80 mm thermal printer",
+            "USB barcode scanner",
+            "A separate drive or folder for backups"
+          ]
+        },
+        {
+          "h2": "DIRMS Storebox",
+          "body": "DIRMS v2.1.0 Storebox is free and open source. It covers point of sale, inventory, sales records, customers, expenses, hardware setup, backups and fully customisable receipts, with discounts, seasonal coupons and a clock-tamper guard. Financial records, analytics, most admin options and extra themes belong to PRO or a customised version.",
+          "bullets": []
+        },
+        {
+          "h2": "Moving from paper or a spreadsheet",
+          "body": "Start with a clean product list, correct opening stock and a single payment method. Train cashiers on the ten most common transactions before adding credit and discounts. Keep the old records readable for a few weeks so the new numbers can be checked against reality.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS review and free download"
+        },
+        {
+          "href": "/documentation",
+          "text": "DIRMS step-by-step guide"
+        },
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory app"
+        },
+        {
+          "href": "/resources/inventory-management-for-supermarkets",
+          "text": "Supermarket inventory guide"
+        },
+        {
+          "href": "/solutions/inventory-management-software",
+          "text": "All inventory and records software"
+        }
+      ],
+      "image": "/og-dirms.png",
+      "imageAlt": "DIRMS v2.1.0 Storebox — offline Windows point of sale and inventory software",
+      "lastmod": "2026-12-12",
+      "schema": {
+        "@type": "Service",
+        "serviceType": "POS System for PC"
+      }
+    },
+    {
+      "route": "/resources/android-inventory-app-vs-desktop-pos",
+      "kind": "article",
+      "title": "Android Inventory App vs Desktop POS: Which Fits Your Shop? | DroneBug",
+      "description": "A practical comparison of Android inventory apps and desktop POS systems: speed, portability, hardware, stock accuracy, reporting and total cost, with guidance for shops of different sizes.",
+      "h1": "Android inventory app vs desktop POS: which fits your shop?",
+      "lede": "Both can run stock and sales. The right choice depends on where the sale happens, how many items you carry, and whether you need a fixed counter with a printer. Here is an honest comparison.",
+      "sections": [
+        {
+          "h2": "Speed at the counter",
+          "body": "A desktop system with a scanner and receipt printer is usually faster for a long queue at one till: bigger screen, keyboard shortcuts and immediate printing. A phone is slower for high-volume checkout but wins when the sale happens away from a counter.",
+          "bullets": [
+            "Desktop: best for a busy fixed till",
+            "Android: best for mobile and field selling",
+            "Both: search by name or barcode"
+          ]
+        },
+        {
+          "h2": "Portability and hardware",
+          "body": "An Android app travels in a pocket and needs no extra hardware beyond the phone. A desktop setup needs a computer, scanner and printer, but those are often already present in a shop. Think about where your staff actually work before buying anything.",
+          "bullets": []
+        },
+        {
+          "h2": "Records, credit and reporting",
+          "body": "A mature desktop system typically offers deeper reports, price controls and role-based access. A focused Android app can still handle sales, expenses, customer credit, stock and receipts perfectly well for a smaller operation. The decisive question is which reports you will genuinely read.",
+          "bullets": []
+        },
+        {
+          "h2": "Cost and a hybrid approach",
+          "body": "Compare the full first-year cost rather than the headline price: device, printer, setup, support and any subscription. Many businesses end up with both — a desktop system at the main store and an Android app for market days, deliveries or a second branch.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/solutions/android-inventory-app",
+          "text": "Android inventory apps"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS systems for PC"
+        },
+        {
+          "href": "/products/mobile-ims-easybuy",
+          "text": "ShamHalee EasyBuy Mobile IMS"
+        },
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
+      ],
+      "image": "/og-dirms.png",
+      "imageAlt": "DIRMS point of sale and DroneBug Android inventory apps compared",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "route": "/resources/inventory-management-for-supermarkets",
+      "kind": "article",
+      "title": "Inventory Management for Supermarkets: A Practical Guide | DroneBug",
+      "description": "How supermarkets and cold stores can keep stock accurate: clean product data, barcode discipline, price ranges, low-stock alerts, dated sales reports and reliable backups.",
+      "h1": "Inventory management for supermarkets and cold stores",
+      "lede": "Stock accuracy is not a software feature you switch on. It is a short set of habits supported by the right tool. This guide covers the habits that keep shelves, sales records and cash in agreement.",
+      "sections": [
+        {
+          "h2": "Start with clean product data",
+          "body": "Every product needs one name, one barcode, one unit and a clear cost and selling price. Duplicate entries are the most common cause of wrong stock counts. Decide how you handle loose items, weights and multi-packs before entering hundreds of products.",
+          "bullets": [
+            "One canonical product per item",
+            "Barcodes checked at receiving and checkout",
+            "Units that match how you actually sell",
+            "Cost and selling price ranges agreed in advance"
+          ]
+        },
+        {
+          "h2": "Make every movement visible",
+          "body": "Sales, returns, transfers, damage and stock adjustments all change the count. If any of these happen outside the system, the numbers drift. A good point of sale reduces stock automatically at checkout and gives staff a simple, auditable way to record exceptions.",
+          "bullets": []
+        },
+        {
+          "h2": "Signals a manager should see weekly",
+          "body": "Low-stock alerts, fast and slow movers, cash versus credit sales, and the value tied up in stock are enough to run a small supermarket well. Long reports that nobody reads are worse than four clear numbers.",
+          "bullets": [
+            "Items below reorder level",
+            "Top and bottom selling products",
+            "Cash, transfer, card and credit split",
+            "Stock value on hand"
+          ]
+        },
+        {
+          "h2": "Keep the records recoverable",
+          "body": "Save a dated backup to a folder you control and keep a second copy on another drive. Test a restore once. If a computer is replaced, you should be able to continue the same ledger rather than start again from a spreadsheet.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS for supermarkets"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS system for PC"
+        },
+        {
+          "href": "/resources/how-to-choose-a-pos-and-inventory-system",
+          "text": "How to choose a POS system"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
+      ],
+      "image": "/og-dirms.png",
+      "imageAlt": "DIRMS inventory management for supermarkets and cold stores",
+      "lastmod": "2026-12-12"
+    },
+    {
+      "route": "/resources/barcode-and-thermal-receipt-guide",
+      "kind": "article",
+      "title": "Barcode Scanners and Thermal Receipts: A Shop Setup Guide | DroneBug",
+      "description": "A plain guide to choosing a barcode scanner and thermal receipt printer for a shop point of sale, with practical setup and backup advice from DroneBug Technologies.",
+      "h1": "Barcode scanners and thermal receipts, explained simply",
+      "lede": "Two pieces of hardware make the biggest difference to a shop checkout: a barcode scanner and a thermal printer. Choosing them correctly avoids slow queues and wasted paper.",
+      "sections": [
+        {
+          "h2": "Choosing a scanner",
+          "body": "For most shops, a USB handheld scanner is enough. Confirm it reads the barcode formats printed on your products and that the point of sale accepts scanned input as keyboard-style entry. Test it on your own packaging before buying in bulk.",
+          "bullets": [
+            "USB handheld is sufficient for most counters",
+            "Check the barcode formats you actually use",
+            "Test on real packaging first",
+            "Keep a spare if checkout depends on it"
+          ]
+        },
+        {
+          "h2": "Choosing a receipt printer",
+          "body": "Thermal printers come mainly in 58 mm and 80 mm widths. Pick the width your receipt design expects and confirm the software can produce that layout. Decide whether receipts need a customer copy, a kitchen copy or a file copy for records.",
+          "bullets": []
+        },
+        {
+          "h2": "Setting up for reliable daily use",
+          "body": "Place the scanner and printer where staff can reach them without moving stock. Keep a small supply of paper at the counter. Make sure each sale is saved to your records as well as printed, so a paper jam never becomes a lost transaction.",
+          "bullets": []
+        },
+        {
+          "h2": "Branding and records",
+          "body": "Add your shop name, address and phone number to the receipt header. A printed receipt is both a customer courtesy and proof of sale. Keep the digital copy in the system so you can reprint it later or include it in a dated report.",
+          "bullets": []
+        }
+      ],
+      "links": [
+        {
+          "href": "/products/dirms",
+          "text": "DIRMS receipt and hardware setup"
+        },
+        {
+          "href": "/solutions/pos-system-for-pc",
+          "text": "POS system for PC"
+        },
+        {
+          "href": "/resources",
+          "text": "More guides"
+        }
+      ],
+      "image": "/og-dirms.png",
+      "imageAlt": "Barcode scanner and thermal receipt printer setup for a shop point of sale",
       "lastmod": "2026-12-12"
     }
   ]

@@ -27,7 +27,7 @@ We specialise in lightweight tools that run on the hardware a business already o
 - 5,000+ clients supported
 - 99.99% of reported tech problems resolved
 - 40%+ average client cost reduction
-Related: Browse our software products (https://www.dronebugtech.shop/products); Explore business software solutions (https://www.dronebugtech.shop/solutions); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Guides and resources (https://www.dronebugtech.shop/resources); Businesses running on DroneBug (https://www.dronebugtech.shop/partners)
+Related: Browse our software products (https://www.dronebugtech.shop/products); Explore business software solutions (https://www.dronebugtech.shop/solutions); Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Guides and resources (https://www.dronebugtech.shop/resources); Businesses running on DroneBug (https://www.dronebugtech.shop/partners); Android inventory and POS apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -55,7 +55,7 @@ Beyond retail and hospitality we build focused tools for personal finance, organ
 - FinVault — offline Android income and expense tracker
 - ORGs — organisational report gathering with AI-powered summaries
 - JM News CMS — content management with customisable themes
-Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); FinVault (https://www.dronebugtech.shop/products/finvault); ORGs (https://www.dronebugtech.shop/products/orgs); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions)
+Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); MyPettyTrading review (https://www.dronebugtech.shop/products/mypettytrading); Amirable Suite hotel system (https://www.dronebugtech.shop/products/amirable-suite); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); FinVault (https://www.dronebugtech.shop/products/finvault); ORGs (https://www.dronebugtech.shop/products/orgs); JM News CMS (https://www.dronebugtech.shop/products/jm-news-cms); All solutions (https://www.dronebugtech.shop/solutions); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -173,7 +173,7 @@ Point-of-sale checkout, stock control, customer credit, expense tracking, receip
 
 ### Hotel management software
 Front desk, rooms, housekeeping, guests, folios, invoices and debt tracking for small and boutique hotels, running locally on a Windows PC.
-Related: Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records management (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Our software products (https://www.dronebugtech.shop/products); Guides and resources (https://www.dronebugtech.shop/resources)
+Related: Custom software development (https://www.dronebugtech.shop/solutions/custom-software-development); AI-powered applications (https://www.dronebugtech.shop/solutions/ai-powered-applications); Inventory, sales and records management (https://www.dronebugtech.shop/solutions/inventory-management-software); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); Our software products (https://www.dronebugtech.shop/products); Guides and resources (https://www.dronebugtech.shop/resources); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc)
 
 ---
 
@@ -265,7 +265,7 @@ MyPettyTrading turns any Android phone into a pocket bookkeeper for sales, expen
 
 ### Why completely offline matters
 A shop should not lose a sale because the network is down. All of these tools store records on the device, need no account, and let you export or back up whenever you choose. That also keeps costs predictable: no monthly fee per user, no data charges for daily work.
-Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products)
+Related: DIRMS — free Windows POS and inventory (https://www.dronebugtech.shop/products/dirms); Golden Kobo Plus Ledger (https://www.dronebugtech.shop/products/golden-kobo-plus-ledger); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); DSMS — sheets companion (https://www.dronebugtech.shop/products/dsms); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); All products (https://www.dronebugtech.shop/products); Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
 
 ---
 
@@ -460,7 +460,7 @@ Short, practical checklists for the decisions that matter most: what your point-
 
 ### Working without a constant connection
 A look at why completely offline software remains a sensible choice for many businesses, and how to keep records safe, portable and verifiable.
-Related: Why completely offline software wins (https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); All solutions (https://www.dronebugtech.shop/solutions); All products (https://www.dronebugtech.shop/products)
+Related: Why completely offline software wins (https://www.dronebugtech.shop/resources/offline-first-software-for-african-businesses); How to choose a POS and inventory system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); Hotel software buying checklist (https://www.dronebugtech.shop/resources/hotel-management-software-checklist); All solutions (https://www.dronebugtech.shop/solutions); All products (https://www.dronebugtech.shop/products); Android app vs desktop POS (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); Barcode and receipt setup (https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide)
 
 ---
 
@@ -545,4 +545,130 @@ Insist on itemised folios, extra charges, quick payment posting, branded invoice
 ### Where the records live
 Ask whether the system keeps working when the internet fails, where guest information is stored, and how you export it. For many independent properties, a local Windows installation with optional access from other devices on the same network is cheaper and safer than a hosted service.
 Related: Amirable Suite (https://www.dronebugtech.shop/products/amirable-suite); Hotel management software (https://www.dronebugtech.shop/solutions/hotel-management-software); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## Android inventory and POS apps that work with no internet
+URL: https://www.dronebugtech.shop/solutions/android-inventory-app
+Title: Android Inventory & POS App for Shops | DroneBug
+A phone in your pocket can run a real stock and sales system. DroneBug builds Android apps that take a sale, reduce stock, record credit and print a receipt even when there is no signal.
+### When a phone is the right tool
+Small shops, market stalls, mobile sellers and field agents rarely have a fixed counter with a computer. An Android app goes where the sale happens: on the shop floor, at a temporary stand, or at a customer location. Records stay on the device, so a weak connection never blocks a transaction.
+- Sell and update stock from the same screen
+- Work with no internet or account
+- Print or share a receipt on the spot
+- Carry the business records in your pocket
+
+### What the app must actually do
+A useful inventory app is more than a list of products. Every sale should reduce the stock count, produce a dated record and support the way customers really pay, including part payments and credit. Look for clear debtor balances, low-stock alerts, simple backups and exports you control.
+- Fast product search and barcode entry
+- Customer credit and installment tracking
+- Low-stock alerts and dated sales history
+- Receipts, backups and familiar exports
+
+### DroneBug Android tools
+ShamHalee EasyBuy Mobile IMS is a complete point of sale, inventory and installment ledger for phone retail financing sub-agents, with a 2026 device catalogue and branded thermal receipts. MyPettyTrading is a simpler pocket bookkeeper for sales, expenses, market purchases, credit and inventory. Both keep all information on the phone and need no internet for daily work.
+
+### Choosing between Android and a computer
+If most sales happen at one fixed counter with a receipt printer, a Windows point of sale is usually faster for a busy queue. If selling happens in several places or the budget is tight, Android is the practical choice. Many businesses use both: a PC system at the main shop and an Android app for field sales.
+Related: ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); MyPettyTrading (https://www.dronebugtech.shop/products/mypettytrading); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); Android app vs desktop POS comparison (https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+
+---
+
+## A POS system for PC that keeps the queue moving
+URL: https://www.dronebugtech.shop/solutions/pos-system-for-pc
+Title: POS System for PC — Offline Windows Point of Sale | DroneBug
+For a fixed counter with a barcode scanner and receipt printer, a Windows point of sale is still the fastest setup. DIRMS combines checkout, inventory, credit and reports in one lightweight desktop application that works completely offline.
+### Where a desktop system earns its place
+If your business sells from one or two fixed locations, handles many items, prints thermal receipts and needs daily reports, a PC system is hard to beat. Staff can scan items at speed, see live prices and stock, and take cash, transfer, card or credit in the same window.
+- Fast barcode and text-search checkout
+- Multiple payment types including store credit
+- Live stock levels and price control
+- Thermal receipt printing and local backups
+
+### Hardware that matters
+You do not need an expensive terminal. A standard Windows computer, a barcode scanner and a receipt printer cover most shops. Choose a printer with a known paper width and confirm that the software can produce the receipt layout you need before buying hardware.
+- Windows 10 or 11 computer
+- 58 mm or 80 mm thermal printer
+- USB barcode scanner
+- A separate drive or folder for backups
+
+### DIRMS Storebox
+DIRMS v2.1.0 Storebox is free and open source. It covers point of sale, inventory, sales records, customers, expenses, hardware setup, backups and fully customisable receipts, with discounts, seasonal coupons and a clock-tamper guard. Financial records, analytics, most admin options and extra themes belong to PRO or a customised version.
+
+### Moving from paper or a spreadsheet
+Start with a clean product list, correct opening stock and a single payment method. Train cashiers on the ten most common transactions before adding credit and discounts. Keep the old records readable for a few weeks so the new numbers can be checked against reality.
+Related: DIRMS review and free download (https://www.dronebugtech.shop/products/dirms); DIRMS step-by-step guide (https://www.dronebugtech.shop/documentation); Android inventory app (https://www.dronebugtech.shop/solutions/android-inventory-app); Supermarket inventory guide (https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets); All inventory and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+
+---
+
+## Android inventory app vs desktop POS: which fits your shop?
+URL: https://www.dronebugtech.shop/resources/android-inventory-app-vs-desktop-pos
+Title: Android Inventory App vs Desktop POS: Which Fits Your Shop? | DroneBug
+Both can run stock and sales. The right choice depends on where the sale happens, how many items you carry, and whether you need a fixed counter with a printer. Here is an honest comparison.
+### Speed at the counter
+A desktop system with a scanner and receipt printer is usually faster for a long queue at one till: bigger screen, keyboard shortcuts and immediate printing. A phone is slower for high-volume checkout but wins when the sale happens away from a counter.
+- Desktop: best for a busy fixed till
+- Android: best for mobile and field selling
+- Both: search by name or barcode
+
+### Portability and hardware
+An Android app travels in a pocket and needs no extra hardware beyond the phone. A desktop setup needs a computer, scanner and printer, but those are often already present in a shop. Think about where your staff actually work before buying anything.
+
+### Records, credit and reporting
+A mature desktop system typically offers deeper reports, price controls and role-based access. A focused Android app can still handle sales, expenses, customer credit, stock and receipts perfectly well for a smaller operation. The decisive question is which reports you will genuinely read.
+
+### Cost and a hybrid approach
+Compare the full first-year cost rather than the headline price: device, printer, setup, support and any subscription. Many businesses end up with both — a desktop system at the main store and an Android app for market days, deliveries or a second branch.
+Related: Android inventory apps (https://www.dronebugtech.shop/solutions/android-inventory-app); POS systems for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); ShamHalee EasyBuy Mobile IMS (https://www.dronebugtech.shop/products/mobile-ims-easybuy); DIRMS (https://www.dronebugtech.shop/products/dirms); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## Inventory management for supermarkets and cold stores
+URL: https://www.dronebugtech.shop/resources/inventory-management-for-supermarkets
+Title: Inventory Management for Supermarkets: A Practical Guide | DroneBug
+Stock accuracy is not a software feature you switch on. It is a short set of habits supported by the right tool. This guide covers the habits that keep shelves, sales records and cash in agreement.
+### Start with clean product data
+Every product needs one name, one barcode, one unit and a clear cost and selling price. Duplicate entries are the most common cause of wrong stock counts. Decide how you handle loose items, weights and multi-packs before entering hundreds of products.
+- One canonical product per item
+- Barcodes checked at receiving and checkout
+- Units that match how you actually sell
+- Cost and selling price ranges agreed in advance
+
+### Make every movement visible
+Sales, returns, transfers, damage and stock adjustments all change the count. If any of these happen outside the system, the numbers drift. A good point of sale reduces stock automatically at checkout and gives staff a simple, auditable way to record exceptions.
+
+### Signals a manager should see weekly
+Low-stock alerts, fast and slow movers, cash versus credit sales, and the value tied up in stock are enough to run a small supermarket well. Long reports that nobody reads are worse than four clear numbers.
+- Items below reorder level
+- Top and bottom selling products
+- Cash, transfer, card and credit split
+- Stock value on hand
+
+### Keep the records recoverable
+Save a dated backup to a folder you control and keep a second copy on another drive. Test a restore once. If a computer is replaced, you should be able to continue the same ledger rather than start again from a spreadsheet.
+Related: DIRMS for supermarkets (https://www.dronebugtech.shop/products/dirms); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); How to choose a POS system (https://www.dronebugtech.shop/resources/how-to-choose-a-pos-and-inventory-system); More guides (https://www.dronebugtech.shop/resources)
+
+---
+
+## Barcode scanners and thermal receipts, explained simply
+URL: https://www.dronebugtech.shop/resources/barcode-and-thermal-receipt-guide
+Title: Barcode Scanners and Thermal Receipts: A Shop Setup Guide | DroneBug
+Two pieces of hardware make the biggest difference to a shop checkout: a barcode scanner and a thermal printer. Choosing them correctly avoids slow queues and wasted paper.
+### Choosing a scanner
+For most shops, a USB handheld scanner is enough. Confirm it reads the barcode formats printed on your products and that the point of sale accepts scanned input as keyboard-style entry. Test it on your own packaging before buying in bulk.
+- USB handheld is sufficient for most counters
+- Check the barcode formats you actually use
+- Test on real packaging first
+- Keep a spare if checkout depends on it
+
+### Choosing a receipt printer
+Thermal printers come mainly in 58 mm and 80 mm widths. Pick the width your receipt design expects and confirm the software can produce that layout. Decide whether receipts need a customer copy, a kitchen copy or a file copy for records.
+
+### Setting up for reliable daily use
+Place the scanner and printer where staff can reach them without moving stock. Keep a small supply of paper at the counter. Make sure each sale is saved to your records as well as printed, so a paper jam never becomes a lost transaction.
+
+### Branding and records
+Add your shop name, address and phone number to the receipt header. A printed receipt is both a customer courtesy and proof of sale. Keep the digital copy in the system so you can reprint it later or include it in a dated report.
+Related: DIRMS receipt and hardware setup (https://www.dronebugtech.shop/products/dirms); POS system for PC (https://www.dronebugtech.shop/solutions/pos-system-for-pc); More guides (https://www.dronebugtech.shop/resources)
 

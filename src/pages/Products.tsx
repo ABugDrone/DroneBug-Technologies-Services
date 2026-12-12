@@ -167,6 +167,12 @@ export default function Products() {
             <Link to="/solutions" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full">
               Explore solutions
             </Link>
+            <Link to="/solutions/android-inventory-app" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 rounded-full">
+              Android inventory apps
+            </Link>
+            <Link to="/solutions/pos-system-for-pc" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 rounded-full">
+              POS systems for PC
+            </Link>
             <Link to="/resources" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 rounded-full">
               Read the guides
             </Link>

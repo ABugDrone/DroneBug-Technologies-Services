@@ -113,7 +113,7 @@ vercel domains add www.dronebugtech.shop
 
 ```bash
 curl -I https://www.dronebugtech.shop/robots.txt          # Sitemap: https://www.dronebugtech.shop/sitemap.xml
-curl https://www.dronebugtech.shop/sitemap.xml             # 23 URLs with image entries and real lastmod dates
+curl https://www.dronebugtech.shop/sitemap.xml             # 28 URLs with image entries and real lastmod dates
 curl https://www.dronebugtech.shop/llms.txt                # AI crawlable index
 curl https://www.dronebugtech.shop/llms-full.txt           # full text of every page, generated at build
 curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o '<h1>[^<]*<' # real HTML content
@@ -128,6 +128,7 @@ curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o
 
 ## Version history
 
+- 2026-12-12 Inventory and POS cluster, priority one. Added two solution pages (Android inventory and POS apps, POS system for PC) and three buying guides (Android app versus desktop POS, supermarket inventory management, barcode and thermal receipt setup), with cross-links from home, solutions, products and resources. Product pages now declare honest availability: DIRMS is the only free download, MyPettyTrading is heading to Google Play, and all other products are demo or licence by enquiry. Sitemap grew from 23 to 28 URLs and llms-full.txt from 43 KB to 54 KB.
 - 2026-12-12 Global search visibility release. Every route now ships real, crawler-visible HTML with headings, body copy and internal links instead of an empty application shell. Added four solution pages (custom software development, AI-powered applications, inventory and records management, hotel management), six product pages drawn from verified ABugDrone repositories (Amirable Suite, Golden Kobo Plus Ledger, ShamHalee EasyBuy Mobile IMS, FinVault, ORGs, JM News CMS) and three practical buying guides, with navigation and footer links throughout. Schema is now scoped per page: false site search and invalid homepage breadcrumbs removed, LocalBusiness and Worldwide service area added, and product, service, article, collection and how-to schemas generated per route. Sitemap, llms.txt and llms-full.txt are generated from one content model at build time; llms-full.txt grew from 3.6 KB to 42 KB. Supplied logos and screenshots were re-encoded to WebP at display size without redrawing, cutting image payload from 43.2 MB to 1.4 MB and total dist from 59 MB to 21 MB. Added an IndexNow key and `npm run submit` for faster discovery by Bing, Yandex and other engines.
 - 2026-12-09 Social previews rebuilt at 1200x630 from the supplied artwork, with a clean 512x512 schema logo, refreshed OG/Twitter copy, alt text and theme colours; per-product cards for DIRMS, DSMS and MyPettyTrading.
 - 2026-12-09 Brand refresh: latest DroneBug rebrand logo applied across the header, hero, footer and social preview. Light and dark themes retuned to the logo's cyan, teal, lime and deep-navy palette, with tighter logo presentation and calmer surfaces. Homepage slogan and value proposition rewritten. DIRMS updated to v2.1.0 Storebox with six additional annotated feature screens; four new partner logos added.

@@ -22,9 +22,16 @@ export default function ContentPage({ page }: { page: SitePage }) {
     <div className="pt-28 sm:pt-32 pb-12 px-6">
       <div className="max-w-4xl mx-auto">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-          <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-sky-600 dark:text-sky-400 mb-4">
-            {KIND_LABEL[page.kind]}
-          </span>
+          <div className="flex flex-wrap items-center gap-3 mb-4">
+            <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-sky-600 dark:text-sky-400">
+              {KIND_LABEL[page.kind]}
+            </span>
+            {page.availability && (
+              <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300">
+                {page.availability}
+              </span>
+            )}
+          </div>
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-zinc-900 dark:text-white mb-5 leading-tight">
             {page.h1}
           </h1>
@@ -84,12 +91,23 @@ export default function ContentPage({ page }: { page: SitePage }) {
         </section>
 
         <div className="mt-8 flex flex-wrap gap-3">
-          <a
-            href="/#pricing"
-            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
-          >
-            Book a consultation
-          </a>
+          {page.cta ? (
+            <a
+              href={page.cta.href}
+              target={page.cta.href.startsWith('http') ? '_blank' : undefined}
+              rel={page.cta.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+              className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
+            >
+              {page.cta.label}
+            </a>
+          ) : (
+            <a
+              href="/#pricing"
+              className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
+            >
+              Book a consultation
+            </a>
+          )}
           <Link
             to="/products"
             className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-zinc-700 dark:text-zinc-200 bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 transition-all active:scale-[0.97]"
