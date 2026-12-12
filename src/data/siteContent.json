@@ -120,7 +120,7 @@
           "body": "Beyond retail and hospitality we build focused tools for personal finance, organisational reporting, internal staff portals and publishing.",
           "bullets": [
             "BizAdvisor — offline Android income and expense tracker",
-            "Business Copilot — organisational report gathering with AI-powered summaries",
+            "Business Copilot AI — offline AI business assistant for laptops",
             "JM News CMS — content management with customisable themes"
           ]
         }
@@ -642,7 +642,7 @@
       "sections": [
         {
           "h2": "Practical AI features we build",
-          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot report system already uses AI-powered summaries alongside full-text search.",
+          "body": "The most valuable AI features for small and mid-sized businesses are quiet ones: summarise a long report, find the right document, group records, extract details from a form, or suggest the next action. Our Business Copilot AI submission brings local document search, chat and written insight to an ordinary laptop with no internet.",
           "bullets": [
             "Automatic summaries of reports and long documents",
             "Full-text search across internal records",
@@ -675,7 +675,7 @@
       "links": [
         {
           "href": "/products/business-copilot",
-          "text": "Business Copilot — reports with AI-powered summaries"
+          "text": "Business Copilot AI — offline assistant"
         },
         {
           "href": "/solutions/custom-software-development",
@@ -1152,38 +1152,43 @@
         "href": "/#contact",
         "label": "Request a demo"
       },
-      "title": "Business Copilot — Organisational Reports & AI Summaries | DroneBug",
-      "description": "Business Copilot is a desktop workspace for reports, files, departments and internal workflows, with AI-powered summaries and full-text search.",
-      "h1": "Business Copilot — reports and knowledge in one place",
-      "lede": "A unified desktop workspace for organisational reports, files and internal workflows, with AI-powered summaries and fast search across a business’s documents.",
+      "title": "Business Copilot AI — Offline AI Business Assistant | DroneBug",
+      "description": "Business Copilot AI is an offline business assistant for laptops: task scheduling, CSV analysis, business knowledge search with chat, and financial reporting in English and Hausa, with no internet required.",
+      "h1": "Business Copilot AI — an offline business assistant",
+      "lede": "Built as DroneBug Technologies’ Africa Deep Tech Challenge 2026 submission, Business Copilot AI runs entirely on a laptop with no internet. Tasks, data analysis, business knowledge and financial insight live in one local workspace, in English and Hausa.",
       "sections": [
         {
-          "h2": "Reports and documents in one place",
-          "body": "Create, edit and track organisational reports with approval workflows. Organise files by folder and format, open them directly by path, and search across reports and documents with AI-powered summaries that shorten long material.",
+          "h2": "Five workspaces in one application",
+          "body": "A single local application covers the daily work that usually sits in five different tools. Each workspace is reachable from one screen and keeps its information on the same machine.",
           "bullets": [
-            "Report creation and approval workflows",
-            "Folder and format based file management",
-            "Full-text search with AI-powered summaries",
-            "Direct file access from stored paths"
+            "Home: system health, notifications and local storage",
+            "Task Scheduler: priorities, reminders and AI re-prioritisation",
+            "Data Analyst: upload a spreadsheet, see charts and get written insight",
+            "Knowledge Base: local documents, semantic search and chat in English or Hausa",
+            "Financial Analyst: African currencies, profit and loss, and a written financial report"
           ]
         },
         {
-          "h2": "Teams, attendance and communication",
-          "body": "Hierarchical department and subdepartment structures map to the way an organisation is actually arranged. Internal messaging with unread notifications, attendance and overtime tracking, and a shared calendar keep day-to-day coordination in the same tool.",
+          "h2": "Designed to work without a connection",
+          "body": "Nothing is sent to a cloud service. The assistant was built for the Africa Deep Tech Challenge laptop track, where the model must run on an ordinary 8 GB laptop without a graphics card. Everything the app needs is stored locally, so it works in places where internet access is unreliable or unavailable.",
           "bullets": [
-            "Hierarchical departments",
-            "Internal messaging and notifications",
-            "Attendance and overtime tracking",
-            "Calendar and event planning"
+            "No cloud calls for the assistant",
+            "Runs on an 8 GB laptop without a graphics card",
+            "Works in English and Hausa",
+            "Documents and history stay on the device"
           ]
         },
         {
-          "h2": "Installed desktop application",
-          "body": "Business Copilot is available as an installable desktop version with native file access, so staff can work with existing folders rather than uploading everything to a hosted service.",
+          "h2": "Hackathon submission and current status",
+          "body": "The system was submitted to the Africa Deep Tech Challenge 2026 Laptop LLM track in the corporate enterprise domain under the name BusinessPilot AI. DroneBug Technologies continues to develop the concept; demonstrations and customised deployments are available by enquiry.",
           "bullets": []
         }
       ],
       "links": [
+        {
+          "href": "https://github.com/ABugDrone/ADTC-2026-Submission-By-DroneBug-Technologies",
+          "text": "Read the challenge submission"
+        },
         {
           "href": "/solutions/ai-powered-applications",
           "text": "AI-powered applications"
@@ -1198,9 +1203,9 @@
       "lastmod": "2026-12-12",
       "schema": {
         "@type": "SoftwareApplication",
-        "name": "Business Copilot — Organisational Report Workspace",
+        "name": "Business Copilot AI — Offline Business Assistant",
         "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Windows, macOS, Linux"
+        "operatingSystem": "Windows"
       }
     },
     {
