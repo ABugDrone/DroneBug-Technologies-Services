@@ -128,6 +128,7 @@ curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o
 
 ## Version history
 
+- 2026-12-13 Aligned the crawler-visible BizAdvisor demo label with the in-app panel: both now say "Try demo" and link to https://biz-advisor.vercel.app.
 - 2026-12-12 BizAdvisor corrected from the live site: it is an AI-powered business advisor in seven languages, not a money tracker. Added a padded Try demo panel containing https://biz-advisor.vercel.app, rendered both in the app and in the crawler-visible page.
 - 2026-12-12 Product naming and new listing: Amirable Suite is now Desktop Hotel Management(Offline first); ShamHaleen Easy Buy is now Customized android business app(Offline first). Added Mobile Sheet Tool(offline), based on the real private Mobgal Khairu Android registry project, to the products list. Previous slugs redirect to the canonical pages.
 - 2026-12-12 Canonical product names: Business Pilot AI, Customized android business app(Offline first) (customized Android app for business use) and DroneBug Business Ledger. Product slugs, navigation, schema, sitemap, AI context files and GitHub repository homepages updated; every previous slug permanently redirects to the canonical page.
