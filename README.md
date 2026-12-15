@@ -128,6 +128,7 @@ curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o
 
 ## Version history
 
+- 2026-12-15 Replaced every email icon with the modern Gmail brand icon, including pricing sales buttons, footer contact cards and product support buttons.
 - 2026-12-15 Simplified the DIRMS Storebox Starter branch-sharing wording into short, plain points in the pricing card and crawler copy.
 - 2026-12-15 Replaced consultation pricing with product pricing. The homepage now shows four DIRMS Storebox plans and MyPettyTrading licence options, with icon-only WhatsApp and Gmail sales routes. Crawler content, structured pricing data and generated AI files match the new prices. Per-plan Selar checkout links will be wired in when the URLs are supplied.
 - 2026-12-13 Aligned the crawler-visible BizAdvisor demo label with the in-app panel: both now say "Try demo" and link to https://biz-advisor.vercel.app.

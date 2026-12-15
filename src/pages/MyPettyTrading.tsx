@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { MYPETTYTRADING_META } from '../data/productsData';
 import { BRAND, WHATSAPP_URL } from '../data/dronebugData';
+import GmailIcon from '../components/GmailIcon';
 
 const FEATURES = [
   {
@@ -233,6 +234,7 @@ export default function MyPettyTrading() {
                 href={`mailto:${MYPETTYTRADING_META.supportEmail}`}
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-zinc-700 dark:text-zinc-200 backdrop-blur-xl bg-white/60 dark:bg-[#07161d]/70 border border-white/30 dark:border-white/10 rounded-full hover:bg-white/80 transition-all active:scale-[0.97]"
               >
+                <GmailIcon className="h-4 w-4" />
                 Email Support
               </a>
             </div>

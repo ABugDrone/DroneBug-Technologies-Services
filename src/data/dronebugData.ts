@@ -38,7 +38,7 @@ export const WHATSAPP_URL = salesWhatsappUrl('Hello DroneBug, I would like to sp
 
 export const SOCIAL_LINKS: SocialLink[] = [
   { name: 'WhatsApp', url: salesWhatsappUrl('Hello DroneBug, I would like to speak with your sales team.'), icon: 'WhatsApp' },
-  { name: 'Email', url: BRAND.gmailComposeUrl, icon: 'Mail' },
+  { name: 'Gmail', url: BRAND.gmailComposeUrl, icon: 'Gmail' },
   { name: 'GitHub', url: 'https://github.com/ABugDrone', icon: 'GithubLogo' },
   { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=100085447531492', icon: 'FacebookLogo' },
 ];
