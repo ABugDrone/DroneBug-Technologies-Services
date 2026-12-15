@@ -77,7 +77,7 @@ export default function Hero({ onOpenPayment }: { onOpenPayment: () => void }) {
             }}
             className="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-xl hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
           >
-            Start Consultation
+            See Pricing
           </a>
           <a
             href="#solutions"

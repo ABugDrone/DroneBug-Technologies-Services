@@ -222,7 +222,7 @@ const llms = `# DroneBug Technologies & Services
 > Custom software development, AI-powered applications, desktop and Android business software, inventory, sales and records management, and hotel management systems. Based in Yola, Nigeria; working with businesses worldwide.
 
 Canonical: ${SITE}/
-Contact: dronebugtechnologies@gmail.com | WhatsApp: https://wa.me/2347035716349 | Telegram: https://t.me/DroneBug
+Contact: use the message icons on the website
 GitHub: https://github.com/ABugDrone
 Full context: ${SITE}/llms-full.txt
 Sitemap: ${SITE}/sitemap.xml

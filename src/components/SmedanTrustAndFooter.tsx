@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { BRAND, FAQS, SOCIAL_LINKS } from '../data/dronebugData';
+import SalesContactIcons from './SalesContactIcons';
 
 export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: () => void }) {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -162,14 +163,13 @@ export default function SmedanTrustAndFooter({ onOpenSMEDAN }: { onOpenSMEDAN: (
               >
                 Privacy Policy
               </Link>
-              <a
-                href={BRAND.gmailComposeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-zinc-500 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
-              >
-                {BRAND.email}
-              </a>
+              <SalesContactIcons
+                tierName="DroneBug software"
+                price="the listed price"
+                message="Hello DroneBug, I would like to speak with your sales team."
+                subject="DroneBug sales enquiry"
+                size="sm"
+              />
             </div>
           </div>
         </footer>

@@ -7,26 +7,17 @@ export interface ServiceCategory {
   color: string;
 }
 
-export type PaymentMethod = 'selar' | 'moniepoint' | 'opay';
-
-export interface PaymentMeta {
-  method: PaymentMethod;
-  label: string;
-  sublabel: string;
-  cta: string;
-  gradient: string;
-  badgeColor: string;
-}
-
 export interface PricingTier {
   id: string;
   name: string;
   price: string;
-  duration: string;
+  period: string;
   description: string;
   features: string[];
+  badge?: string;
   highlighted?: boolean;
-  payment: PaymentMeta;
+  product?: string;
+  checkoutUrl?: string;
 }
 
 export interface StatItem {

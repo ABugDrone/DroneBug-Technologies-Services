@@ -1,4 +1,4 @@
-import { ServiceCategory, PricingTier, StatItem, FAQItem, SocialLink, PaymentMeta } from '../types';
+import { ServiceCategory, PricingTier, StatItem, FAQItem, SocialLink } from '../types';
 
 export const CANONICAL_URL = 'https://www.dronebugtech.shop';
 export const SHARE_URL = CANONICAL_URL;
@@ -8,7 +8,7 @@ export const BRAND = {
   shortName: 'DroneBug',
   email: 'dronebugtechnologies@gmail.com',
   gmailComposeUrl:
-    'https://mail.google.com/mail/?view=cm&fs=1&to=dronebugtechnologies@gmail.com&su=DroneBug%20Technologies%20Consultation%20Inquiry',
+    'https://mail.google.com/mail/?view=cm&fs=1&to=dronebugtechnologies@gmail.com&su=DroneBug%20Sales%20Enquiry',
   logoUrl: '/logo-small.webp',
   logoRemoteUrl: 'https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687568457_Dronebug_2026_rebranded_logo.png',
   smedanCertUrl: 'https://storage.googleapis.com/dala-prod-public-storage/attachments/0c4da263-4d37-4170-af3f-87521929e9a2/1787687601669_DroneBug_SMEDAN_CERTIFICATE.pdf',
@@ -17,31 +17,31 @@ export const BRAND = {
   domain: 'www.dronebugtech.shop',
 };
 
-export const WHATSAPP_URL =
-  'https://wa.me/2347035716349?text=Hi%20DroneBug%2C%20I%20would%20like%20to%20book%20a%20consultation.';
+export const SALES_WHATSAPP_NUMBER = '2347035716349';
+export const SALES_EMAIL = 'dronebugtechnologies@gmail.com';
+
+export function salesWhatsappUrl(message: string): string {
+  return `https://wa.me/${SALES_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+export function salesGmailUrl(subject: string, body: string): string {
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    SALES_EMAIL,
+  )}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+export function salesMessage(tierName: string, price: string): string {
+  return `Hello DroneBug, I would like to order ${tierName} at ${price}. Please send me the next steps.`;
+}
+
+export const WHATSAPP_URL = salesWhatsappUrl('Hello DroneBug, I would like to speak with your sales team.');
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  { name: 'WhatsApp', url: WHATSAPP_URL, icon: 'WhatsApp' },
+  { name: 'WhatsApp', url: salesWhatsappUrl('Hello DroneBug, I would like to speak with your sales team.'), icon: 'WhatsApp' },
   { name: 'Email', url: BRAND.gmailComposeUrl, icon: 'Mail' },
   { name: 'GitHub', url: 'https://github.com/ABugDrone', icon: 'GithubLogo' },
   { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=100085447531492', icon: 'FacebookLogo' },
 ];
-
-export const PAYMENT_CHANNELS = {
-  selarUrl: 'https://selar.com/974809781i',
-  opay: {
-    label: 'OPay',
-    accountNumber: '7035716349',
-    accountName: 'Abdulazeez Yunusa',
-    note: 'Consultancy Fee',
-  },
-  moniepoint: {
-    label: 'Moniepoint',
-    accountNumber: '7035716349',
-    accountName: 'Abdulazeez Yunusa',
-    note: 'Consultancy Fee',
-  },
-};
 
 export const STATS: StatItem[] = [
   { value: '10+', label: 'Years Engineering Experience', icon: 'ClockCounterClockwise' },
@@ -103,91 +103,106 @@ export const SERVICES: ServiceCategory[] = [
 
 export const PRICING_TIERS: PricingTier[] = [
   {
-    id: 'starter',
-    name: 'Starter Discovery & Tech Triage',
-    price: '₦5,000',
-    duration: '30 minutes',
-    description: 'One-on-one discovery call to diagnose your problem and scope the solution.',
+    id: 'dirms-starter',
+    product: 'DIRMS Storebox',
+    name: 'Starter',
+    price: '₦30,000',
+    period: 'one-time',
+    badge: 'Fully offline',
+    description: 'A complete offline setup for one business, prepared with your details and ready to use.',
     features: [
-      'Problem diagnosis session',
-      'Feasibility review',
-      'Scope & cost projection',
-      'Actionable recommendations',
+      'Completely offline, with no cloud backup',
+      'Customised with your business name, receipts, reports and daily workflows',
+      'Technical support included',
+      'You can request offline features or workflows that suit your business',
+      'Usable across multiple branches: each branch exports its daily reports and sends the file to the main branch through WhatsApp or Gmail; the main branch imports the reports to see all the information',
     ],
-    payment: {
-      method: 'opay',
-      label: 'OPay',
-      sublabel: 'Accept OPay or bank transfer',
-      cta: 'Pay with OPay',
-      gradient: 'from-emerald-500 to-teal-600',
-      badgeColor: 'text-emerald-700 dark:text-emerald-400 bg-emerald-100 dark:bg-emerald-900/40',
-    },
   },
   {
-    id: 'growth',
-    name: 'Growth Architecture & Blueprint',
-    price: '₦10,000',
-    duration: '60 minutes',
-    description: 'Deep-dive architecture design with a tailored technical roadmap.',
-    features: [
-      'In-depth technical audit',
-      'Architecture design (desktop/mobile/web)',
-      'Cost-reduction analysis',
-      'Technical roadmap deliverable',
-    ],
+    id: 'dirms-professional',
+    product: 'DIRMS Storebox',
+    name: 'Professional',
+    price: '₦50,000',
+    period: 'per year',
+    badge: 'Cloud connected',
     highlighted: true,
-    payment: {
-      method: 'moniepoint',
-      label: 'Moniepoint',
-      sublabel: 'Accept Moniepoint or bank transfer',
-      cta: 'Pay with Moniepoint',
-      gradient: 'from-blue-600 to-indigo-700',
-      badgeColor: 'text-blue-700 dark:text-blue-400 bg-blue-100 dark:bg-blue-900/40',
-    },
+    description: 'One business with cloud sync and a single admin phone that monitors the app from anywhere.',
+    features: [
+      'One business',
+      'Cloud sync',
+      'Monitor from one admin phone, anywhere',
+    ],
   },
   {
-    id: 'premium',
-    name: 'Top Premium Executive Assessment',
-    price: '₦20,000',
-    duration: 'Full assessment',
-    description: 'Comprehensive full-stack evaluation with priority turnaround quotation.',
+    id: 'dirms-ultimate',
+    product: 'DIRMS Storebox',
+    name: 'Ultimate',
+    price: '₦75,000',
+    period: 'per year',
+    badge: 'Cloud connected',
+    description: 'Two to five business branches with cloud sync and one admin phone for monitoring from anywhere.',
     features: [
-      'Full-stack system assessment',
-      'Offline/online AI feasibility study',
-      'Hardware/software stack audit',
-      'Priority quotation turnaround',
-      'Contract education plan included',
+      'Two to five business branches',
+      'Cloud sync',
+      'Monitor from one mobile app, anywhere',
     ],
-    payment: {
-      method: 'selar',
-      label: 'Selar',
-      sublabel: 'Instant Selar online gateway',
-      cta: 'Pay with Selar',
-      gradient: 'from-violet-700 to-indigo-600',
-      badgeColor: 'text-violet-700 dark:text-violet-400 bg-violet-100 dark:bg-violet-900/40',
-    },
+  },
+  {
+    id: 'dirms-royal-elite',
+    product: 'DIRMS Storebox',
+    name: 'Royal Elite',
+    price: '₦100,000',
+    period: 'per year',
+    badge: 'Cloud connected',
+    description: 'Six to ten business branches with cloud sync and one admin phone for monitoring from anywhere.',
+    features: [
+      'Six to ten business branches',
+      'Cloud sync',
+      'Monitor from one admin phone, anywhere',
+    ],
+  },
+];
+
+export const MYPETTY_PRICING: PricingTier[] = [
+  {
+    id: 'mypettytrading',
+    product: 'MyPettyTrading',
+    name: 'One business',
+    price: '₦3,000',
+    period: 'one-time',
+    description: 'One business, completely offline on an Android phone.',
+    features: [],
+  },
+  {
+    id: 'mypettytrading-multi-user',
+    product: 'MyPettyTrading',
+    name: 'Multi-user unlock',
+    price: '₦10,000',
+    period: 'one-time addition',
+    description: 'Add extra users in one store. Added to the MyPettyTrading licence.',
+    features: [],
   },
 ];
 
 export const FAQS: FAQItem[] = [
   {
-    question: 'How does the consultation process work?',
-    answer: 'Book a tier that matches your needs. Our engineers will conduct a thorough diagnosis during the session and provide a clear roadmap. Consultation fees cover the initial deep diagnosis and tailored blueprint before any custom build pricing is discussed.',
+    question: 'How do branches share information on the Starter plan?',
+    answer: 'Starter works completely offline. Each branch exports its daily report and sends the file to the main branch through WhatsApp or Gmail. The main branch imports those reports and sees all the information in one place.',
   },
   {
-    question: 'Do you offer offline AI solutions?',
-    answer: 'Yes. We specialize in lightweight desktop applications and AI models that run entirely offline — no cloud dependency required. Perfect for environments with limited connectivity.',
+    question: 'Which DIRMS Storebox plans include cloud sync?',
+    answer: 'Professional covers one business, Ultimate covers two to five branches, and Royal Elite covers six to ten branches. All three include cloud sync and monitoring from one admin phone, anywhere.',
   },
   {
-    question: 'What industries do you serve?',
-    answer: 'We serve businesses across Nigeria and beyond — from SMEs needing digital transformation to enterprises requiring custom software, AI integration, and tech education programs.',
+    question: 'Can you build offline software for a specific workflow?',
+    answer: 'Yes. We build lightweight tools that run on the hardware a business already owns. Starter can be customised with your business name, receipts, reports and the offline workflows you use.',
   },
   {
     question: 'Is DroneBug officially registered?',
     answer: 'Yes. DroneBug Technologies is a verified micro-enterprise registered with SMEDAN (Small and Medium Enterprises Development Agency of Nigeria). You can view our official certificate below.',
   },
   {
-    question: 'How can I get started?',
-    answer: 'Choose a consultation tier above, or reach out directly via WhatsApp, Telegram, or email. We typically respond within 2 hours during business hours.',
+    question: 'How do I place an order?',
+    answer: 'Choose a plan and use the message icons on the pricing page to tell us what you need. We confirm the order and send you the next steps.',
   },
 ];

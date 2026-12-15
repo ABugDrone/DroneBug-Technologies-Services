@@ -6,16 +6,14 @@ import { BRAND } from '../data/dronebugData';
 
 export default function Navbar({
   onOpenSMEDAN,
-  onOpenBooking,
+  onOpenPricing,
   darkMode,
   toggleDark,
-  onOpenPayment,
 }: {
   onOpenSMEDAN: () => void;
-  onOpenBooking: () => void;
+  onOpenPricing: () => void;
   darkMode: boolean;
   toggleDark: () => void;
-  onOpenPayment: () => void;
 }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [prodOpen, setProdOpen] = useState(false);
@@ -36,7 +34,7 @@ export default function Navbar({
 
   const openPricing = () => {
     setMobileOpen(false);
-    onOpenPayment();
+    onOpenPricing();
   };
 
   return (
@@ -172,7 +170,7 @@ export default function Navbar({
               onClick={openPricing}
               className="hidden sm:flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-lg hover:shadow-sky-500/25 transition-all active:scale-[0.97]"
             >
-              Book Consultation
+              See Pricing
             </button>
 
             <button
@@ -246,7 +244,7 @@ export default function Navbar({
                 onClick={openPricing}
                 className="mt-4 flex items-center justify-center gap-2 px-6 py-3 text-base font-semibold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full"
               >
-                Book Consultation
+                See Pricing
               </button>
               <button
                 onClick={() => { setMobileOpen(false); onOpenSMEDAN(); }}
