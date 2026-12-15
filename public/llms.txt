@@ -17,7 +17,7 @@ Sitemap: https://www.dronebugtech.shop/sitemap.xml
 - **A POS system for PC that keeps the queue moving** — A Windows point of sale system for supermarkets, shops and warehouses: barcode checkout, stock control, customer credit, thermal receipts, dated reports and local records with no internet needed. https://www.dronebugtech.shop/solutions/pos-system-for-pc
 
 ## Products
-- **DIRMS v2.1.0 Storebox** — DIRMS v2.1.0 Storebox: offline-first POS, inventory & records with discount and coupon sales, global currency selection and clock-tamper guard. Free download for Windows. https://www.dronebugtech.shop/products/dirms
+- **DIRMS Storebox v2.1.0** — DIRMS Storebox v2.1.0: offline-first POS, inventory & records with discount and coupon sales, global currency selection and clock-tamper guard. Free download for Windows. https://www.dronebugtech.shop/products/dirms
 - **DSMS — DroneBug Sheets Management System** — DSMS (DroneBug Sheets Management System) — upcoming offline desktop companion: Organize, Analyze, Simplify, Achieve. https://www.dronebugtech.shop/products/dsms
 - **MyPettyTrading** — MyPettyTrading is a 100% offline Android bookkeeping app for petty traders, shops and stalls: sales, expenses, credit, inventory, receipts, and staff sync. https://www.dronebugtech.shop/products/mypettytrading
 - **Desktop Hotel Management(Offline first)** — A desktop hotel management system that works completely offline: rooms, front desk, housekeeping, guests, folios, invoices and outstanding debts on one Windows computer. https://www.dronebugtech.shop/products/desktop-hotel-management

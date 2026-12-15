@@ -4,9 +4,11 @@ import { motion } from 'framer-motion';
 import { DIRMS_META, DIRMS_FEATURES } from '../data/productsData';
 import { WHATSAPP_URL } from '../data/dronebugData';
 
+const dirmsDescription = DIRMS_META.description.replace('DIRMS is', 'DIRMS Storebox is');
+
 export default function Dirms() {
   useEffect(() => {
-    document.title = 'DIRMS — Inventory & Records Management Review | DroneBug';
+    document.title = 'DIRMS Storebox — Inventory & Records Management Review | DroneBug';
   }, []);
 
   return (
@@ -18,7 +20,7 @@ export default function Dirms() {
           <span className="mx-2">/</span>
           <Link to="/products" className="hover:text-sky-500">Products</Link>
           <span className="mx-2">/</span>
-          <span className="text-zinc-600 dark:text-zinc-300">DIRMS</span>
+          <span className="text-zinc-600 dark:text-zinc-300">DIRMS Storebox</span>
         </nav>
 
         {/* Hero */}
@@ -41,13 +43,13 @@ export default function Dirms() {
           </div>
           <img
             src={DIRMS_META.icon}
-            alt="DIRMS — DroneBug Inventory and Records Management System logo"
+            alt="DIRMS Storebox — DroneBug Inventory and Records Management System logo"
             className="h-36 w-36 sm:h-44 sm:w-44 mx-auto rounded-3xl shadow-2xl mb-6 object-cover"
           />
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-zinc-900 dark:text-white mb-2">
-            {DIRMS_META.shortName}
+            DIRMS Storebox
           </h1>          <p className="text-base sm:text-lg font-medium text-sky-600 dark:text-sky-400 mb-4">{DIRMS_META.name}</p>
-          <p className="max-w-2xl mx-auto text-zinc-500 dark:text-zinc-400 leading-relaxed mb-8">{DIRMS_META.description}</p>
+          <p className="max-w-2xl mx-auto text-zinc-500 dark:text-zinc-400 leading-relaxed mb-8">{dirmsDescription}</p>
 
           {/* Download block — latest first, previous version retained below */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-3">
@@ -103,7 +105,7 @@ export default function Dirms() {
           </div>
 
           <p className="text-sm text-zinc-500 dark:text-zinc-400 mt-5">
-            New to DIRMS?{' '}
+            New to DIRMS Storebox?{' '}
             <Link to="/documentation" className="font-semibold text-sky-600 dark:text-sky-400 hover:underline">
               Read the step-by-step documentation →
             </Link>
@@ -120,7 +122,7 @@ export default function Dirms() {
         >
           <h2 className="text-lg sm:text-xl font-bold text-zinc-900 dark:text-white mb-2">Our verdict: the notebook killer for Nigerian shops</h2>
           <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed">
-            We ran DIRMS through a full market-day simulation — 6 products, cash + transfer + credit sales, diesel expenses, thermal printing, backup and restore.
+            We ran DIRMS Storebox through a full market-day simulation — 6 products, cash + transfer + credit sales, diesel expenses, thermal printing, backup and restore.
             It never touched the internet once. SQLite stayed in sync, receipts printed clean on 80mm paper, and the credit ledger balanced to the kobo.
             For any SME still tracking stock in an exercise book, this free download pays for itself before lunch. <strong>Rating: 9.2/10.</strong>
           </p>
@@ -163,7 +165,7 @@ export default function Dirms() {
                 <div className={`bg-zinc-950 p-3 sm:p-4 flex items-center order-1 ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
                   <img
                     src={f.image}
-                    alt={`DIRMS ${f.module} — ${f.title}`}
+                    alt={`DIRMS Storebox ${f.module} — ${f.title}`}
                     loading="lazy"
                     className="w-full rounded-xl border border-white/10 shadow-2xl"
                   />
@@ -190,7 +192,7 @@ export default function Dirms() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-white bg-gradient-to-r from-cyan-500 to-teal-500 rounded-full hover:shadow-xl hover:shadow-sky-500/30 transition-all active:scale-[0.97]"
             >
-              Download DIRMS {DIRMS_META.latestVersion} {DIRMS_META.latestTag}
+              Download DIRMS Storebox {DIRMS_META.latestVersion}
             </a>
             <a
               href={WHATSAPP_URL}

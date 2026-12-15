@@ -63,12 +63,12 @@ Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms
 
 ---
 
-## DIRMS v2.1.0 Storebox
+## DIRMS Storebox v2.1.0
 URL: https://www.dronebugtech.shop/products/dirms
-Title: DIRMS v2.1.0 Storebox — Inventory & Records Management | DroneBug
+Title: DIRMS Storebox v2.1.0 — Inventory & Records Management | DroneBug
 DroneBug Inventory and Records Management System — a free, completely offline Windows desktop app for point-of-sale checkout, stock control, sales records, customer credit and receipts.
-### What DIRMS does
-DIRMS turns a Windows PC into a full point-of-sale terminal. Scan or search products, build a bill, take cash, transfer, card or credit, and print a thermal receipt. Stock levels update automatically and every sale is recorded for reporting.
+### What DIRMS Storebox does
+DIRMS Storebox turns a Windows PC into a full point-of-sale terminal. Scan or search products, build a bill, take cash, transfer, card or credit, and print a thermal receipt. Stock levels update automatically and every sale is recorded for reporting.
 - Fast checkout with barcode and text search
 - Discounts, seasonal coupons and split payments
 - Inventory catalog with price ranges and units
@@ -91,7 +91,7 @@ Starter is a one-time offline licence prepared with your business name, receipts
 - Ultimate — NGN 75,000 per year, two to five business branches with cloud sync
 - Royal Elite — NGN 100,000 per year, six to ten business branches with cloud sync
 - On Starter, each branch exports its daily report and sends it by WhatsApp or Gmail; the main branch imports the reports to see all the information
-Related: DIRMS documentation (https://www.dronebugtech.shop/documentation); All products (https://www.dronebugtech.shop/products); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
+Related: DIRMS Storebox documentation (https://www.dronebugtech.shop/documentation); All products (https://www.dronebugtech.shop/products); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
 
 ---
 
