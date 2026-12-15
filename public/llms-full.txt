@@ -90,7 +90,7 @@ Starter is a one-time offline licence prepared with your business name, receipts
 - Professional — NGN 50,000 per year, one business with cloud sync
 - Ultimate — NGN 75,000 per year, two to five business branches with cloud sync
 - Royal Elite — NGN 100,000 per year, six to ten business branches with cloud sync
-- On Starter, each branch exports its daily reports and sends the file to the main branch through WhatsApp or Gmail; the main branch imports the reports to see all the information
+- On Starter, each branch exports its daily report and sends it by WhatsApp or Gmail; the main branch imports the reports to see all the information
 Related: DIRMS documentation (https://www.dronebugtech.shop/documentation); All products (https://www.dronebugtech.shop/products); Inventory, sales and records software (https://www.dronebugtech.shop/solutions/inventory-management-software)
 
 ---

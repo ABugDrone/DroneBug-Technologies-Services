@@ -111,11 +111,12 @@ export const PRICING_TIERS: PricingTier[] = [
     badge: 'Fully offline',
     description: 'A complete offline setup for one business, prepared with your details and ready to use.',
     features: [
-      'Completely offline, with no cloud backup',
-      'Customised with your business name, receipts, reports and daily workflows',
+      'Fully offline, with no cloud backup',
+      'Set up with your business name, receipts, reports and daily workflows',
       'Technical support included',
-      'You can request offline features or workflows that suit your business',
-      'Usable across multiple branches: each branch exports its daily reports and sends the file to the main branch through WhatsApp or Gmail; the main branch imports the reports to see all the information',
+      'Request extra offline features or workflows for your business',
+      'Multi-branch use: each branch exports its daily report and sends it by WhatsApp or Gmail',
+      'The main branch imports those reports to see all the information',
     ],
   },
   {
