@@ -17,7 +17,7 @@ DroneBug Technologies & Services is a SMEDAN-verified technology business in Yol
 
 ### Straightforward software pricing
 DIRMS Storebox is the main product range. Starter is a one-time offline licence; Professional, Ultimate and Royal Elite are annual plans with cloud sync and monitoring from one admin phone. MyPettyTrading stays simple with a one-time licence and an optional multi-user unlock.
-- DIRMS Storebox Starter — NGN 30,000 one-time, fully offline with technical support
+- DIRMS Storebox Starter — NGN 30,000 - 60,000 one-time depending on business and use case, fully offline; technical support may or may not be included, and all cloud services are additional fees
 - DIRMS Storebox Professional — NGN 50,000 per year, one business with cloud sync
 - DIRMS Storebox Ultimate — NGN 75,000 per year, two to five branches with cloud sync
 - DIRMS Storebox Royal Elite — NGN 100,000 per year, six to ten branches with cloud sync
@@ -86,7 +86,7 @@ Step-by-step documentation covers installation, first-time shop setup, adding pr
 
 ### DIRMS Storebox pricing
 Starter is a one-time offline licence prepared with your business name, receipts, reports and the workflows you use. The cloud plans add sync and a single admin phone that monitors the app from anywhere. Prices are shown in Naira.
-- Starter — NGN 30,000 one-time, completely offline with no cloud backup and technical support included
+- Starter — NGN 30,000 - 60,000 one-time depending on business and use case, completely offline with no cloud backup; technical support may or may not be included, and all cloud services are additional fees to the Starter
 - Professional — NGN 50,000 per year, one business with cloud sync
 - Ultimate — NGN 75,000 per year, two to five business branches with cloud sync
 - Royal Elite — NGN 100,000 per year, six to ten business branches with cloud sync

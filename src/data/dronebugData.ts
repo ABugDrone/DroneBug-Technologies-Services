@@ -106,17 +106,19 @@ export const PRICING_TIERS: PricingTier[] = [
     id: 'dirms-starter',
     product: 'DIRMS Storebox',
     name: 'Starter',
-    price: '₦30,000',
+    price: '₦30,000 - ₦60,000',
     period: 'one-time',
     badge: 'Fully offline',
-    description: 'A complete offline setup for one business, prepared with your details and ready to use.',
+    description:
+      'One-time depending on business and use case. Technical support may or may not be included. All cloud services are additional fees to the Starter.',
     features: [
       'Fully offline, with no cloud backup',
       'Set up with your business name, receipts, reports and daily workflows',
-      'Technical support included',
+      'Technical support may or may not be included',
       'Request extra offline features or workflows for your business',
       'Multi-branch use: each branch exports its daily report and sends it by WhatsApp or Gmail',
       'The main branch imports those reports to see all the information',
+      'All cloud services are additional fees to the Starter',
     ],
   },
   {

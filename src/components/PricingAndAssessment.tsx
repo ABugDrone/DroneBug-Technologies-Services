@@ -53,11 +53,11 @@ function PriceCard({ tier, index, onSelect }: { tier: PricingTier; index: number
       </div>
 
       <h3 className="text-lg font-bold text-zinc-900 dark:text-white">{tier.name}</h3>
-      <div className="mt-2 flex items-baseline gap-2">
-        <span className="text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white">{tier.price}</span>
+      <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+        <span className={`${tier.price.includes('-') ? 'text-2xl' : 'text-3xl'} font-extrabold tracking-tight text-zinc-900 dark:text-white`}>{tier.price}</span>
         <span className="text-xs font-semibold text-zinc-400 dark:text-zinc-500">{tier.period}</span>
       </div>
-      <p className="mt-3 min-h-[64px] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{tier.description}</p>
+      <p className="mt-3 min-h-[96px] text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{tier.description}</p>
 
       <div className="my-5 h-px bg-zinc-200/80 dark:bg-white/10" />
 
