@@ -452,6 +452,22 @@
           "h2": "Keeping records safe",
           "body": "Back up your records regularly to a folder you control, and keep a copy on a separate drive. Backups can be restored on another Windows PC if a machine is replaced.",
           "bullets": []
+        },
+        {
+          "h2": "Video tutorials",
+          "body": "Ten short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.",
+          "bullets": [
+            "01 Choosing a theme",
+            "02 Changing the font",
+            "03 Add a piece product",
+            "04 Add a pack product",
+            "05 Edibles and services",
+            "06 Cash sale with a discount",
+            "07 Transfer sale with 3% off",
+            "08 Credit sale for Musa",
+            "09 Service and edible sales",
+            "10 Find, preview and reprint records"
+          ]
         }
       ],
       "links": [
@@ -466,7 +482,7 @@
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-22",
       "schema": {
         "@type": "HowTo",
         "name": "How to set up and use DIRMS",

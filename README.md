@@ -128,6 +128,7 @@ curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o
 
 ## Version history
 
+- 2026-12-22 Replaced the "Coming soon" video placeholders on the documentation page with the 10 real DIRMS Storebox walkthroughs, each labelled with its exact original YouTube title. Added a Supabase-style embedded player with a lesson playlist, Previous/Next controls and a YouTube link that plays directly on the page with no API key. The same 10 labels are included in the crawler-visible content and AI context files.
 - 2026-12-15 Corrected the Gmail icon: the earlier SVG was the Google G mark. Replaced it with the official multicolour Gmail envelope, visually verified in the pricing buttons and contact cards.
 - 2026-12-15 Renamed every visible DIRMS reference on the product page to DIRMS Storebox, including the page title, heading, breadcrumb, image alt text, download buttons, body copy, crawler content and schema name. The page URL and download links are unchanged.
 - 2026-12-15 Replaced every email icon with the modern Gmail brand icon, including pricing sales buttons, footer contact cards and product support buttons.

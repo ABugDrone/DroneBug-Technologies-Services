@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { DIRMS_META } from '../data/productsData';
@@ -38,22 +38,97 @@ function CheckIcon() {
   );
 }
 
-function PlayIcon() {
+function VideoTutorials() {
+  const [active, setActive] = useState(0);
+  const current = VIDEO_TUTORIALS[active];
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${current.youtubeId}?rel=0&modestbranding=1`;
+
   return (
-    <svg
-      width="22"
-      height="22"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <circle cx="12" cy="12" r="10" />
-      <polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none" />
-    </svg>
+    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_260px] gap-4 items-start">
+      {/* Main player */}
+      <div className="rounded-2xl overflow-hidden border border-white/30 dark:border-white/10 bg-zinc-100 dark:bg-slate-900 shadow-md">
+        <div className="aspect-video bg-black">
+          <iframe
+            key={current.youtubeId}
+            src={embedUrl}
+            title={current.title}
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="h-full w-full border-0"
+          />
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-3 p-4 sm:p-5">
+          <div className="min-w-0">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-1">
+              Lesson {String(active + 1).padStart(2, '0')} of {VIDEO_TUTORIALS.length}
+            </p>
+            <h3 className="text-sm sm:text-base font-bold text-zinc-900 dark:text-white">{current.title}</h3>
+          </div>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setActive((i) => Math.max(0, i - 1))}
+              disabled={active === 0}
+              aria-label="Previous lesson"
+              className="px-3 py-2 text-xs font-semibold rounded-full border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-200 hover:bg-white/70 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+            >
+              Previous
+            </button>
+            <button
+              type="button"
+              onClick={() => setActive((i) => Math.min(VIDEO_TUTORIALS.length - 1, i + 1))}
+              disabled={active === VIDEO_TUTORIALS.length - 1}
+              aria-label="Next lesson"
+              className="px-3 py-2 text-xs font-semibold rounded-full border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-200 hover:bg-white/70 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+            >
+              Next
+            </button>
+            <a
+              href={current.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 text-xs font-semibold rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 hover:opacity-90 transition-opacity"
+            >
+              YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Playlist */}
+      <div className="rounded-2xl border border-white/30 dark:border-white/10 bg-white/60 dark:bg-[#07161d]/80 p-2 shadow-md">
+        <p className="px-3 py-2 text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+          All lessons
+        </p>
+        <ol className="space-y-1">
+          {VIDEO_TUTORIALS.map((video, i) => (
+            <li key={video.youtubeId}>
+              <button
+                type="button"
+                onClick={() => setActive(i)}
+                aria-current={i === active ? 'true' : undefined}
+                className={`w-full flex items-center gap-3 rounded-xl px-3 py-2.5 text-left text-xs font-semibold transition-colors ${
+                  i === active
+                    ? 'bg-gradient-to-r from-cyan-500 to-teal-500 text-white shadow-sm'
+                    : 'text-zinc-700 dark:text-zinc-300 hover:bg-black/5 dark:hover:bg-white/10'
+                }`}
+              >
+                <span
+                  className={`shrink-0 flex h-6 w-6 items-center justify-center rounded-full text-[10px] font-bold ${
+                    i === active ? 'bg-white/25 text-white' : 'bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300'
+                  }`}
+                >
+                  {i + 1}
+                </span>
+                <span className="leading-snug">{video.title}</span>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
   );
 }
 
@@ -317,40 +392,15 @@ export default function Documentation() {
                 <h2 id="videos-heading" className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white">
                   Video tutorials
                 </h2>
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-400">
-                  Coming soon
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400">
+                  {VIDEO_TUTORIALS.length} lessons
                 </span>
               </div>
               <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-5 max-w-2xl">
-                Short walkthroughs recorded on a real shop counter. They will be added here —
-                the written guide above covers everything in the meantime.
+                Ten short walkthroughs recorded on a real shop counter, from choosing a theme to finding and
+                reprinting records. Pick a lesson to play it right here — no sign-in or extra app needed.
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {VIDEO_TUTORIALS.map((video) => (
-                  <div
-                    key={video.title}
-                    className="relative rounded-2xl overflow-hidden border border-white/30 dark:border-white/10 bg-zinc-100 dark:bg-slate-900 shadow-md"
-                  >
-                    <div className="aspect-video flex items-center justify-center bg-gradient-to-br from-zinc-200 to-zinc-300 dark:from-slate-800 dark:to-slate-900">
-                      <div className="h-12 w-12 rounded-full bg-white/70 dark:bg-white/10 backdrop-blur flex items-center justify-center text-zinc-500 dark:text-zinc-300">
-                        <PlayIcon />
-                      </div>
-                    </div>
-                    <div className="p-4">
-                      <div className="flex items-start justify-between gap-2 mb-1">
-                        <h3 className="text-sm font-bold text-zinc-900 dark:text-white">{video.title}</h3>
-                        <span className="shrink-0 text-[10px] font-semibold text-zinc-400 dark:text-zinc-500">
-                          {video.length}
-                        </span>
-                      </div>
-                      <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">{video.description}</p>
-                      <p className="mt-2 text-[10px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-                        Coming soon
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              <VideoTutorials />
             </motion.section>
 
             {/* Future guides */}

@@ -171,6 +171,19 @@ Use the Sell Service screen for checkout, Inventory for stock and price ranges, 
 
 ### Keeping records safe
 Back up your records regularly to a folder you control, and keep a copy on a separate drive. Backups can be restored on another Windows PC if a machine is replaced.
+
+### Video tutorials
+Ten short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.
+- 01 Choosing a theme
+- 02 Changing the font
+- 03 Add a piece product
+- 04 Add a pack product
+- 05 Edibles and services
+- 06 Cash sale with a discount
+- 07 Transfer sale with 3% off
+- 08 Credit sale for Musa
+- 09 Service and edible sales
+- 10 Find, preview and reprint records
 Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); All products (https://www.dronebugtech.shop/products)
 
 ---

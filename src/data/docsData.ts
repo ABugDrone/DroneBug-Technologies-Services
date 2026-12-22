@@ -33,10 +33,10 @@ export interface DocFaqItem {
   answer: string;
 }
 
-export interface VideoPlaceholder {
+export interface VideoTutorial {
   title: string;
-  description: string;
-  length: string;
+  youtubeId: string;
+  url: string;
 }
 
 export interface FutureGuide {
@@ -262,27 +262,17 @@ export const DOC_FAQS: DocFaqItem[] = [
   },
 ];
 
-export const VIDEO_TUTORIALS: VideoPlaceholder[] = [
-  {
-    title: 'Installing DIRMS on Windows',
-    description: 'Download, install WebView2 if needed, and open the app for the first time.',
-    length: '~4 min',
-  },
-  {
-    title: 'Your first sale at the POS',
-    description: 'Scan, adjust quantities, take payment and print a receipt.',
-    length: '~6 min',
-  },
-  {
-    title: 'Products, barcodes and stock',
-    description: 'Build your catalogue and print your own barcode labels.',
-    length: '~8 min',
-  },
-  {
-    title: 'Reports, credit and backups',
-    description: 'Close the day, follow up on debts, and keep your data safe.',
-    length: '~7 min',
-  },
+export const VIDEO_TUTORIALS: VideoTutorial[] = [
+  { title: '01 Choosing a theme', youtubeId: 'qs0Bhh2HYlI', url: 'https://youtu.be/qs0Bhh2HYlI' },
+  { title: '02 Changing the font', youtubeId: '9K8y9iBmxps', url: 'https://youtu.be/9K8y9iBmxps' },
+  { title: '03 Add a piece product', youtubeId: 'lRz4blF_ZD0', url: 'https://youtu.be/lRz4blF_ZD0' },
+  { title: '04 Add a pack product', youtubeId: 'X9HtQVkbF_Y', url: 'https://youtu.be/X9HtQVkbF_Y' },
+  { title: '05 Edibles and services', youtubeId: 'yRjPYubxdOs', url: 'https://youtu.be/yRjPYubxdOs' },
+  { title: '06 Cash sale with a discount', youtubeId: 'XvTKp4Ijm9I', url: 'https://youtu.be/XvTKp4Ijm9I' },
+  { title: '07 Transfer sale with 3% off', youtubeId: 'QEBZiF6PonM', url: 'https://youtu.be/QEBZiF6PonM' },
+  { title: '08 Credit sale for Musa', youtubeId: 'xMeHhbjQEiE', url: 'https://youtu.be/xMeHhbjQEiE' },
+  { title: '09 Service and edible sales', youtubeId: 'bP2wHkXb4II', url: 'https://youtu.be/bP2wHkXb4II' },
+  { title: '10 Find, preview and reprint records', youtubeId: 'BzTMWogGSf0', url: 'https://youtu.be/BzTMWogGSf0' },
 ];
 
 export const FUTURE_GUIDES: FutureGuide[] = [
