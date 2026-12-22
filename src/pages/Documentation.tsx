@@ -100,7 +100,7 @@ function VideoTutorials() {
       {/* Playlist */}
       <div className="rounded-2xl border border-white/30 dark:border-white/10 bg-white/60 dark:bg-[#07161d]/80 p-2 shadow-md">
         <p className="px-3 py-2 text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
-          All lessons
+          Getting started with DIRMS Storebox
         </p>
         <ol className="space-y-1">
           {VIDEO_TUTORIALS.map((video, i) => (
