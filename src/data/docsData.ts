@@ -273,6 +273,16 @@ export const VIDEO_TUTORIALS: VideoTutorial[] = [
   { title: '08 Credit sale for Musa', youtubeId: 'xMeHhbjQEiE', url: 'https://youtu.be/xMeHhbjQEiE' },
   { title: '09 Service and edible sales', youtubeId: 'bP2wHkXb4II', url: 'https://youtu.be/bP2wHkXb4II' },
   { title: '10 Find, preview and reprint records', youtubeId: 'BzTMWogGSf0', url: 'https://youtu.be/BzTMWogGSf0' },
+  { title: '11 Add a business', youtubeId: 'TfkDgzrUGhM', url: 'https://youtu.be/TfkDgzrUGhM' },
+  { title: '12 Check, edit and preview contracts', youtubeId: 'vL1I03uEO1Q', url: 'https://youtu.be/vL1I03uEO1Q' },
+  { title: '13 Alerts and saving receipts', youtubeId: 'gXqaBUFJivE', url: 'https://youtu.be/gXqaBUFJivE' },
+  { title: '14 A4 printing', youtubeId: 'kotROtsh6rY', url: 'https://youtu.be/kotROtsh6rY' },
+  { title: '15 Analytics and Visualizer', youtubeId: 'iu3QgMmjHYg', url: 'https://youtu.be/iu3QgMmjHYg' },
+  { title: '16 Day Book   quick sales credit expense and approval', youtubeId: 'iZBj5zvTkMo', url: 'https://youtu.be/iZBj5zvTkMo' },
+  { title: '17 Transfer Inventory   send a pack receive pieces and track history', youtubeId: 'pC_q1kThQH0', url: 'https://youtu.be/pC_q1kThQH0' },
+  { title: '18 Audit Trail', youtubeId: 'WQooMtZ7Cb4', url: 'https://youtu.be/WQooMtZ7Cb4' },
+  { title: '19 Categories and brand models', youtubeId: 'oe04yZ3ebsg', url: 'https://youtu.be/oe04yZ3ebsg' },
+  { title: '20 Add a user and assigned dashboard', youtubeId: 'FpfgmYxUs9E', url: 'https://youtu.be/FpfgmYxUs9E' },
 ];
 
 export const FUTURE_GUIDES: FutureGuide[] = [

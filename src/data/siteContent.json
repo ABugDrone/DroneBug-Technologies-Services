@@ -455,7 +455,7 @@
         },
         {
           "h2": "Video tutorials",
-          "body": "Ten short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.",
+          "body": "Twenty short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.",
           "bullets": [
             "01 Choosing a theme",
             "02 Changing the font",
@@ -466,7 +466,17 @@
             "07 Transfer sale with 3% off",
             "08 Credit sale for Musa",
             "09 Service and edible sales",
-            "10 Find, preview and reprint records"
+            "10 Find, preview and reprint records",
+            "11 Add a business",
+            "12 Check, edit and preview contracts",
+            "13 Alerts and saving receipts",
+            "14 A4 printing",
+            "15 Analytics and Visualizer",
+            "16 Day Book   quick sales credit expense and approval",
+            "17 Transfer Inventory   send a pack receive pieces and track history",
+            "18 Audit Trail",
+            "19 Categories and brand models",
+            "20 Add a user and assigned dashboard"
           ]
         }
       ],
@@ -482,7 +492,7 @@
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
-      "lastmod": "2026-12-22",
+      "lastmod": "2026-12-23",
       "schema": {
         "@type": "HowTo",
         "name": "How to set up and use DIRMS",

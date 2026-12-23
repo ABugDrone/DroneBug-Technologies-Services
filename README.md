@@ -128,6 +128,7 @@ curl https://www.dronebugtech.shop/solutions/hotel-management-software | grep -o
 
 ## Version history
 
+- 2026-12-23 Added the remaining 10 DIRMS Storebox video tutorials (11 to 20) to the documentation page, each labelled with its exact original YouTube title, bringing the playlist to 20 lessons. Updated the section intro, crawler-visible content and generated AI files.
 - 2026-12-22 Updated DIRMS Storebox Starter pricing to NGN 30,000 - 60,000 one-time depending on business and use case, stating that technical support may or may not be included and all cloud services are additional fees. Applied to the pricing card, crawler copy, structured Offer schema and generated AI files.
 - 2026-12-22 Labelled the documentation video playlist "Getting started with DIRMS Storebox".
 - 2026-12-22 Replaced the "Coming soon" video placeholders on the documentation page with the 10 real DIRMS Storebox walkthroughs, each labelled with its exact original YouTube title. Added a Supabase-style embedded player with a lesson playlist, Previous/Next controls and a YouTube link that plays directly on the page with no API key. The same 10 labels are included in the crawler-visible content and AI context files.

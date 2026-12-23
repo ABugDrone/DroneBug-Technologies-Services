@@ -173,7 +173,7 @@ Use the Sell Service screen for checkout, Inventory for stock and price ranges, 
 Back up your records regularly to a folder you control, and keep a copy on a separate drive. Backups can be restored on another Windows PC if a machine is replaced.
 
 ### Video tutorials
-Ten short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.
+Twenty short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.
 - 01 Choosing a theme
 - 02 Changing the font
 - 03 Add a piece product
@@ -184,6 +184,16 @@ Ten short walkthroughs recorded on a real shop counter, playable directly on thi
 - 08 Credit sale for Musa
 - 09 Service and edible sales
 - 10 Find, preview and reprint records
+- 11 Add a business
+- 12 Check, edit and preview contracts
+- 13 Alerts and saving receipts
+- 14 A4 printing
+- 15 Analytics and Visualizer
+- 16 Day Book   quick sales credit expense and approval
+- 17 Transfer Inventory   send a pack receive pieces and track history
+- 18 Audit Trail
+- 19 Categories and brand models
+- 20 Add a user and assigned dashboard
 Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); All products (https://www.dronebugtech.shop/products)
 
 ---
