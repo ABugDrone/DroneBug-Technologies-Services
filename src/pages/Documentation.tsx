@@ -397,8 +397,8 @@ export default function Documentation() {
                 </span>
               </div>
               <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-5 max-w-2xl">
-                Twenty short walkthroughs recorded on a real shop counter, from choosing a theme to adding users
-                and assigned dashboards. Pick a lesson to play it right here — no sign-in or extra app needed.
+                Twenty-three short walkthroughs recorded on a real shop counter, from choosing a theme to adding
+                users and assigned dashboards. Pick a lesson to play it right here — no sign-in or extra app needed.
               </p>
               <VideoTutorials />
             </motion.section>

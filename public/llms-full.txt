@@ -173,7 +173,7 @@ Use the Sell Service screen for checkout, Inventory for stock and price ranges, 
 Back up your records regularly to a folder you control, and keep a copy on a separate drive. Backups can be restored on another Windows PC if a machine is replaced.
 
 ### Video tutorials
-Twenty short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.
+Twenty-three short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.
 - 01 Choosing a theme
 - 02 Changing the font
 - 03 Add a piece product
@@ -194,6 +194,9 @@ Twenty short walkthroughs recorded on a real shop counter, playable directly on 
 - 18 Audit Trail
 - 19 Categories and brand models
 - 20 Add a user and assigned dashboard
+- Dronebug Technologies & Services Software Products.
+- Dronebug Technologies & Services Software Products.
+- Dronebug Technologies & Services Software Products.
 Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); All products (https://www.dronebugtech.shop/products)
 
 ---

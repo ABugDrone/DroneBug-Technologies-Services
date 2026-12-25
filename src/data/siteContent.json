@@ -455,7 +455,7 @@
         },
         {
           "h2": "Video tutorials",
-          "body": "Twenty short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.",
+          "body": "Twenty-three short walkthroughs recorded on a real shop counter, playable directly on this page. Choose a lesson to watch it without leaving the documentation.",
           "bullets": [
             "01 Choosing a theme",
             "02 Changing the font",
@@ -476,7 +476,10 @@
             "17 Transfer Inventory   send a pack receive pieces and track history",
             "18 Audit Trail",
             "19 Categories and brand models",
-            "20 Add a user and assigned dashboard"
+            "20 Add a user and assigned dashboard",
+            "Dronebug Technologies & Services Software Products.",
+            "Dronebug Technologies & Services Software Products.",
+            "Dronebug Technologies & Services Software Products."
           ]
         }
       ],
@@ -492,7 +495,7 @@
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
-      "lastmod": "2026-12-23",
+      "lastmod": "2026-12-25",
       "schema": {
         "@type": "HowTo",
         "name": "How to set up and use DIRMS",
