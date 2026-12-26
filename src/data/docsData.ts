@@ -283,9 +283,9 @@ export const VIDEO_TUTORIALS: VideoTutorial[] = [
   { title: '18 Audit Trail', youtubeId: 'WQooMtZ7Cb4', url: 'https://youtu.be/WQooMtZ7Cb4' },
   { title: '19 Categories and brand models', youtubeId: 'oe04yZ3ebsg', url: 'https://youtu.be/oe04yZ3ebsg' },
   { title: '20 Add a user and assigned dashboard', youtubeId: 'FpfgmYxUs9E', url: 'https://youtu.be/FpfgmYxUs9E' },
-  { title: 'Dronebug Technologies & Services Software Products.', youtubeId: 'KbFdg2mqyDs', url: 'https://youtu.be/KbFdg2mqyDs' },
-  { title: 'Dronebug Technologies & Services Software Products.', youtubeId: '50PVuSJ0xsg', url: 'https://youtu.be/50PVuSJ0xsg' },
-  { title: 'Dronebug Technologies & Services Software Products.', youtubeId: '9XU0MmiuZCM', url: 'https://youtu.be/9XU0MmiuZCM' },
+  { title: '21 Backup and Restore', youtubeId: 'KbFdg2mqyDs', url: 'https://youtu.be/KbFdg2mqyDs' },
+  { title: '22 Import and Export Data', youtubeId: '50PVuSJ0xsg', url: 'https://youtu.be/50PVuSJ0xsg' },
+  { title: '23 Daily Business Pack', youtubeId: '9XU0MmiuZCM', url: 'https://youtu.be/9XU0MmiuZCM' },
 ];
 
 export const FUTURE_GUIDES: FutureGuide[] = [

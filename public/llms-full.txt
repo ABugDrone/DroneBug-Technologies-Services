@@ -194,9 +194,9 @@ Twenty-three short walkthroughs recorded on a real shop counter, playable direct
 - 18 Audit Trail
 - 19 Categories and brand models
 - 20 Add a user and assigned dashboard
-- Dronebug Technologies & Services Software Products.
-- Dronebug Technologies & Services Software Products.
-- Dronebug Technologies & Services Software Products.
+- 21 Backup and Restore
+- 22 Import and Export Data
+- 23 Daily Business Pack
 Related: DIRMS review and download (https://www.dronebugtech.shop/products/dirms); All products (https://www.dronebugtech.shop/products)
 
 ---

@@ -477,9 +477,9 @@
             "18 Audit Trail",
             "19 Categories and brand models",
             "20 Add a user and assigned dashboard",
-            "Dronebug Technologies & Services Software Products.",
-            "Dronebug Technologies & Services Software Products.",
-            "Dronebug Technologies & Services Software Products."
+            "21 Backup and Restore",
+            "22 Import and Export Data",
+            "23 Daily Business Pack"
           ]
         }
       ],
@@ -495,7 +495,7 @@
       ],
       "image": "/og-dirms.png",
       "imageAlt": "DIRMS v2.1.0 Storebox — offline inventory and POS software by DroneBug Technologies",
-      "lastmod": "2026-12-25",
+      "lastmod": "2026-12-26",
       "schema": {
         "@type": "HowTo",
         "name": "How to set up and use DIRMS",
